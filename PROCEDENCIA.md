@@ -1,6 +1,6 @@
 # Registro de procedencia de los datos
 
-_Generado automáticamente por `pipeline/p3_integrar.py` el 2026-11-16T21:40:17+00:00. No editar a mano._
+_Generado automáticamente por `pipeline/p3_integrar.py` el 2026-11-23T23:25:35+00:00. No editar a mano._
 
 ## 1. Fuentes
 
@@ -13,18 +13,18 @@ Cada archivo crudo tiene URL, fecha y hora de descarga, estado HTTP, tamaño y h
 
 | Archivo | URL | Descargado | SHA-256 (12) |
 |---|---|---|---|
-| `obrapublica/limoncito/manifest.json` | https://www.obrapublica.info/static/limoncito/data/json/manifest.json | 2026-11-16T21:38:17+00:00 | `889d8f3e4d7a` |
-| `obrapublica/limoncito/resumenes/20260101.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260101.txt | 2026-11-16T21:38:18+00:00 | `e7dd8f598453` |
-| `obrapublica/limoncito/resumenes/20260102.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260102.txt | 2026-11-16T21:38:19+00:00 | `03e5b573b06c` |
-| `obrapublica/limoncito/resumenes/20260105.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260105.txt | 2026-11-16T21:38:20+00:00 | `94139ddbae02` |
-| `obrapublica/limoncito/resumenes/20260106.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260106.txt | 2026-11-16T21:38:21+00:00 | `b56eceedbb15` |
-| `obrapublica/limoncito/resumenes/20260107.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260107.txt | 2026-11-16T21:38:21+00:00 | `8edfd4279a40` |
-| `obrapublica/limoncito/resumenes/20260108.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260108.txt | 2026-11-16T21:38:22+00:00 | `e3138fabe390` |
-| `obrapublica/limoncito/resumenes/20260109.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260109.txt | 2026-11-16T21:38:23+00:00 | `3ee3a2a42c2b` |
-| `obrapublica/limoncito/dias/20260112.json` | https://www.obrapublica.info/static/limoncito/data/json/20260112/index.json | 2026-11-16T21:38:23+00:00 | `1081db305021` |
-| `obrapublica/limoncito/resumenes/20260112.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260112.txt | 2026-11-16T21:38:24+00:00 | `98cff7ec6715` |
-| `obrapublica/limoncito/dias/20260113.json` | https://www.obrapublica.info/static/limoncito/data/json/20260113/index.json | 2026-11-16T21:38:24+00:00 | `bec75044061c` |
-| `obrapublica/limoncito/resumenes/20260113.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260113.txt | 2026-11-16T21:38:25+00:00 | `2494c43addbd` |
+| `obrapublica/limoncito/manifest.json` | https://www.obrapublica.info/static/limoncito/data/json/manifest.json | 2026-11-23T23:23:33+00:00 | `889d8f3e4d7a` |
+| `obrapublica/limoncito/resumenes/20260101.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260101.txt | 2026-11-23T23:23:33+00:00 | `e7dd8f598453` |
+| `obrapublica/limoncito/resumenes/20260102.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260102.txt | 2026-11-23T23:23:34+00:00 | `03e5b573b06c` |
+| `obrapublica/limoncito/resumenes/20260105.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260105.txt | 2026-11-23T23:23:35+00:00 | `94139ddbae02` |
+| `obrapublica/limoncito/resumenes/20260106.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260106.txt | 2026-11-23T23:23:36+00:00 | `b56eceedbb15` |
+| `obrapublica/limoncito/resumenes/20260107.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260107.txt | 2026-11-23T23:23:37+00:00 | `8edfd4279a40` |
+| `obrapublica/limoncito/resumenes/20260108.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260108.txt | 2026-11-23T23:23:38+00:00 | `e3138fabe390` |
+| `obrapublica/limoncito/resumenes/20260109.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260109.txt | 2026-11-23T23:23:38+00:00 | `3ee3a2a42c2b` |
+| `obrapublica/limoncito/dias/20260112.json` | https://www.obrapublica.info/static/limoncito/data/json/20260112/index.json | 2026-11-23T23:23:39+00:00 | `1081db305021` |
+| `obrapublica/limoncito/resumenes/20260112.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260112.txt | 2026-11-23T23:23:39+00:00 | `98cff7ec6715` |
+| `obrapublica/limoncito/dias/20260113.json` | https://www.obrapublica.info/static/limoncito/data/json/20260113/index.json | 2026-11-23T23:23:40+00:00 | `bec75044061c` |
+| `obrapublica/limoncito/resumenes/20260113.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260113.txt | 2026-11-23T23:23:40+00:00 | `2494c43addbd` |
 
 ## 2. Bitácora de limpieza y transformación
 
@@ -45,13 +45,13 @@ Cada archivo crudo tiene URL, fecha y hora de descarga, estado HTTP, tamaño y h
 | Mapas | Metadatos de obras extraídos del código del mapa (nombre, descripción, coordenadas, enlaces) | 2 |  |
 | MapaInversiones | Fechas dd/mm/aaaa y porcentajes con coma decimal convertidos a ISO 8601 y número | 4 |  |
 | MapaInversiones | Discrepancia: avance físico del encabezado distinto al de la fase en ejecución (se muestran ambos) | 1 | encabezado 54.4 % vs fase 54.0 % |
-| MapaInversiones | Listados paginados unidos en una tabla; espacios sobrantes en nombres eliminados | 265 |  |
+| MapaInversiones | Listados paginados unidos en una tabla; espacios sobrantes en nombres eliminados | 264 |  |
 
 ## 3. Cruce entre fuentes
 
 | Obra (dIAra) | Método | Candidatos | Decisión | Confianza |
 |---|---|---|---|---|
-| limoncito | Búsqueda de 'Limoncito' o 'Cieneguita' en los 68 proyectos del cantón Limón (701) | 339 | Sin cruce: El único resultado es la canalización del río Limoncito (SENARA), que es otra obra. La escuela no aparece en MapaInversiones, así que no hay plazo ni monto oficial con qué comparar. | — |
+| limoncito | Búsqueda de 'Limoncito' o 'Cieneguita' en los 67 proyectos del cantón Limón (701) | 339 | Sin cruce: El único resultado es la canalización del río Limoncito (SENARA), que es otra obra. La escuela no aparece en MapaInversiones, así que no hay plazo ni monto oficial con qué comparar. | — |
 | taras-la-lima | Búsqueda de 'Taras' o 'La Lima' en los 33 proyectos del cantón Cartago (301) y verificación de ubicación | 18394; 22915 | Cruce con 18394: El nombre coincide (intercambios de La Lima y Taras), el distrito es San Nicolás de Cartago y las coordenadas de dIAra corresponden a La Lima, Taras, San Nicolás (verificado con OpenStreetMap). Se descarta 22915 (eje ciclista, otra obra). | Alta |
 | puente-circunvalacion | Búsqueda de 'Circunvalación' en los 164 proyectos del cantón San José (101) | 23508; 1317 | Sin cruce: Hay dos candidatos sobre la Ruta 39, pero la ficha de dIAra solo dice 'Puente Circunvalación', sus coordenadas son las mismas que usa el mapa por defecto y no publica datos. No se asume el cruce. | Baja |
 

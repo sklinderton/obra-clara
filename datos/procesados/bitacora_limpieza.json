@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-16T21:40:17+00:00",
+  "generado": "2026-11-23T23:25:35+00:00",
   "pasos": [
     {
       "etapa": "Limoncito",
@@ -83,7 +83,7 @@
     {
       "etapa": "MapaInversiones",
       "regla": "Listados paginados unidos en una tabla; espacios sobrantes en nombres eliminados",
-      "registros_afectados": 265
+      "registros_afectados": 264
     }
   ]
 }
