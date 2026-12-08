@@ -69,6 +69,13 @@
 
   /* ---------------- estado de cada obra ---------------- */
   function estadoPlan(o) {
+    const pp = o.plan_prensa;
+    if (!o.plan_oficial && pp) {
+      const tarde = pp.dias_despues_del_plazo;
+      return tarde > 0
+        ? { color: "var(--aviso)", texto: `Abierta ${tarde} días después del plazo inicial (según prensa)` }
+        : { color: "var(--bien)", texto: "Abierta dentro del plazo inicial (según prensa)" };
+    }
     if (!o.plan_oficial) return { color: "var(--texto-3)", texto: "Sin plazo ni monto oficial publicado" };
     const p = o.plan_oficial;
     if (hoyISO() > p.ejecucion_fin_previsto && p.avance_fisico < 100)
@@ -99,14 +106,14 @@
     }).join("");
 
     const filas = obras.map((o) => {
-      const p = o.plan_oficial;
+      const p = o.plan_oficial, pp = o.plan_prensa;
       return [
         `<a href="#/obra/${o.id}">${esc(o.nombre)}</a>`,
         o.evidencia_hasta ? `${G.fLarga(o.evidencia_hasta)}<br><small>hace ${tiempoLegible(diasEntre(o.evidencia_hasta, hoyISO()))}</small>` : "—",
         o.dias_con_imagenes || "0",
-        p ? `${G.fLarga(p.ejecucion_fin_previsto)}` : "No publicado",
-        p ? `${num(p.avance_fisico)} %` : "No publicado",
-        p ? `₡${num(p.costo_millones_crc)} millones` : "No publicado",
+        p ? `${G.fLarga(p.ejecucion_fin_previsto)}` : pp ? `${G.fLarga(pp.fin_previsto)}<br><small>prensa</small>` : "No publicado",
+        p ? `${num(p.avance_fisico)} %` : pp ? `Abierta el ${G.fLarga(pp.apertura)}<br><small>prensa</small>` : "No publicado",
+        p ? `₡${num(p.costo_millones_crc)} millones` : pp ? `Más de US$ ${num(pp.monto_final_usd / 1e6, 1)} millones<br><small>prensa</small>` : "No publicado",
         o.fuentes.join(" + "),
       ];
     });
@@ -122,6 +129,12 @@
         <p class="bajada">Lo que cada fuente pública dice hoy de cada obra. “No publicado” significa que lo buscamos y no existe en las fuentes abiertas.</p>
         <div class="comparar">${tablaHTML(["Obra", "Última imagen", "Días con imágenes", "Fin previsto", "Avance físico", "Costo", "Fuentes"], filas, [2])}</div>
         <p class="nota">Datos procesados el ${G.fLarga(fecha_corte)}. <a href="#/fuentes">Ver fuentes y método</a>.</p>
+      </section>
+      <section class="tarjeta" aria-labelledby="t-canal-inicio">
+        <p class="pregunta">Recibir avisos sin entrar a la página</p>
+        <h2 id="t-canal-inicio">Resumen semanal automático para la comunidad</h2>
+        <p>Cada lunes, el mismo programa que actualiza los datos escribe un resumen corto de cada obra y lo publica en el canal comunitario. Si una fuente cambió algo (fotos nuevas, otro avance, otra fase), el aviso lo dice primero.</p>
+        <p><a class="btn" href="#/avisos">Ver el último aviso y cómo seguir el canal</a></p>
       </section>`;
   }
 
@@ -129,7 +142,7 @@
      Vista: Escuela de Limoncito
      ========================================================= */
   async function vistaLimoncito() {
-    const [{ obras, cruces }, L] = await Promise.all([cargar("obras"), cargar("limoncito")]);
+    const [{ obras, cruces }, L, V] = await Promise.all([cargar("obras"), cargar("limoncito"), cargarOpcional("vision")]);
     const o = obras.find((x) => x.id === "limoncito");
     const cruce = cruces.find((c) => c.obra === "limoncito");
     const conf = L.confiabilidad;
@@ -257,6 +270,16 @@
         <div id="visor" aria-live="polite"></div>
       </section>
 
+      ${o.archivo_drive ? `
+      <section class="tarjeta" aria-labelledby="t-drive">
+        <p class="pregunta">¿Hay más fotos que las del portal?</p>
+        <h2 id="t-drive">Sí: el archivo completo de la cámara tiene ${o.archivo_drive.dias} días, no ${dias.length}</h2>
+        <p>El portal muestra 5 fotos por día de ${dias.length} días. En el Drive público de dIAra está todo lo que tomó la cámara, desde el ${G.fLarga(o.archivo_drive.primer_dia)} hasta el ${G.fLarga(o.archivo_drive.ultimo_dia)}. Con ese archivo hicimos el análisis con un modelo de visión de más abajo.</p>
+        <p class="nota"><a href="${o.archivo_drive.carpeta}" rel="noopener">Abrir la carpeta en Google Drive</a>. Las fotos del Drive no traen el análisis de la IA de dIAra (personas, etapas); solo la imagen.</p>
+      </section>` : ""}
+
+      ${V?.obras?.limoncito ? seccionVision(V, "limoncito") : ""}
+
       <section class="tarjeta" aria-labelledby="t-wa">
         <p class="pregunta">Recibir avisos</p>
         <h2 id="t-wa">Resumen semanal para WhatsApp</h2>
@@ -282,6 +305,7 @@
     grafico("g-conf", (c) => G.barrasH(c, confItems, { descripcion: "Barras: porcentaje de imágenes o días con cada problema de calidad", formato: (v) => `${v} %`, max: 100, etiquetaAncho: 230 }));
 
     montarCalendario(L, o);
+    if (V?.obras?.limoncito) montarVision(V, "limoncito");
     const sel = document.getElementById("sel-semana");
     const pintarWA = () => {
       const w = L.semanas[+sel.value];
@@ -538,6 +562,18 @@
         ${detallesTabla("Ver los datos en tabla", tablaHTML(["Fecha", "Personas", "Tractores", "Aplanadoras", "Imágenes"], d.serie.map((x) => [G.fLarga(x.fecha), num(x.personas, 2), num(x.tractores, 2), num(x.aplanadoras, 2), x.imagenes]), [1, 2, 3, 4]))}
       </section>
 
+      <section class="tarjeta" aria-labelledby="t-sat">
+        <p class="pregunta">¿Y desde el espacio? Evidencia que no depende de una cámara</p>
+        <h2 id="t-sat">El satélite Sentinel-2 sí muestra cambios después de 2024</h2>
+        <p class="bajada">Mismo recuadro de 1,5 km × 1,5 km centrado en la intersección, en tres fechas sin nubes. Cada píxel mide 10 m: sirve para ver movimiento de tierras y el trazado, no detalles de la obra.</p>
+        <div class="satelite">
+          ${[["2020-01-11", "Antes de la obra: una vía sencilla."], ["2023-01-10", "Tierra removida en la intersección."], ["2026-11-25", "Se distingue el intercambio con su ramal curvo."]].map(([f, t]) => `
+          <figure><img src="medios/satelite/taras_${f}.jpg" alt="Imagen satelital Sentinel-2 de la intersección Taras–La Lima del ${G.fLarga(f)}: ${t}" loading="lazy" width="900" height="900"><figcaption><strong>${G.fLarga(f)}</strong> · ${t}</figcaption></figure>`).join("")}
+        </div>
+        ${aviso("info", "Muestra que algo se construyó, no cuánto falta.", " Con 10 m por píxel no se puede medir el avance físico. Pero a diferencia de las cámaras, el satélite pasa cada 5 días y es gratis: podría avisar cuando una obra deja de cambiar.")}
+        <p class="nota">Imágenes: Copernicus Sentinel-2 (ESA), nivel L2A, leídas del catálogo abierto STAC de Element 84 con <code>pipeline/satelite_sentinel2.py</code>. Herramienta tomada de la lista de Pablo Robles.</p>
+      </section>
+
       <section class="tarjeta" aria-labelledby="t-wa">
         <p class="pregunta">Recibir avisos</p>
         <h2 id="t-wa">Alerta para WhatsApp</h2>
@@ -576,26 +612,224 @@
   }
 
   /* =========================================================
-     Vista: Puente Circunvalacion (sin datos)
+     Vista: Puente sobre el rio Maria Aguilar (Circunvalacion)
      ========================================================= */
+  const usd = (v) => `US$ ${num(v / 1e6, 2)} millones`;
+
   async function vistaCircunvalacion() {
-    const { obras, cruces } = await cargar("obras");
+    const [{ obras, cruces }, P, V] = await Promise.all([cargar("obras"), cargar("puente"), cargarOpcional("vision")]);
     const o = obras.find((x) => x.id === "puente-circunvalacion");
     const c = cruces.find((x) => x.obra === "puente-circunvalacion");
+    const pp = o.plan_prensa;
+    const plan = P.plan, cam = P.camara, bc = P.blockchain, reg = bc.registros[0];
+    const hoy = hoyISO();
+    const f = frescura(o.evidencia_hasta);
+    const sube = Math.round(100 * (pp.monto_final_usd / pp.monto_inicial_usd - 1));
+    const diasUsados = diasEntre(pp.inicio, pp.apertura);
+    const sinFotos = diasEntre(cam.ultimo_dia, pp.apertura);
+    const datoPrensa = (k) => plan.datos.find((d) => d.clave === k);
+    const MEDIO = { observador: "El Observador", elmundo: "El Mundo CR", crhoy: "CRHoy" };
+    const nombreNota = (n) => { const [m, f] = n.split("_"); return `${MEDIO[m] || m}, ${G.fLarga(f)}`; };
+    const fuenteDe = (k) => { const d = datoPrensa(k); return d && d.url ? `<a href="${d.url}" rel="noopener">${esc(nombreNota(d.nota))}</a>${d.verificado ? "" : " (no verificado)"}` : ""; };
     document.title = `ObraClara · ${o.nombre}`;
+
     main.innerHTML = `
       <p class="miga"><a href="#/">← Todas las obras</a></p>
-      <p class="pregunta">Qué se construye y dónde</p>
-      <h1>${esc(o.nombre)}</h1>
-      <p class="bajada">${esc(o.que_es)}. ${esc(o.ubicacion)}.</p>
-      ${aviso("critico", "No hay datos publicados de esta obra.", " En obrapublica.info aparece en el mapa, pero su tablero está vacío y no hay imágenes ni conteos. Preferimos decirlo antes que mostrar una página en blanco.")}
+      <section aria-labelledby="t-obra">
+        <p class="pregunta">Qué se construye y dónde</p>
+        <h1 id="t-obra">${esc(o.nombre)}</h1>
+        <dl class="ficha-meta">
+          <dt>Qué es</dt><dd>${esc(o.que_es)} ${fuenteDe("ancho_m")}</dd>
+          <dt>Dónde</dt><dd>${esc(o.ubicacion)} · <a href="https://www.openstreetmap.org/?mlat=${o.lat}&mlon=${o.lon}#map=18/${o.lat}/${o.lon}" rel="noopener">ver en el mapa</a></dd>
+          <dt>Quién ejecuta</dt><dd>${esc(o.ejecutor)}</dd>
+          <dt>Costo</dt><dd>${usd(pp.monto_inicial_usd)} al iniciar → más de ${usd(pp.monto_final_usd)} al abrir (+${sube} %) · ${fuenteDe("monto_contrato_usd")}, ${fuenteDe("monto_final_usd")}</dd>
+          <dt>En obrapublica.info</dt><dd>“${esc(o.nombre_alterno.replace(" (obrapublica.info)", ""))}”: un punto en el mapa, sin tablero ni conteos</dd>
+        </dl>
+        ${aviso("info", "Antes decíamos que no había datos de esta obra.", ` Seguimos buscando y encontramos tres fuentes: la carpeta pública de la cámara en el Drive de dIAra (${num(cam.fotos_en_control)} fotos), un registro en blockchain con una evaluación de riesgo por IA y las notas de prensa del MOPT con el plan. MapaInversiones sigue sin tener ficha de esta obra.`)}
+      </section>
+
+      <section class="tarjeta" aria-labelledby="t-plan">
+        <p class="pregunta">¿Va según lo planeado?</p>
+        <p class="respuesta" id="t-plan">Ya abrió, ${pp.dias_despues_del_plazo > 0 ? `${pp.dias_despues_del_plazo} días después del plazo anunciado al inicio` : "dentro del plazo anunciado al inicio"}, y costó ${sube} % más de lo anunciado.</p>
+        <p class="bajada">Plan anunciado al iniciar y lo que pasó. Pase el cursor o el dedo sobre cada barra y cada punto para ver el detalle y la fuente.</p>
+        <div id="g-cron" class="grafico"></div>
+        <ul class="leyenda">
+          <li><span class="muestra" style="background:var(--serie-1)"></span>plazo anunciado</li>
+          <li><span class="muestra" style="background:var(--aviso)"></span>lo que tardó</li>
+          <li><span class="muestra" style="background:var(--seq-3)"></span>fotos de la cámara</li>
+          <li><span class="muestra rayado"></span>obra sin cámara</li>
+        </ul>
+        <div class="cifras">
+          <div class="cifra"><div class="valor">${pp.avance_reportado} %<small> vs ${num(pp.plazo_transcurrido_al_reporte)} %</small></div><div class="etiqueta">avance informado el ${G.fLarga(pp.fecha_avance)} frente al plazo ya transcurrido ese día</div></div>
+          <div class="cifra"><div class="valor">${diasUsados}<small> de ${pp.plazo_dias} días</small></div><div class="etiqueta">desde el inicio hasta la apertura</div></div>
+          <div class="cifra"><div class="valor">+${sube} %</div><div class="etiqueta">de costo: de ${usd(pp.monto_inicial_usd)} a más de ${usd(pp.monto_final_usd)}</div></div>
+          <div class="cifra"><div class="valor">${sinFotos}<small> días</small></div><div class="etiqueta">de obra sin fotos: la cámara se apagó el ${G.fLarga(cam.ultimo_dia)}</div></div>
+        </div>
+        ${aviso("aviso", "El plazo oficial no está publicado.", ` Al iniciar, el MOPT anunció ${pp.plazo_dias} días; al abrir dijo que terminó “antes de lo previsto”. Ambas cosas solo cuadran si el plazo se amplió, y esa ampliación no aparece en ninguna fuente abierta. Por eso comparamos contra el plazo anunciado y lo decimos.`)}
+        ${detallesTabla("Ver los datos del plan y su fuente", tablaHTML(["Dato", "Valor", "Fuente", "¿Comprobado?"],
+          plan.datos.map((d) => [esc(d.texto), esc(typeof d.valor === "number" && d.valor > 1000 ? usd(d.valor) : String(d.valor)) + (d.fecha ? `<br><small>${G.fLarga(d.fecha)}</small>` : ""),
+            d.url ? `<a href="${d.url}" rel="noopener">${esc(nombreNota(d.nota))}</a><br><small>“${esc(d.frase)}”</small>` : esc(d.nota), d.verificado ? "Sí" : "No"])))}
+      </section>
+
+      <section class="tarjeta" aria-labelledby="t-crecida">
+        <p class="pregunta">¿Qué riesgo tuvo la obra?</p>
+        <h2 id="t-crecida">El ${G.fLarga(reg.fecha_analisis)} una crecida repentina inundó la excavación</h2>
+        <p>Una IA analizó el video de la cámara y lo calificó como riesgo <strong>${esc(reg.riesgos.map((r) => r.severidad.toLowerCase()).includes("crítica") ? "crítico" : "alto")}</strong>. Estimó que el agua subió ${esc(reg.medicion_agua?.estimacion || "")} sobre el fondo del cauce. La evaluación quedó registrada en una cadena de bloques el ${G.fLarga(reg.registrado.slice(0, 10))}.</p>
+        <ul class="riesgos">${reg.riesgos.map((r) => `<li><span class="etiqueta-sev ${r.severidad === "Crítica" ? "critica" : ""}">${esc(r.severidad)}</span> <strong>${esc(r.categoria)}.</strong> ${esc(r.descripcion)}</li>`).join("")}</ul>
+        <details><summary>Acciones que recomendó la evaluación</summary><ul>${reg.acciones_inmediatas.concat(reg.acciones_preventivas).map((a) => `<li>${esc(a)}</li>`).join("")}</ul></details>
+        ${V?.obras?.["puente-circunvalacion"] ? galeriaCrecida(V.obras["puente-circunvalacion"]) : ""}
+        ${aviso("info", "Qué garantiza la cadena de bloques y qué no.", ` El registro (red de pruebas ${esc(bc.red)}, <a href="${bc.explorador}" rel="noopener">contrato ${esc(bc.contrato.slice(0, 10))}…</a>) prueba que la evaluación no se cambió después del ${G.fLarga(reg.registrado.slice(0, 10))}. No prueba que la IA haya acertado: la altura del agua es una estimación a ojo de la IA, no una medición.`)}
+        <p class="nota">Video original: <a href="${esc(reg.video)}" rel="noopener">YouTube</a>. Para seguir el riesgo de crecidas en tiempo real existen el <a href="https://sites.research.google/floods/" rel="noopener">Google Flood Hub</a> y el <a href="https://portal.gfm.eodc.eu/" rel="noopener">Global Flood Monitoring de Copernicus</a> (ambos de la lista de herramientas de Pablo Robles).</p>
+      </section>
+
+      <section class="tarjeta" aria-labelledby="t-camara">
+        <p class="pregunta">¿Cuánta evidencia hay?</p>
+        <h2 id="t-camara">${num(cam.fotos_en_control)} fotos en ${cam.dias_con_carpeta} días, pero ninguna después del ${G.fLarga(cam.ultimo_dia)}</h2>
+        <p class="bajada">Fotos de cada día según la bitácora de dIAra (control.csv). La cámara toma una foto cada 5 minutos de día y una por hora de noche.</p>
+        <div id="g-fotos" class="grafico"></div>
+        ${aviso(f.nivel, `La última foto tiene ${tiempoLegible(f.dias)}.`, ` La cámara dejó de enviar fotos ${sinFotos} días antes de que abriera el puente: los últimos meses de obra no tienen evidencia de campo.`)}
+        <p class="nota">La bitácora llega hasta el ${G.fLarga(cam.control_hasta)}; la carpeta tiene días hasta el ${G.fLarga(cam.ultimo_dia)}. La cámara está montada al revés: las fotos que mostramos aquí están giradas 180°.</p>
+      </section>
+
+      ${V?.obras?.["puente-circunvalacion"] ? seccionVision(V, "puente-circunvalacion") : avisoSinVision()}
+
+      <section class="tarjeta" aria-labelledby="t-wa">
+        <p class="pregunta">Recibir avisos</p>
+        <h2 id="t-wa">Mensaje para WhatsApp</h2>
+        <div id="wa"></div>
+      </section>
+
       <section class="tarjeta">
-        <p class="pregunta">¿Es alguno de estos proyectos?</p>
-        <h2>Posibles coincidencias en MapaInversiones</h2>
-        <p class="bajada">${esc(c.metodo)}. ${esc(c.justificacion)}</p>
-        ${tablaHTML(["Proyecto", "Nombre"], c.candidatos.map((x) => [`<a href="https://rendircuentas.mideplan.go.cr/proyecto/perfilproyecto/${x.id}" rel="noopener">${x.id}</a>`, esc(x.nombre)]))}
-        <p class="nota">Para confirmar el cruce se necesita que la CGR publique el código BPIP o la ubicación exacta de la obra.</p>
+        <p class="pregunta">De dónde salen estos datos</p>
+        <h2>Fuentes y cómo identificamos la obra</h2>
+        <ul>
+          <li>Fotos: <a href="${cam.carpeta}" rel="noopener">carpeta “${esc(cam.nombre_carpeta)}”</a> en el Drive público de dIAra (CGR).</li>
+          <li>Evaluación de la crecida: <a href="https://www.obrapublica.info/blockchain" rel="noopener">obrapublica.info/blockchain</a>.</li>
+          <li>Plan, monto y apertura: notas de prensa (fuente secundaria), cada dato comprobado contra la copia descargada.</li>
+          <li>Cómo la identificamos: ${esc(c.justificacion)}</li>
+        </ul>
+        ${detallesTabla(`Ver los ${c.candidatos.length} proyectos de MapaInversiones que revisamos`, tablaHTML(["Proyecto", "Nombre"], c.candidatos.map((x) => [`<a href="https://rendircuentas.mideplan.go.cr/proyecto/perfilproyecto/${x.id}" rel="noopener">${x.id}</a>`, esc(x.nombre)])))}
       </section>`;
+
+    grafico("g-cron", (el) => G.cronologia(el, [
+      { etiqueta: `Plazo anunciado: ${pp.plazo_dias} días`, desde: pp.inicio, hasta: pp.fin_previsto, color: "var(--serie-1)",
+        tip: `<b>Plazo anunciado</b><br>${G.fLarga(pp.inicio)} → ${G.fLarga(pp.fin_previsto)} (${pp.plazo_dias} días).<br>Fuente: prensa, julio de 2025.` },
+      { etiqueta: `Lo que tardó: ${diasUsados} días`, desde: pp.inicio, hasta: pp.apertura, color: "var(--aviso)",
+        tip: `<b>Hasta la apertura</b><br>${G.fLarga(pp.inicio)} → ${G.fLarga(pp.apertura)} (${diasUsados} días).<br>${pp.dias_despues_del_plazo} días después del plazo anunciado.` },
+      { etiqueta: "Fotos de la cámara de dIAra", desde: cam.primer_dia, hasta: cam.ultimo_dia, color: "var(--seq-3)",
+        tip: `<b>Cámara de dIAra</b><br>${G.fLarga(cam.primer_dia)} → ${G.fLarga(cam.ultimo_dia)}<br>${num(cam.fotos_en_control)} fotos.` },
+      { etiqueta: "Obra sin cámara", desde: cam.ultimo_dia, hasta: pp.apertura, color: "var(--texto-3)", rayado: true,
+        tip: `<b>Sin evidencia de campo</b><br>${sinFotos} días sin fotos antes de la apertura.` },
+    ], [
+      { fecha: reg.fecha_analisis, texto: "crecida", color: "var(--critico)" },
+      { fecha: pp.fecha_avance, texto: `${pp.avance_reportado} % de avance`, color: "var(--serie-1)" },
+      { fecha: datoPrensa("fases_reorganizadas").fecha, texto: "de 4 a 3 fases", color: "var(--texto-2)" },
+      { fecha: pp.apertura, texto: "abre a 8 carriles", color: "var(--bien)" },
+    ], hoy, { descripcion: "Cronología del puente: plazo anunciado, tiempo real hasta la apertura, periodo con fotos de la cámara y eventos." }));
+
+    grafico("g-fotos", (el) => G.serieFechas(el, cam.dias.filter((d) => d.fotos != null), {
+      clave: "fotos", color: "var(--seq-4)", desde: cam.primer_dia, hasta: cam.ultimo_dia,
+      descripcion: "Barras: fotos por día de la cámara del puente",
+      marcas: [{ fecha: reg.fecha_analisis, texto: "crecida", color: "var(--critico)" }],
+      tip: (d) => `<b>${fechaLarga(d.fecha)}</b><br>${d.fotos} fotos`,
+    }));
+    if (V?.obras?.["puente-circunvalacion"]) montarVision(V, "puente-circunvalacion");
+
+    const msg = [
+      `🌉 ObraClara · ${o.nombre} (Circunvalación, Y Griega)`,
+      "",
+      `✅ Abrió a ocho carriles el ${G.fLarga(pp.apertura)}, ${pp.dias_despues_del_plazo} días después del plazo anunciado (${pp.plazo_dias} días).`,
+      `• Costo: de ${usd(pp.monto_inicial_usd)} a más de ${usd(pp.monto_final_usd)} (+${sube} %).`,
+      `• ${G.fLarga(reg.fecha_analisis)}: una crecida inundó la excavación (riesgo crítico según la IA de dIAra).`,
+      `• La cámara dejó de enviar fotos el ${G.fLarga(cam.ultimo_dia)}, ${sinFotos} días antes de la apertura.`,
+      "",
+      "Fuente del plan: prensa (la obra no tiene ficha en MapaInversiones).",
+      `Detalle y fuentes: ${urlBase()}#/obra/${o.id}`,
+    ].join("\n");
+    document.getElementById("wa").innerHTML = bloqueWhatsApp(msg);
+  }
+
+  async function cargarOpcional(nombre) {
+    try { return await cargar(nombre); } catch { return null; }
+  }
+  const avisoSinVision = () => "";
+
+  function galeriaCrecida(R) {
+    const dia = R.fotos.find((f) => f.crecida);
+    if (!dia || !dia.crecida.length) return "";
+    const sel = dia.crecida.filter((_, i, a) => i % Math.ceil(a.length / 8) === 0).slice(0, 8);
+    return `<p class="bajada">Fotos de la cámara esa tarde, cada ~20 minutos. La IA ubicó el pico de la crecida hacia las 14:47.</p>
+      <div class="tira">${sel.map((x) => `<figure><img src="${x.mini}" alt="Foto de la obra el ${G.fLarga(dia.fecha)} a las ${x.hora}" loading="lazy"><figcaption>${x.hora}</figcaption></figure>`).join("")}</div>`;
+  }
+
+  /* ---------- seccion de vision por computadora (DINOv2 + Swin2SR) ---------- */
+  function seccionVision(V, obra) {
+    const R = V.obras[obra];
+    const fotos = R.fotos;
+    const enc = R.encuadres.length - 1;
+    const cuenta = (c) => fotos.filter((x) => x.calidad === c).length;
+    const borrosas = cuenta("borrosa"), inservibles = cuenta("oscura") + cuenta("sobreexpuesta");
+    const nit = V.nitidez.filter((n) => n.obra === obra);
+    return `
+      <section class="tarjeta" aria-labelledby="t-vit-${obra}">
+        <p class="pregunta">¿Cambió algo en la obra? Lo que ve un modelo de visión</p>
+        <h2 id="t-vit-${obra}">Un modelo de visión revisó ${fotos.length} fotos, una por día</h2>
+        <p>Usamos <strong>DINOv2</strong>, un <em>vision transformer</em> de Meta, que resume cada foto en una lista de números. Si dos fotos se parecen, sus números se parecen. Con eso medimos cuánto cambió la escena de un día al siguiente (0 = igual, 1 = totalmente distinta), sin que nadie tenga que revisar las fotos una por una.</p>
+        <div id="g-vit-${obra}" class="grafico"></div>
+        <ul class="leyenda">
+          <li><span class="muestra" style="background:var(--serie-1);border-radius:50%;width:10px;height:10px"></span>foto útil</li>
+          <li><span class="muestra" style="background:var(--serie-2);border-radius:50%;width:10px;height:10px"></span>borrosa (cambio poco confiable)</li>
+          <li><span class="muestra" style="background:var(--texto-2);width:2px;height:14px"></span>la cámara cambió de encuadre</li>
+        </ul>
+        ${aviso("aviso", "Cambio no es avance.", ` Un día de lluvia, una sombra o un camión estacionado también cuentan como cambio. ${enc ? `Además, la cámara cambió de encuadre ${enc} ${enc === 1 ? "vez" : "veces"}: esos saltos no son obra.` : ""} ${inservibles ? `${inservibles} fotos salieron oscuras o totalmente blancas (sobreexpuestas) y no se compararon; otras ${borrosas} salieron borrosas.` : borrosas ? `${borrosas} fotos salieron borrosas.` : ""} Úselo para saber qué días mirar, no para medir.`)}
+        ${R.mapas_cambio.length ? `
+        <h3>¿Dónde cambió? Mapa de cambio por mes</h3>
+        <p class="bajada">El modelo divide cada foto en 256 cuadritos y compara el primero y el último día útil del mes. En naranja, el 30 % de la foto que más cambió: la escala es relativa a cada mes, porque la luz y el color de la cámara también cambian. Un camión que llega o se va cuenta igual que una pared nueva.</p>
+        <label for="sel-mapa-${obra}">Mes</label>
+        <select id="sel-mapa-${obra}">${R.mapas_cambio.map((m, i) => `<option value="${i}"${i === R.mapas_cambio.length - 1 ? " selected" : ""}>${G.MESES[+m.mes.slice(5) - 1]} ${m.mes.slice(0, 4)}</option>`).join("")}</select>
+        <figure class="mapa-cambio" id="mapa-${obra}"></figure>` : ""}
+        ${R.timelapse ? `
+        <h3>La obra en ${Math.round(fotos.filter((x) => x.calidad === "ok" || x.calidad === "borrosa").length / 6)} segundos</h3>
+        <video class="timelapse" controls muted playsinline preload="none" poster="${R.timelapse.replace(".mp4", ".jpg")}" aria-label="Timelapse: una foto por día desde el ${G.fLarga(fotos[0].fecha)} hasta el ${G.fLarga(fotos[fotos.length - 1].fecha)}">
+          <source src="${R.timelapse}" type="video/mp4"></video>
+        <p class="nota">Una foto por día (la más cercana a las 11:00), armado con FFmpeg. Las fotos oscuras o totalmente blancas se omiten.</p>` : ""}
+        ${nit.map((n, i) => `
+        <h3>Ver mejor una foto borrosa</h3>
+        <p class="bajada">${esc(n.que_muestra)} (${G.fLarga(n.fecha)}, ${n.hora}). Arrastre el control para comparar la foto original ampliada con la versión que reconstruyó <strong>Swin2SR</strong>, un transformer entrenado para limpiar fotos comprimidas.</p>
+        <div class="comparador" style="--corte:50%">
+          <img src="${n.antes}" alt="Recorte original ampliado, con bloques de compresión">
+          <img class="despues" src="${n.despues}" alt="El mismo recorte reconstruido por el modelo Swin2SR">
+          <span class="rotulo izq">Original</span><span class="rotulo der">Con IA</span>
+        </div>
+        <label class="sr" for="corte-${obra}-${i}">Mover la división entre original y versión con IA</label>
+        <input type="range" id="corte-${obra}-${i}" class="corte" min="0" max="100" value="50">
+        ${aviso("aviso", "La IA también inventa y borra.", ` Quita los bloques de compresión, pero también puede inventar bordes o borrar detalles finos: en nuestras pruebas borró parte de las varillas de acero. Nitidez medida: ${n.nitidez_antes} antes, ${n.nitidez_despues} después. Sirve para mirar mejor, nunca para contar personas ni medir.`)}`).join("")}
+        ${detallesTabla("Ver los datos en tabla", tablaHTML(["Fecha", "Hora", "Cambio vs. día anterior", "Nitidez", "Calidad"],
+          fotos.map((x) => [G.fLarga(x.fecha), x.hora, x.cambio_dia_previo == null ? "—" : num(x.cambio_dia_previo, 2), num(x.nitidez), x.calidad + (x.nuevo_encuadre ? " · nuevo encuadre" : "")]), [2, 3]))}
+        <p class="nota">Modelos: ${esc(V.modelos.vit)} y ${esc(V.modelos.super_resolucion)} (Hugging Face), ejecutados por <code>pipeline/p4_vision.py</code>. La idea de usar DINOv2 viene del mapa mundial de altura de árboles de Meta (Global Canopy Height), de la lista de herramientas de Pablo Robles.</p>
+      </section>`;
+  }
+
+  function montarVision(V, obra) {
+    const R = V.obras[obra];
+    grafico(`g-vit-${obra}`, (el) => G.serieFechas(el, R.fotos.filter((x) => x.cambio_dia_previo != null), {
+      clave: "cambio_dia_previo", tipo: "puntos", max: Math.max(0.6, ...R.fotos.map((x) => x.cambio_dia_previo || 0)),
+      formatoY: (t) => num(t, 1), descripcion: "Puntos: índice de cambio visual de cada día respecto del día anterior",
+      color: (x) => (x.calidad === "ok" ? "var(--serie-1)" : "var(--serie-2)"),
+      marcas: R.fotos.filter((x) => x.nuevo_encuadre).map((x) => ({ fecha: x.fecha, texto: "", color: "var(--texto-2)" })),
+      tip: (x) => `<b>${fechaLarga(x.fecha)}</b> · ${x.hora}<br>Cambio: ${num(x.cambio_dia_previo, 2)} · ${x.calidad}<br><img src="${x.mini}" alt="" width="200">`,
+    }));
+    const sel = document.getElementById(`sel-mapa-${obra}`);
+    if (sel) {
+      const pintar = () => {
+        const m = R.mapas_cambio[+sel.value];
+        document.getElementById(`mapa-${obra}`).innerHTML = `<img src="${m.imagen}" alt="Izquierda: foto del ${G.fLarga(m.desde)}. Derecha: foto del ${G.fLarga(m.hasta)} con las zonas que cambiaron en naranja" loading="lazy">
+          <figcaption>${G.fLarga(m.desde)} (izquierda) → ${G.fLarga(m.hasta)} (derecha, con el cambio en naranja). Cambio medio: ${num(m.cambio_medio, 2)}.</figcaption>`;
+      };
+      sel.addEventListener("change", pintar);
+      pintar();
+    }
+    main.querySelectorAll(".corte").forEach((r) => r.addEventListener("input", () => r.previousElementSibling.previousElementSibling.style.setProperty("--corte", `${r.value}%`)));
   }
 
   /* =========================================================
@@ -645,13 +879,79 @@
           <li>MapaInversiones no publica la fecha de corte del avance físico ni un cronograma por actividades.</li>
           <li>La Escuela de Limoncito no tiene plan público: no se puede calcular un atraso.</li>
           <li>Los indicadores de actividad (personas, maquinaria) no miden avance físico.</li>
+          <li>El plan del puente sobre el río María Aguilar sale de la prensa (fuente secundaria): no hay contrato ni cronograma oficial publicados. Cada cifra se comprobó contra la copia descargada de la nota.</li>
+          <li>La cadena de bloques prueba que una evaluación no se alteró después de registrarla; no prueba que sea correcta.</li>
+          <li>El índice de cambio del modelo de visión mide cuánto cambió la escena, no el avance: la lluvia, las sombras o un camión también cuentan. La versión nítida de Swin2SR puede inventar o borrar detalles.</li>
+          <li>Las cámaras de dIAra dejaron de subir fotos en abril de 2026; desde entonces no hay evidencia de campo de ninguna de las tres obras.</li>
         </ul>
       </section>
 
+      <section class="tarjeta" aria-labelledby="t-pablo">
+        <p class="pregunta">6 · Herramientas del invitado</p>
+        <h2 id="t-pablo">Lo que usamos de la lista de herramientas de Pablo Robles</h2>
+        <p class="bajada">De <a href="https://josepablorobles.com/tools.html" rel="noopener">josepablorobles.com/tools</a> tomamos herramientas para ver la obra sin depender de una sola cámara ni de una sola persona revisando fotos.</p>
+        ${tablaHTML(["Herramienta", "Cómo la usamos", "Dónde"], [
+          ["Copernicus / Sentinel-2", "Imágenes satelitales abiertas (10 m) de la intersección Taras–La Lima en 2020, 2023 y 2026.", `<a href="#/obra/taras-la-lima">Taras–La Lima</a>`],
+          ["Global Canopy Height (Meta + WRI)", "Ese mapa usa DINOv2, un <em>vision transformer</em>. Usamos el mismo modelo para medir cuánto cambia cada foto de obra y dónde.", `<a href="#/obra/puente-circunvalacion">Puente</a> · <a href="#/obra/limoncito">Limoncito</a>`],
+          ["FFmpeg", "Arma el timelapse de una foto por día.", "Puente · Limoncito"],
+          ["Google Flood Hub y Global Flood Monitoring", "Enlazados para seguir el riesgo de crecida del río María Aguilar, el riesgo que la IA de dIAra marcó como crítico.", `<a href="#/obra/puente-circunvalacion">Puente</a>`],
+        ])}
+        <p class="nota">También usamos Swin2SR (super-resolución) para ver mejor fotos comprimidas. No está en la lista; lo indicamos para no atribuirlo de más.</p>
+      </section>
+
       <section class="tarjeta">
-        <p class="pregunta">5 · Cómo se actualiza</p>
+        <p class="pregunta">7 · Cómo se actualiza</p>
         <h2>Actualización automática</h2>
-        <p>El programa <code>pipeline/ejecutar.py</code> descarga las fuentes, aplica la limpieza, integra y regenera estos archivos. Un flujo de GitHub Actions lo ejecuta cada lunes y publica los cambios; si una fuente cambia, su huella SHA-256 cambia y queda en el historial.</p>
+        <p>El programa <code>pipeline/ejecutar.py</code> descarga las fuentes, aplica la limpieza, integra y regenera estos archivos. Un flujo de GitHub Actions lo ejecuta cada lunes, publica los cambios y envía el <a href="#/avisos">resumen semanal</a> al canal comunitario. Si una fuente cambia, su huella SHA-256 cambia y queda en el historial.</p>
+        <p>El paso de visión (<code>pipeline/p4_vision.py</code>, con PyTorch) no corre en GitHub Actions: es pesado y las cámaras ya no suben fotos. Se ejecuta a mano con <code>python pipeline/ejecutar.py --vision</code>.</p>
+      </section>`;
+  }
+
+  /* =========================================================
+     Vista: avisos (canal comunitario)
+     ========================================================= */
+  async function vistaAvisos() {
+    const [A, C] = await Promise.all([cargarOpcional("avisos"), cargarOpcional("canal")]);
+    document.title = "ObraClara · Avisos";
+    const avisos = (A?.avisos || []).slice().reverse();
+    const ult = avisos[0];
+    const enlace = (url, txt) => (url ? `<a class="btn" href="${esc(url)}" rel="noopener">${txt}</a>` : "");
+    const estadoEnvio = (e) => Object.entries(e || {}).map(([k, v]) => `${k === "whatsapp" ? "WhatsApp" : "Telegram"}: ${v.simulacion ? "no enviado (sin canal configurado)" : v.ok ? "enviado" : `falló (HTTP ${v.estado_http})`}`).join(" · ");
+    main.innerHTML = `
+      <h1>Avisos para la comunidad</h1>
+      <p class="bajada">Cada lunes ObraClara escribe solo un resumen de las tres obras y lo publica en el canal. Nadie tiene que acordarse de enviarlo. Si una fuente pública cambió algo, el aviso lo dice primero.</p>
+      <section class="tarjeta" aria-labelledby="t-seguir">
+        <p class="pregunta">Seguir el canal</p>
+        <h2 id="t-seguir">Recíbalo donde ya está</h2>
+        <div class="canales">
+          ${enlace(C?.whatsapp, "Seguir en WhatsApp")}
+          ${enlace(C?.telegram, "Seguir en Telegram")}
+          <a class="btn" href="avisos.xml">Suscribirse por RSS</a>
+        </div>
+        ${C?.whatsapp ? "" : aviso("info", "El canal de WhatsApp todavía no está abierto.", " El envío ya está programado; falta crear el canal y conectarlo. Mientras tanto, cada aviso queda en esta página y en el RSS.")}
+      </section>
+      ${ult ? `
+      <section class="tarjeta" aria-labelledby="t-ultimo">
+        <p class="pregunta">Último aviso</p>
+        <h2 id="t-ultimo">${fechaLarga(ult.fecha)}</h2>
+        ${bloqueWhatsApp(ult.texto)}
+        <p class="nota">${ult.novedades ? `${ult.novedades} novedades en las fuentes.` : "Sin novedades en las fuentes."} ${estadoEnvio(ult.envio)}.</p>
+      </section>` : aviso("info", "Todavía no hay avisos.", " El primero se genera en la próxima actualización.")}
+      ${avisos.length > 1 ? `
+      <section class="tarjeta">
+        <p class="pregunta">Historial</p>
+        <h2>Avisos anteriores</h2>
+        ${avisos.slice(1).map((a) => `<details><summary>${fechaLarga(a.fecha)} · ${a.novedades} novedades</summary><p class="mensaje-wa">${esc(a.texto)}</p></details>`).join("")}
+      </section>` : ""}
+      <section class="tarjeta">
+        <p class="pregunta">Cómo funciona</p>
+        <h2>Del dato al teléfono, sin intervención</h2>
+        <ol>
+          <li>GitHub Actions ejecuta el pipeline cada lunes a las 6:00 (hora de Costa Rica).</li>
+          <li><code>pipeline/p5_avisos.py</code> compara las fuentes con las de la semana anterior y escribe el mensaje.</li>
+          <li>Lo publica en el canal de WhatsApp (con Whapi.Cloud, porque WhatsApp no tiene una API oficial para canales) y en Telegram (API oficial de bots).</li>
+          <li>No envía dos veces el mismo contenido y guarda todo en el historial y en el RSS.</li>
+        </ol>
       </section>`;
   }
 
@@ -662,6 +962,7 @@
     "obra/taras-la-lima": vistaTaras,
     "obra/puente-circunvalacion": vistaCircunvalacion,
     fuentes: vistaFuentes,
+    avisos: vistaAvisos,
   };
   async function navegar() {
     const ruta = location.hash.replace(/^#\/?/, "").replace(/\/$/, "");

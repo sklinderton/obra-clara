@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-08T01:58:52+00:00",
+  "generado": "2026-12-08T11:34:45-06:00",
   "pasos": [
     {
       "etapa": "Limoncito",
@@ -83,7 +83,49 @@
     {
       "etapa": "MapaInversiones",
       "regla": "Listados paginados unidos en una tabla; espacios sobrantes en nombres eliminados",
-      "registros_afectados": 263
+      "registros_afectados": 264
+    },
+    {
+      "etapa": "Drive dIAra",
+      "regla": "Puente: subcarpetas con nombre AAAAMMDD convertidas a fecha ISO",
+      "registros_afectados": 164,
+      "detalle": "Se ignoran 2 elementos que no son días: imagenes_tratadas, control.csv"
+    },
+    {
+      "etapa": "Drive dIAra",
+      "regla": "Puente: control.csv agregado a fotos por día y por hora (nombre AAAAMMDD-HHMMSS.jpg)",
+      "registros_afectados": 19992,
+      "detalle": "0 filas con nombre de archivo no reconocible se descartan"
+    },
+    {
+      "etapa": "Drive dIAra",
+      "regla": "Limoncito: subcarpetas con nombre AAAA-MM-DD convertidas a fecha ISO",
+      "registros_afectados": 217,
+      "detalle": "Se ignoran 1 elementos que no son días: Pruebas"
+    },
+    {
+      "etapa": "Blockchain obrapublica.info",
+      "regla": "Registros decodificados (campo datosJSON) y reducidos a fecha, riesgos, medición del agua y acciones",
+      "registros_afectados": 1,
+      "detalle": "Red Sepolia Testnet, contrato 0x7681DD612e3Be3B22B673B91445f7Bf417686Da3"
+    },
+    {
+      "etapa": "MapaInversiones",
+      "regla": "Listado nacional: páginas unidas y proyectos repetidos entre páginas eliminados",
+      "registros_afectados": 851,
+      "detalle": "171 páginas"
+    },
+    {
+      "etapa": "Prensa",
+      "regla": "Plan del puente: cada dato comprobado contra la copia descargada de la nota (frase textual)",
+      "registros_afectados": 14,
+      "detalle": "0 datos no se pudieron comprobar y se marcan como no verificados"
+    },
+    {
+      "etapa": "Prensa",
+      "regla": "Fin previsto calculado: inicio + plazo en días",
+      "registros_afectados": 1,
+      "detalle": "2025-07-03 + 380 días = 2026-07-18"
     }
   ]
 }

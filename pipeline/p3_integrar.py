@@ -27,12 +27,13 @@ def buscar(proyectos: list[dict], canton: str, patron: str) -> list[dict]:
     return [p for p in proyectos if p["canton"] == canton and rx.search(sin_tildes(p["nombre"]))]
 
 
-def cruzar_fuentes(proyectos: list[dict]) -> list[dict]:
+def cruzar_fuentes(proyectos: list[dict], nacional: list[dict]) -> list[dict]:
     """Cada cruce queda con su metodo, candidatos y decision explicita."""
     limon = buscar(proyectos, "limon", r"limoncito|cieneguita")
     limon_escuelas = [p for p in limon if re.search(r"escuela|colegio|liceo", sin_tildes(p["nombre"]))]
     taras = buscar(proyectos, "cartago", r"taras|la lima")
-    circ = buscar(proyectos, "san_jose", r"circunvalacion")
+    rx_circ = re.compile(r"circunvalacion|maria aguilar|ruta nacional (no\.? ?|n.? ?)?39\b|proeri|y griega")
+    circ = [p for p in nacional if rx_circ.search(sin_tildes(p["nombre"]))]
     n = Counter(p["canton"] for p in proyectos)
     return [
         {
@@ -60,16 +61,29 @@ def cruzar_fuentes(proyectos: list[dict]) -> list[dict]:
         },
         {
             "obra": "puente-circunvalacion",
-            "proyectos_revisados": n["san_jose"],
-            "fuente_campo": "obrapublica.info/map (San José)",
-            "metodo": f"Búsqueda de 'Circunvalación' en los {n['san_jose']} proyectos del cantón San José (101)",
+            "proyectos_revisados": len(nacional),
+            "fuente_campo": "obrapublica.info/map (San José), Drive de dIAra y registro en blockchain",
+            "metodo": f"1) Identificar la obra: coordenadas de dIAra en OpenStreetMap, fotos de la cámara y prensa. "
+                      f"2) Buscar 'Circunvalación', 'María Aguilar', 'Ruta 39', 'Y Griega' o 'PROERI' en los {len(nacional)} "
+                      f"proyectos de todo el país en MapaInversiones",
             "candidatos": [{"id": p["id"], "nombre": p["nombre"]} for p in circ],
-            "decision": "Sin cruce",
-            "confianza": "Baja",
-            "justificacion": "Hay dos candidatos sobre la Ruta 39, pero la ficha de dIAra solo dice 'Puente Circunvalación', "
-                             "sus coordenadas son las mismas que usa el mapa por defecto y no publica datos. No se asume el cruce.",
+            "decision": "Obra identificada; sin ficha en MapaInversiones",
+            "confianza": "Alta (identificación)",
+            "justificacion": "Las coordenadas de dIAra caen sobre el puente de la Ruta 39 en el río María Aguilar, cerca de la "
+                             "rotonda de la Y Griega (verificado en OpenStreetMap). La carpeta de la cámara en el Drive de dIAra se llama "
+                             "'proeri_proyecto1' y sus fotos muestran la losa del puente en construcción sobre el río; la prensa reporta "
+                             "ahí la reconstrucción del puente con el programa PROERI (fondos del BCIE). Ninguno de los candidatos es esta "
+                             "obra: 23508 y 33200 son pasos a desnivel en Hatillo, 1317 es Circunvalación Norte, 39067 es un puente "
+                             "peatonal y 37482 es otro puente sobre el María Aguilar, en la Ruta 221 (Curridabat). El plan se toma de la "
+                             "prensa, con cada dato comprobado contra la nota descargada.",
         },
     ]
+
+
+def dato(plan: dict, clave: str):
+    """Valor de un dato del plan de prensa (solo si se comprobo contra la nota)."""
+    d = next(x for x in plan["datos"] if x["clave"] == clave)
+    return d["valor"] if d["verificado"] else "¿?"
 
 
 def semana_iso(fecha: str) -> str:
@@ -113,10 +127,15 @@ def main() -> None:
     mi = leer_json(PROCESADOS / "mideplan_18394.json")
     mapas = leer_json(PROCESADOS / "obrapublica_obras.json")
     proyectos = leer_json(PROCESADOS / "mideplan_proyectos.json")
+    nacional = leer_json(PROCESADOS / "mideplan_nacional.json")
     bitacora = leer_json(PROCESADOS / "bitacora_limpieza.json")
     descargas = leer_json(REGISTRO_DESCARGAS)
+    camara = leer_json(PROCESADOS / "puente_camara.json")
+    plan_p = leer_json(PROCESADOS / "puente_plan.json")
+    cadena = leer_json(PROCESADOS / "blockchain_registros.json")
+    limo_drive = leer_json(PROCESADOS / "limoncito_drive.json")
 
-    cruces = cruzar_fuentes(proyectos)
+    cruces = cruzar_fuentes(proyectos, nacional)
     escribir_json(PROCESADOS / "cruce_fuentes.json", cruces)
 
     ok = [i for i in imgs if i["analizable"]]
@@ -148,6 +167,8 @@ def main() -> None:
             "dias_con_imagenes": meta["dias_con_datos"],
             "imagenes": len(imgs),
             "plan_oficial": None,
+            "archivo_drive": {"primer_dia": limo_drive["primer_dia"], "ultimo_dia": limo_drive["ultimo_dia"],
+                              "dias": limo_drive["dias_con_carpeta"], "carpeta": limo_drive["carpeta"]},
             "url_origen": "https://www.obrapublica.info/limoncito",
         },
         {
@@ -178,19 +199,23 @@ def main() -> None:
         },
         {
             "id": "puente-circunvalacion",
-            "nombre": "Puente Circunvalación",
-            "nombre_alterno": None,
-            "que_es": mapas["Puente Circunvalación"]["descripcion"],
-            "ubicacion": "San José (ubicación exacta no publicada)",
+            "nombre": "Puente sobre el río María Aguilar",
+            "nombre_alterno": "Puente Circunvalación (obrapublica.info)",
+            "que_es": f"Cambio de dos alcantarillas por un puente de {dato(plan_p, 'ancho_m')} m de ancho y "
+                      f"{dato(plan_p, 'longitud_m')} m de largo, de ocho carriles",
+            "ubicacion": "Circunvalación (Ruta 39), cerca de la rotonda de la Y Griega, San José",
             "lat": mapas["Puente Circunvalación"]["lat"], "lon": mapas["Puente Circunvalación"]["lon"],
-            "coordenadas_aprox": True,
-            "ejecutor": None,
-            "fuentes": ["dIAra (CGR)"],
-            "evidencia_desde": None,
-            "evidencia_hasta": None,
-            "dias_con_imagenes": 0,
-            "imagenes": 0,
+            "coordenadas_aprox": False,
+            "ejecutor": f"{plan_p['ejecutor']} · {plan_p['financiamiento']}",
+            "fuentes": ["dIAra (CGR)", "Prensa"],
+            "evidencia_desde": camara["primer_dia"],
+            "evidencia_hasta": camara["ultimo_dia"],
+            "dias_con_imagenes": camara["dias_con_carpeta"],
+            "imagenes": camara["fotos_en_control"],
             "plan_oficial": None,
+            "plan_prensa": {k: plan_p[k] for k in ("inicio", "plazo_dias", "fin_previsto", "apertura", "dias_despues_del_plazo",
+                                                    "avance_reportado", "fecha_avance", "plazo_transcurrido_al_reporte",
+                                                    "monto_inicial_usd", "monto_final_usd")},
             "url_origen": "https://www.obrapublica.info/map?city=San%20Jos%C3%A9%2C%20Costa%20Rica",
         },
     ]
@@ -208,6 +233,12 @@ def main() -> None:
         "imagenes": [{k: i.get(k) for k in campos_img if i.get(k) not in (None, [], "")} for i in imgs],
     }, compacto=True)
     escribir_json(WEB_DATOS / "taras.json", {"diara": taras, "mideplan": mi}, compacto=True)
+    escribir_json(WEB_DATOS / "puente.json", {"camara": camara, "plan": plan_p, "blockchain": cadena}, compacto=True)
+    escribir_json(WEB_DATOS / "archivo_drive.json", {"limoncito": {k: v for k, v in limo_drive.items() if k != "dias"}
+                                                     | {"dias": [d["fecha"] for d in limo_drive["dias"]]}}, compacto=True)
+    vision = PROCESADOS / "vision.json"
+    if vision.exists():  # lo genera el paso 4 (opcional, con modelos de vision)
+        escribir_json(WEB_DATOS / "vision.json", leer_json(vision), compacto=True)
 
     procedencia = {
         "generado": ahora_iso(),
@@ -233,7 +264,9 @@ def escribir_procedencia_md(p: dict, conf: dict) -> None:
         "| Fuente | Archivos | Qué aporta |",
         "|---|---:|---|",
         f"| obrapublica.info (CGR, dIAra) | {por_fuente['obrapublica.info (CGR - dIAra)']} | Análisis por imagen hecho por IA, resúmenes diarios, metadatos de obras, serie del tablero Taras–La Lima |",
-        f"| MapaInversiones (MIDEPLAN) | {por_fuente['MapaInversiones (MIDEPLAN)']} | Costo, fases con fechas, avance físico y financiero; listados por cantón para el cruce |",
+        f"| MapaInversiones (MIDEPLAN) | {por_fuente['MapaInversiones (MIDEPLAN)']} | Costo, fases con fechas, avance físico y financiero; listados por cantón y nacional para el cruce |",
+        f"| Google Drive de dIAra (CGR) | {por_fuente['Google Drive de dIAra (CGR)']} | Carpetas públicas con las fotos crudas de las cámaras del puente y de Limoncito; control.csv del puente |",
+        f"| Prensa (fuente secundaria) | {por_fuente['Prensa (fuente secundaria)']} | Plan del puente sobre el río María Aguilar (inicio, plazo, monto, apertura), que no tiene ficha en MapaInversiones |",
         "",
         "Cada archivo crudo tiene URL, fecha y hora de descarga, estado HTTP, tamaño y huella SHA-256 en "
         "`datos/crudos/_registro_descargas.json`. Muestra:",
@@ -280,6 +313,12 @@ def escribir_procedencia_md(p: dict, conf: dict) -> None:
         "- El CSV que usa el chatbot (`predictions_final.csv`) no es descargable; la serie de Taras–La Lima solo trae 5 de los días que cita.",
         "- MapaInversiones no publica la fecha de corte del avance físico ni un cronograma por actividades.",
         "- La Escuela de Limoncito no aparece en MapaInversiones: no hay plan oficial con qué comparar el avance observado.",
+        "- El puente sobre el río María Aguilar tampoco tiene ficha en MapaInversiones: su plan viene de la prensa (fuente secundaria); "
+        "cada dato se comprueba contra la copia descargada de la nota, pero no es un dato oficial.",
+        "- El registro en blockchain (red de pruebas Sepolia) garantiza que la evaluación de riesgo no se modificó después de registrarse; "
+        "no garantiza que la evaluación de la IA sea correcta.",
+        "- Los índices de cambio visual (DINOv2) y las imágenes con más nitidez (Swin2SR) son ayudas para mirar, no mediciones de avance: "
+        "un cambio de luz o de encuadre también cuenta como cambio, y la super-resolución puede inventar detalle.",
         "- Las imágenes se enlazan desde obrapublica.info; si el servidor las retira, la web muestra un aviso en su lugar.",
         "",
     ]

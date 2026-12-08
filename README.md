@@ -16,15 +16,22 @@ obra-clara/
 ├── pipeline/                 # Preparación de datos (Python 3.10+, solo biblioteca estándar)
 │   ├── p1_descargar.py       # 1. Extracción: descarga cruda + registro de procedencia (URL, hora, SHA-256)
 │   ├── p2_transformar.py     # 2. Limpieza y transformación por fuente + bitácora de reglas
+│   ├── p2b_fuentes_nuevas.py # 2b. Drive de dIAra, blockchain, listado nacional y prensa (puente)
 │   ├── p3_integrar.py        # 3. Cruce entre fuentes, indicadores y datos para la web
-│   └── ejecutar.py           # Corre los tres pasos
+│   ├── p4_vision.py          # 4. (opcional) DINOv2 + Swin2SR + FFmpeg sobre las fotos del Drive
+│   ├── p5_avisos.py          # 5. Resumen semanal: canal de WhatsApp/Telegram + RSS
+│   ├── satelite_sentinel2.py # Extra: recortes Sentinel-2 de Taras–La Lima
+│   ├── requisitos-vision.txt # Dependencias solo para el paso 4
+│   └── ejecutar.py           # Corre los pasos en orden
 ├── datos/
 │   ├── crudos/               # Archivos tal como se descargaron (no se editan)
 │   │   └── _registro_descargas.json
 │   └── procesados/           # Tablas limpias (CSV/JSON), bitácora y cruce de fuentes
 ├── web/                      # Sitio estático (HTML + CSS + JS sin dependencias)
 │   ├── index.html, estilos.css, graficos.js, app.js
-│   └── datos/                # JSON generados por el pipeline
+│   ├── avisos.xml            # RSS de los avisos semanales (generado)
+│   ├── medios/               # Timelapses, mapas de cambio, comparaciones de nitidez e imágenes satelitales
+│   └── datos/                # JSON generados por el pipeline (+ canal.json, enlaces del canal)
 ├── PROCEDENCIA.md            # Registro legible de fuentes, limpieza y cruces (generado)
 └── .github/workflows/actualizar-datos.yml   # Actualización automática semanal
 ```
@@ -34,6 +41,9 @@ obra-clara/
 ```bash
 python pipeline/ejecutar.py                 # descarga todo y regenera (unos 2 minutos)
 python pipeline/ejecutar.py --sin-descarga  # solo reprocesa los datos crudos guardados
+pip install -r pipeline/requisitos-vision.txt
+python pipeline/ejecutar.py --sin-descarga --vision   # agrega el paso 4 (descarga ~400 fotos, 20-40 min en CPU)
+python pipeline/p4_vision.py --rehacer-medios        # rehace mapas, nitidez y miniaturas sin volver a listar el Drive
 python -m http.server 8765 --directory web  # abrir http://localhost:8765
 ```
 
@@ -48,7 +58,11 @@ basta con GitHub Pages apuntando a la carpeta `web/`.
 | obrapublica.info – tablero Taras–La Lima | Serie de detecciones diarias (5 días de 2024) | Datos incrustados en el HTML del tablero |
 | obrapublica.info – mapas | Nombre, descripción, coordenadas y enlaces de cada obra | Código del mapa (Folium) |
 | MapaInversiones (MIDEPLAN) – proyecto 18394 | Costo, fases con fechas, avance físico y financiero | Atributos `data-profile` y `data-avance` de la ficha |
-| MapaInversiones – listados por cantón | Búsqueda de correspondencias entre obras | `/api/serviciosproyectos/listado` |
+| MapaInversiones – listados por cantón y nacional | Búsqueda de correspondencias entre obras (851 proyectos) | `/api/serviciosproyectos/listado` |
+| Google Drive público de dIAra (CGR) | Archivo completo de las cámaras: ~20 000 fotos del puente (2 oct 2025 – 17 abr 2026) y 217 días de Limoncito | `embeddedfolderview` y `control.csv` |
+| obrapublica.info/blockchain | Evaluación de riesgo por IA de la crecida del 23 oct 2025, registrada en Sepolia | `/api/blockchain/obras` |
+| Prensa (fuente secundaria) | Plan, monto y apertura del puente sobre el río María Aguilar | 6 notas descargadas; cada cifra se comprueba contra su frase textual |
+| Copernicus Sentinel-2 (ESA) | Imágenes satelitales de Taras–La Lima (2020, 2023, 2026) | Catálogo STAC de Element 84 |
 
 El detalle completo (cada archivo con su huella, cada regla de limpieza y cada cruce con su confianza) está en
 [PROCEDENCIA.md](PROCEDENCIA.md).
@@ -63,15 +77,36 @@ El detalle completo (cada archivo con su huella, cada regla de limpieza y cada c
 | ¿Cuánta gente trabajó? | Rango diario (mín.–máx.) con mediana y tramo rayado “sin imágenes” | Reemplaza el gráfico desordenado y el circular del tablero original; el hueco no se lee como “cero trabajo” |
 | ¿Qué tan confiables son los datos? | Barras de porcentaje de problemas de calidad | Divulga la incertidumbre en vez de esconderla |
 | ¿Puedo comprobarlo? | Calendario de días disponibles + visor de foto junto a la lectura de la IA | Resuelve el selector de fechas confuso de la prueba de usabilidad |
-| ¿Qué me llega sin entrar? | Resumen semanal y alerta listos para WhatsApp | Canal complementario propuesto en la Fase II |
+| ¿Va según lo planeado? (puente) | Cronología: plazo anunciado, tiempo real, periodo con cámara y periodo sin cámara | Las tres duraciones comparten eje; el hueco de evidencia queda a la vista |
+| ¿Cambió algo en la obra? | Índice de cambio diario (DINOv2) con marcas de cambio de encuadre, mapa de cambio por mes y timelapse | Resume miles de fotos sin revisarlas una por una; separa cambio real de cambio de cámara |
+| ¿Puedo ver mejor una foto mala? | Comparador original/Swin2SR con aviso de alucinación | Ayuda a mirar, sin presentar la IA como medición |
+| ¿Qué me llega sin entrar? | Resumen semanal automático en canal de WhatsApp/Telegram + RSS, y mensajes con botón por obra | Canal complementario propuesto en la Fase II, ahora sin intervención manual |
 
 Accesibilidad: tipografía Atkinson Hyperlegible, botón “A+” para agrandar el texto, alertas con ícono y texto
 (nunca solo color), tooltips accesibles con teclado, tabla de datos bajo cada gráfico, modo oscuro y nada que
 desaparezca solo.
+
+## Canal comunitario (WhatsApp y Telegram)
+
+El flujo de GitHub Actions corre cada lunes y `pipeline/p5_avisos.py` publica el resumen. Para activarlo:
+
+1. Crear el canal de WhatsApp (WhatsApp → Novedades → Canales → Crear canal) y, si se quiere, un canal de Telegram.
+2. WhatsApp no tiene API oficial para publicar en canales: crear una cuenta en [Whapi.Cloud](https://whapi.cloud),
+   vincular el número administrador del canal y obtener el token y el ID del canal (termina en `@newsletter`).
+   Para Telegram, crear un bot con @BotFather y hacerlo administrador del canal.
+3. En GitHub → Settings → Secrets and variables → Actions, agregar `WHAPI_TOKEN`, `WHATSAPP_CANAL`,
+   `TELEGRAM_BOT_TOKEN` y `TELEGRAM_CANAL` (solo los del canal que se use).
+4. Poner el enlace público del canal en `web/datos/canal.json` para que aparezca en la página `#/avisos`.
+
+Sin credenciales el paso funciona en modo simulación: genera el aviso, el historial y el RSS, pero no envía nada.
 
 ## Limitaciones
 
 - dIAra no publica cajas de detección ni la confianza del modelo, por lo que no se pueden marcar detecciones sobre la foto.
 - MapaInversiones no publica la fecha de corte del avance físico.
 - La Escuela de Limoncito no aparece en MapaInversiones: no hay plan oficial con qué comparar.
-- Las imágenes se enlazan desde obrapublica.info; si el servidor las retira, el visor muestra un aviso.
+- Las imágenes se enlazan desde obrapublica.info y Google Drive; si se retiran, el visor muestra un aviso.
+- El plan del puente sobre el río María Aguilar viene de la prensa: no hay contrato ni cronograma oficiales publicados.
+- Las cámaras de dIAra dejaron de subir fotos en abril de 2026.
+- El índice de cambio de DINOv2 no mide avance, y Swin2SR puede inventar o borrar detalles.
+- El paso de visión no corre en GitHub Actions (necesita PyTorch y descargar cientos de fotos).

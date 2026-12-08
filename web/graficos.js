@@ -301,5 +301,94 @@
     });
   }
 
-  window.Graficos = { etapasPorSemana, personasPorDia, barrasH, plazoVsAvance, gantt, lineas, conTip, fCorta, fLarga, MESES };
+  /* =================================================================
+     7. Cronologia: barras de periodo (plan, realidad, evidencia) sobre un
+        mismo eje de tiempo, con eventos puntuales y "hoy"
+     ================================================================= */
+  const ms = (iso) => new Date(iso + "T12:00").getTime();
+  function ejeMeses(s, x, t0, t1, y0, y1, ancho) {
+    const d = new Date(t0); d.setDate(1); d.setMonth(d.getMonth() + 1);
+    const paso = ancho < 520 ? 3 : ancho < 760 ? 2 : 1;
+    for (; d.getTime() <= t1; d.setMonth(d.getMonth() + 1)) {
+      const xx = x(d.getTime());
+      const enero = d.getMonth() === 0;
+      s.appendChild(el("line", { x1: xx, x2: xx, y1: y0, y2: y1, class: enero ? "eje" : "rejilla" }));
+      if (d.getMonth() % paso === 0) s.appendChild(el("text", { x: xx + 3, y: y1 + 15, class: enero ? "t-fuerte" : "t-suave" }, enero ? String(d.getFullYear()) : MESES[d.getMonth()]));
+    }
+  }
+  function cronologia(cont, filas, eventos, hoyISO, opc = {}) {
+    const fila = 44, top = 8, alturaEv = 26 * eventos.length;
+    const { s, ancho } = lienzo(cont, top + filas.length * fila + 26 + alturaEv, opc.descripcion || "Cronología");
+    const pat = rayado(s, "cron-rayado");
+    const fechas = filas.flatMap((f) => [f.desde, f.hasta]).concat(eventos.map((e) => e.fecha), [hoyISO]).map(ms);
+    const t0 = Math.min(...fechas) - 20 * 864e5, t1 = Math.max(...fechas) + 20 * 864e5;
+    const x = lineal(t0, t1, 4, ancho - 6);
+    const yEje = top + filas.length * fila;
+    ejeMeses(s, x, t0, t1, top, yEje, ancho);
+    filas.forEach((f, i) => {
+      const y0 = top + i * fila;
+      const xi = x(ms(f.desde)), xf = x(ms(f.hasta));
+      const b = el("rect", { x: xi, y: y0 + 20, width: Math.max(3, xf - xi), height: 14, rx: 4, fill: f.rayado ? pat : f.color,
+        stroke: f.rayado ? f.color : null, "stroke-width": f.rayado ? 1.5 : null });
+      conTip(b, f.tip);
+      s.appendChild(b);
+      const der = xi > ancho * 0.5;
+      s.appendChild(el("text", { x: der ? xf : xi, y: y0 + 14, "text-anchor": der ? "end" : "start", class: "t-fuerte" }, f.etiqueta));
+    });
+    eventos.forEach((e, i) => {
+      const xx = x(ms(e.fecha));
+      const yt = yEje + 30 + i * 26;
+      s.appendChild(el("line", { x1: xx, x2: xx, y1: top + 4, y2: yt - 12, stroke: e.color || "var(--texto-2)", "stroke-width": 1.2, "stroke-dasharray": "3 3" }));
+      const m = el("circle", { cx: xx, cy: yt - 12, r: 5, fill: e.color || "var(--texto-2)", stroke: "var(--superficie)", "stroke-width": 2 });
+      conTip(m, e.tip || `<b>${fLarga(e.fecha)}</b><br>${e.texto}`);
+      s.appendChild(m);
+      const der = xx > ancho * 0.6;
+      s.appendChild(el("text", { x: der ? xx - 9 : xx + 9, y: yt - 8, "text-anchor": der ? "end" : "start" }, `${fCorta(e.fecha)} · ${e.texto}`));
+    });
+    const xh = x(ms(hoyISO));
+    if (xh < ancho) {
+      s.appendChild(el("line", { x1: xh, x2: xh, y1: top, y2: yEje, stroke: "var(--texto)", "stroke-width": 1.5 }));
+      s.appendChild(el("text", { x: xh - 4, y: top + 10, "text-anchor": "end", class: "t-fuerte" }, "Hoy"));
+    }
+  }
+
+  /* =================================================================
+     8. Serie diaria sobre eje de tiempo continuo (barras o puntos), con
+        marcas verticales para eventos (cambio de encuadre, crecida...)
+     ================================================================= */
+  function serieFechas(cont, puntos, opc) {
+    const alto = opc.alto || 200;
+    const { s, ancho } = lienzo(cont, alto, opc.descripcion || "Serie diaria");
+    const m = { t: 14, r: 10, b: 30, l: 36 };
+    const val = puntos.map((p) => p[opc.clave]).filter((v) => v != null);
+    const ticks = ticksLimpios(opc.max ?? Math.max(...val), 3);
+    const vmax = ticks[ticks.length - 1];
+    const t0 = ms(opc.desde || puntos[0].fecha) - 3 * 864e5, t1 = ms(opc.hasta || puntos[puntos.length - 1].fecha) + 3 * 864e5;
+    const x = lineal(t0, t1, m.l, ancho - m.r);
+    const y = lineal(0, vmax, alto - m.b, m.t);
+    ticks.forEach((t) => {
+      s.appendChild(el("line", { x1: m.l, x2: ancho - m.r, y1: y(t), y2: y(t), class: t === 0 ? "eje" : "rejilla" }));
+      s.appendChild(el("text", { x: m.l - 6, y: y(t) + 4, "text-anchor": "end" }, opc.formatoY ? opc.formatoY(t) : String(t)));
+    });
+    ejeMeses(s, x, t0, t1, m.t, alto - m.b, ancho);
+    (opc.marcas || []).forEach((mk) => {
+      const xx = x(ms(mk.fecha));
+      s.appendChild(el("line", { x1: xx, x2: xx, y1: m.t - 6, y2: alto - m.b, stroke: mk.color || "var(--texto-2)", "stroke-width": 1.5, "stroke-dasharray": "4 3" }));
+      const t = el("text", { x: xx + 4, y: m.t + 4, class: "t-fuerte", fill: mk.color }, mk.texto);
+      s.appendChild(t);
+    });
+    const anchoBarra = Math.max(1.5, (x(t0 + 864e5) - x(t0)) * 0.75);
+    puntos.forEach((p) => {
+      const v = p[opc.clave];
+      if (v == null) return;
+      const color = typeof opc.color === "function" ? opc.color(p) : opc.color;
+      const n = opc.tipo === "puntos"
+        ? el("circle", { cx: x(ms(p.fecha)), cy: y(v), r: 3.2, fill: color })
+        : el("rect", { x: x(ms(p.fecha)) - anchoBarra / 2, y: y(v), width: anchoBarra, height: Math.max(0.5, y(0) - y(v)), fill: color });
+      if (opc.tip) conTip(n, opc.tip(p));
+      s.appendChild(n);
+    });
+  }
+
+  window.Graficos = { etapasPorSemana, personasPorDia, barrasH, plazoVsAvance, gantt, lineas, cronologia, serieFechas, conTip, fCorta, fLarga, MESES };
 })();

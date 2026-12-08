@@ -1,0 +1,54 @@
+{
+  "contrato": "0x7681DD612e3Be3B22B673B91445f7Bf417686Da3",
+  "red": "Sepolia Testnet",
+  "ultimo_bloque": 12296750,
+  "registros": [
+    {
+      "id": "1",
+      "activo": true,
+      "fecha_analisis": "2025-10-23",
+      "registrado": "2025-11-02T21:48:36+00:00",
+      "registrado_por": "0x99BAbEDBe0D2000a7f4f794C2d7059eA3b50e072",
+      "red": "Sepolia Testnet",
+      "lat": 9.916088,
+      "lon": -84.067517,
+      "tipo_obra": "Canalización/Modificación de cauce bajo una carretera/viaducto existente.",
+      "fase_observada": "Movimiento de tierras, cimentaciones y construcción de estructuras de contención/muros. Se observan encofrados y armaduras de refuerzo.",
+      "riesgos": [
+        {
+          "categoria": "Hidrológico",
+          "severidad": "Crítica",
+          "descripcion": "Aumento extremo y rápido del caudal del río/drenaje debido a lluvia intensa (evidente en la secuencia temporal). El nivel de agua inunda las cotas bajas de la excavación y alcanza niveles críticos."
+        },
+        {
+          "categoria": "Geotécnico",
+          "severidad": "Alta",
+          "descripcion": "Erosión y posible falla de los taludes de tierra expuestos debido a la saturación rápida y la socavación por el flujo. El agua impacta directamente los taludes."
+        },
+        {
+          "categoria": "Operativo/SST",
+          "severidad": "Crítica",
+          "descripcion": "Riesgo de ahogamiento/arrastre de personal por el caudal y velocidad de la crecida. Riesgo inminente en la zona del canal y la escalera lateral."
+        }
+      ],
+      "medicion_agua": {
+        "elementoMedido": "Nivel máximo de agua (respecto al fondo del canal seco, en el pico de crecida ~14:47)",
+        "estimacion": "~2.5 - 3.0 metros de altura",
+        "justificacionEscala": "El nivel del agua está muy cerca de la parte superior del muro de contención existente o al menos 1.5 veces la altura de una SUV promedio. La inundación de la zona de trabajo es total.",
+        "objetoReferencia": "Altura de la pared de contención de hormigón a la derecha (estimada a 3-4 metros) y altura de una camioneta tipo SUV (~1.8m)."
+      },
+      "acciones_inmediatas": [
+        "Paralización de trabajos en zonas de riesgo inminente.",
+        "Evacuación de personal de cotas bajas.",
+        "Aseguramiento de maquinaria y materiales."
+      ],
+      "acciones_preventivas": [
+        "Instalación de sistema de monitoreo de nivel de agua (alerta temprana).",
+        "Revisión y actualización del plan de emergencia del sitio.",
+        "Construcción de defensas temporales de mayor capacidad (ej. ataguías o diques de contención) para proteger la excavación principal."
+      ],
+      "video": "https://www.youtube.com/watch?v=zZ6gC6C7W1A"
+    }
+  ],
+  "explorador": "https://sepolia.etherscan.io/address/0x7681DD612e3Be3B22B673B91445f7Bf417686Da3"
+}

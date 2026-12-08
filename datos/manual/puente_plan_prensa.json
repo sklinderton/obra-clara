@@ -1,0 +1,22 @@
+{
+  "_que_es": "Plan del puente sobre el rio Maria Aguilar en Circunvalacion (RN 39), armado a mano a partir de notas de prensa porque la obra no tiene ficha en MapaInversiones. Cada dato lleva la nota de donde sale y una frase textual; el paso 2 comprueba que cada frase aparezca en la copia descargada de la nota (datos/crudos/prensa/). Si una frase no aparece, el dato se marca como no verificado.",
+  "obra": "Reconstrucción del puente sobre el río María Aguilar en Circunvalación (Ruta Nacional 39), cerca de la rotonda de la Y Griega",
+  "ejecutor": "MOPT y CONAVI",
+  "financiamiento": "Programa PROERI, con fondos del BCIE",
+  "datos": [
+    {"clave": "inicio", "valor": "2025-07-03", "texto": "Inicio de la demolición y reconstrucción", "nota": "observador_2025-07-03", "frase": "dieron inicio este jueves"},
+    {"clave": "plazo_dias", "valor": 380, "texto": "Plazo de construcción", "nota": "elmundo_2025-07-03", "frase": "380 días"},
+    {"clave": "monto_contrato_usd", "valor": 4657297.54, "texto": "Monto anunciado al iniciar", "nota": "observador_2025-07-03", "frase": "4.657.297,54"},
+    {"clave": "fases_iniciales", "valor": 4, "texto": "Fases previstas al iniciar", "nota": "observador_2025-07-03", "frase": "cuatro fases"},
+    {"clave": "avance_reportado", "valor": 25, "fecha": "2025-11-16", "texto": "Avance físico informado por el MOPT", "nota": "observador_2025-11-16", "frase": "25% de avance"},
+    {"clave": "monto_nov_2025_usd", "valor": 5340000, "fecha": "2025-11-16", "texto": "Monto mencionado en noviembre de 2025", "nota": "observador_2025-11-16", "frase": "5,34 millones"},
+    {"clave": "fases_reorganizadas", "valor": 3, "fecha": "2026-03-05", "texto": "La obra se reorganizó en tres fases en lugar de cuatro", "nota": "observador_2026-03-05", "frase": "tres fases"},
+    {"clave": "apertura", "valor": "2026-08-12", "texto": "Apertura del puente a ocho carriles", "nota": "observador_2026-08-12", "frase": "ocho carriles"},
+    {"clave": "monto_final_usd", "valor": 5300000, "fecha": "2026-08-12", "texto": "Monto mencionado al abrir (\"superior a\")", "nota": "observador_2026-08-12", "frase": "5,3 millones"},
+    {"clave": "ancho_m", "valor": 44, "texto": "Ancho de la nueva estructura", "nota": "observador_2026-08-12", "frase": "44 metros de ancho"},
+    {"clave": "longitud_m", "valor": 20, "texto": "Longitud de la nueva estructura", "nota": "observador_2026-08-12", "frase": "20 metros de longitud"},
+    {"clave": "reemplaza", "valor": "dos alcantarillas", "texto": "Lo que sustituye", "nota": "observador_2026-08-12", "frase": "dos alcantarillas"},
+    {"clave": "declaracion_plazo", "valor": "antes de lo previsto", "texto": "Lo que dijo el MOPT sobre el plazo al abrir", "nota": "observador_2026-08-12", "frase": "antes de lo previsto"},
+    {"clave": "transito_regulado_meses", "valor": 13, "texto": "Meses con tránsito regulado", "nota": "crhoy_2026-08-12", "frase": "13 meses"}
+  ]
+}

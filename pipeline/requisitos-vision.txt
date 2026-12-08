@@ -1,0 +1,8 @@
+# Dependencias del paso 4 (modelos de vision). El resto del pipeline solo usa la biblioteca estandar.
+# Instalar con: pip install -r pipeline/requisitos-vision.txt  (en Windows/Linux sin GPU, torch de CPU basta)
+torch>=2.6
+transformers>=4.48
+pillow>=10
+numpy>=1.26
+imageio>=2.34
+imageio-ffmpeg>=0.5

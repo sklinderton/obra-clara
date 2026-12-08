@@ -40,7 +40,8 @@ de 265 proyectos de los cantones de Limón, Cartago y San José, que usamos para
    - Taras–La Lima corresponde al proyecto 18394, con confianza alta: el nombre coincide y las coordenadas
      corresponden a La Lima de Taras, según OpenStreetMap.
    - La Escuela de Limoncito no aparece en MapaInversiones.
-   - El Puente Circunvalación tiene dos candidatos que no se asumen.
+   - El Puente Circunvalación no tiene ficha en MapaInversiones (se revisaron los 851 proyectos del listado
+     nacional). Se identificó por otras fuentes; vea la sección 3.
 
    Con los datos integrados se calculan indicadores de frescura (días desde la última imagen), completitud (días
    hábiles cubiertos) y confiabilidad (imágenes analizables, visibilidad mala, etapa no determinable y días
@@ -94,6 +95,74 @@ funcional:
 - Las detecciones que no se podían verificar se muestran junto a su foto, con el aviso de que dIAra no publica
   dónde detectó a cada persona.
 
+## 3. Revisión del prototipo: qué le faltaba y qué agregamos
+
+Revisamos el prototipo contra las preguntas orientadoras y la retroalimentación. Encontramos cuatro brechas.
+
+| Brecha | Por qué importaba | Qué hicimos |
+|---|---|---|
+| El Puente Circunvalación aparecía “sin datos” | Una de las tres obras no respondía ninguna pregunta | La identificamos con tres fuentes nuevas y le hicimos una ficha completa |
+| Las fotos solo se usaban a través del análisis de dIAra | Miles de fotos sin revisar; dependencia de una sola IA que no publica su error | Agregamos visión por computadora propia: DINOv2 y Swin2SR |
+| El mensaje de WhatsApp dependía de que alguien lo enviara | Un canal que nadie alimenta deja de existir | Lo automatizamos: canal comunitario cada lunes, con historial y RSS |
+| No usábamos herramientas del invitado | Puntos extra del curso; además, faltaba evidencia independiente de las cámaras | Usamos Sentinel-2, la idea de Global Canopy Height (DINOv2), FFmpeg y monitores de crecidas |
+
+**El puente, resuelto.** Es el puente de la Circunvalación (Ruta 39) sobre el río María Aguilar, cerca de la
+rotonda de la Y Griega. Lo ejecutan el MOPT y el CONAVI con el programa PROERI (fondos del BCIE). Tres fuentes
+lo documentan:
+
+- El Drive público de dIAra tiene la carpeta “proeri_proyecto1”, con unas 20 000 fotos de su cámara entre el
+  2 de octubre de 2025 y el 17 de abril de 2026.
+- obrapublica.info/blockchain registra una evaluación de riesgo por IA de la crecida del 23 de octubre de 2025.
+- La prensa, como fuente secundaria, da el plan: inicio el 3 de julio de 2025, plazo de 380 días y
+  US$ 4,66 millones. Al abrir, el 12 de agosto de 2026, costó más de US$ 5,3 millones.
+
+Cada cifra de prensa se comprueba automáticamente contra la frase textual en la copia descargada de la nota. La
+ficha muestra lo que el discurso oficial no dice:
+
+- Abrió 25 días después del plazo anunciado, aunque el MOPT habló de “antes de lo previsto”.
+- El costo subió un 14 %.
+- En noviembre de 2025 informó un 25 % de avance cuando ya había pasado el 36 % del plazo.
+- La cámara se apagó cuatro meses antes de la apertura.
+
+**Visión por computadora (`pipeline/p4_vision.py`).** Tomamos una foto por día del archivo del Drive, la más
+cercana a las 11:00, y aplicamos dos modelos.
+
+- **DINOv2 ViT-S/14**, un *vision transformer* de Meta. Es el mismo modelo que usa el mapa Global Canopy Height
+  de la lista de Pablo Robles. Con él calculamos tres cosas:
+  - Un índice de cambio entre días: 1 menos la similitud coseno de los vectores de cada foto.
+  - Mapas de cambio por mes: comparamos los 256 parches de cada foto y marcamos en naranja dónde cambió.
+  - Los cambios de encuadre de la cámara, para no confundirlos con obra.
+- **Swin2SR**, un transformer de super-resolución ×4 para fotos comprimidas. Permite ver mejor un recorte, con
+  un aviso explícito: el modelo también inventa y borra detalles.
+
+Con FFmpeg armamos un timelapse por obra. La calidad de cada foto se mide con el brillo y la varianza del
+laplaciano; las fotos borrosas se distinguen por color en el gráfico.
+
+Analizamos 161 fotos del puente y 215 de Limoncito. El análisis encontró un problema que el portal no muestra:
+en Limoncito, 47 fotos de septiembre y octubre de 2025 están totalmente blancas (sobreexpuestas) y 4 están
+oscuras. Esas fotos no se comparan, porque inventarían cambios de encuadre. Los mapas de cambio usan una escala
+relativa a cada mes (del percentil 70 al 98 del cambio por parche). Con una escala fija, la luz y el color de la
+cámara pintaban casi toda la foto.
+
+**Canal comunitario automatizado (`pipeline/p5_avisos.py`).** Cada lunes, el mismo flujo de GitHub Actions que
+actualiza los datos hace lo siguiente:
+
+- Arma un resumen de las tres obras.
+- Lo compara con el de la semana anterior y pone primero las novedades de las fuentes.
+- Lo publica en un canal de WhatsApp mediante Whapi.Cloud (WhatsApp no ofrece una API oficial para canales) y
+  en Telegram, con la API oficial de bots.
+- Guarda el historial y un RSS en la página `#/avisos`.
+
+No reenvía contenido repetido y, sin credenciales, funciona en modo simulación.
+
+**Herramientas del invitado (josepablorobles.com/tools).**
+
+- *Copernicus/Sentinel-2:* tres imágenes de 2020, 2023 y 2026 muestran el intercambio Taras–La Lima
+  construyéndose, aunque las cámaras solo cubrieron cinco días de 2024.
+- *Global Canopy Height:* inspiró el uso de DINOv2.
+- *FFmpeg:* arma los timelapses.
+- *Google Flood Hub y Global Flood Monitoring:* se enlazan junto al riesgo de crecida del puente.
+
 ## Referencias
 
 Cairo, A. (2013). *The functional art: An introduction to information graphics and visualization*. New Riders.
@@ -102,3 +171,15 @@ Contraloría General de la República. (2026). *Obra Pública: Monitoreo ciudada
 
 Ministerio de Planificación Nacional y Política Económica. (2026). *MapaInversiones Costa Rica, proyecto 18394*.
 https://rendircuentas.mideplan.go.cr/proyecto/perfilproyecto/18394
+
+Oquab, M., Darcet, T., Moutakanni, T., et al. (2024). DINOv2: Learning robust visual features without supervision.
+*Transactions on Machine Learning Research*. https://arxiv.org/abs/2304.07193
+
+Conde, M. V., Choi, U.-J., Burchi, M., & Timofte, R. (2022). Swin2SR: SwinV2 transformer for compressed image
+super-resolution and restoration. *ECCV Workshops*. https://arxiv.org/abs/2209.11345
+
+Tolan, J., Yang, H.-I., Nosarzewski, B., et al. (2024). Very high resolution canopy height maps from RGB imagery
+using self-supervised vision transformer and convolutional decoder trained on aerial lidar. *Remote Sensing of
+Environment, 300*. https://doi.org/10.1016/j.rse.2023.113888
+
+Robles, J. P. (2026). *Tools*. https://josepablorobles.com/tools.html

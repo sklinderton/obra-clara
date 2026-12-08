@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# Fotos descargadas por el paso 4 (se publican solo los resultados)
+datos/cache_imagenes/

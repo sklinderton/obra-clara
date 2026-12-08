@@ -35,21 +35,37 @@
   },
   {
     "obra": "puente-circunvalacion",
-    "proyectos_revisados": 164,
-    "fuente_campo": "obrapublica.info/map (San José)",
-    "metodo": "Búsqueda de 'Circunvalación' en los 164 proyectos del cantón San José (101)",
+    "proyectos_revisados": 851,
+    "fuente_campo": "obrapublica.info/map (San José), Drive de dIAra y registro en blockchain",
+    "metodo": "1) Identificar la obra: coordenadas de dIAra en OpenStreetMap, fotos de la cámara y prensa. 2) Buscar 'Circunvalación', 'María Aguilar', 'Ruta 39', 'Y Griega' o 'PROERI' en los 851 proyectos de todo el país en MapaInversiones",
     "candidatos": [
+      {
+        "id": 1317,
+        "nombre": "ESTUDIOS, DISEÑOS Y CONSTRUCCIÓN DE LA RUTA NACIONAL 39 (CIRCUNVALACIÓN NORTE), SECCIÓN URUCA (RUTA NACIONAL 108)-CALLE BLANCOS (ENT. RUTA NACIONAL Nº 109)"
+      },
       {
         "id": 23508,
         "nombre": "CONSTRUCCIÓN DE PASO A DESNIVEL VEHICULAR Y PUENTE PEATONAL SOBRE LA RUTA NACIONAL NO. 39 (CIRCUNVALACIÓN), ENTRE HATILLO 7 Y HATILLO 8, POR PARTE DEL CONAVI"
       },
       {
-        "id": 1317,
-        "nombre": "ESTUDIOS, DISEÑOS Y CONSTRUCCIÓN DE LA RUTA NACIONAL 39 (CIRCUNVALACIÓN NORTE), SECCIÓN URUCA (RUTA NACIONAL 108)-CALLE BLANCOS (ENT. RUTA NACIONAL Nº 109)"
+        "id": 33200,
+        "nombre": "DISEÑO Y CONSTRUCCIÓN DEL PASO A DESNIVEL UBICADO EN LA INTERSECCIÓN DE LA RUTA DE TRAVESÍA NO. 10124 CON LA RUTA NACIONAL NO. 39 (HATILLOS 2, 3, 5 Y 6), POR PARTE DEL CONAVI"
+      },
+      {
+        "id": 37482,
+        "nombre": "SUSTITUCIÓN DEL PUENTE SOBRE EL RÍO MARÍA AGUILAR EN LA RUTA NACIONAL NO. 221, SECCIÓN DE CONTROL 10320 EN CURRIDABAT POR PARTE DEL CONAVI"
+      },
+      {
+        "id": 37532,
+        "nombre": "CONSTRUCCIÓN DE LA INFRAESTRUCTURA ESCUELA SANTA MARTA Y GRIEGA, CÓDIGO 0462, UBICADO EN EL DISTRITO SAN FRANCISCO DE DOS RÍOS DEL CANTÓN SAN JOSÉ, PROVINCIA SAN JOSÉ."
+      },
+      {
+        "id": 39067,
+        "nombre": "CONSTRUCCIÓN DE ACCESOS MEDIANTE RAMPAS EN EL PUENTE PEATONAL SOBRE LA RUTA NACIONAL NO. 39, UBICADO ENTRE QUESADA DURÁN Y BARRIO CÓRDOBA POR PARTE DEL CONAVI"
       }
     ],
-    "decision": "Sin cruce",
-    "confianza": "Baja",
-    "justificacion": "Hay dos candidatos sobre la Ruta 39, pero la ficha de dIAra solo dice 'Puente Circunvalación', sus coordenadas son las mismas que usa el mapa por defecto y no publica datos. No se asume el cruce."
+    "decision": "Obra identificada; sin ficha en MapaInversiones",
+    "confianza": "Alta (identificación)",
+    "justificacion": "Las coordenadas de dIAra caen sobre el puente de la Ruta 39 en el río María Aguilar, cerca de la rotonda de la Y Griega (verificado en OpenStreetMap). La carpeta de la cámara en el Drive de dIAra se llama 'proeri_proyecto1' y sus fotos muestran la losa del puente en construcción sobre el río; la prensa reporta ahí la reconstrucción del puente con el programa PROERI (fondos del BCIE). Ninguno de los candidatos es esta obra: 23508 y 33200 son pasos a desnivel en Hatillo, 1317 es Circunvalación Norte, 39067 es un puente peatonal y 37482 es otro puente sobre el María Aguilar, en la Ruta 221 (Curridabat). El plan se toma de la prensa, con cada dato comprobado contra la nota descargada."
   }
 ]

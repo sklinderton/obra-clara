@@ -1257,6 +1257,14 @@
   },
   {
     "canton": "san_jose",
+    "id": 41861,
+    "nombre": "CONSTRUCCIÓN DE OBRA NUEVA EN EL LICEO RICARDO FERNÁNDEZ GUARDIA, CÓDIGO 3986, UBICADO EN EL DISTRITO SAN SEBASTIÁN DEL CANTÓN SAN JOSÉ, PROVINCIA SAN JOSÉ.",
+    "etapa": "Perfil",
+    "costo_millones_crc": 209.0,
+    "ejecutor": "Ministerio de Educación Pública (MEP)"
+  },
+  {
+    "canton": "san_jose",
     "id": 41090,
     "nombre": "CONSTRUCCIÓN DE OBRAS MAYORES Y MENORES EN EL LICEO DEL SUR, CÓDIGO 3942, UBICADO EN EL DISTRITO HOSPITAL DEL CANTÓN SAN JOSÉ, PROVINCIA SAN JOSÉ.",
     "etapa": "Perfil",
@@ -1764,7 +1772,7 @@
     "id": 37779,
     "nombre": "REFORZAMIENTO OPERATIVO MEDIANTE LA INCORPORACIÓN DE UNIDADES ARTICULADAS PARA SUMINISTRO DE AGUA EN EMERGENCIAS DEL BENEMÉRITO CUERPO DE BOMBEROS DE COSTA RICA.",
     "etapa": "En ejecución",
-    "costo_millones_crc": 629.0,
+    "costo_millones_crc": 1411.0,
     "ejecutor": "Benemérito Cuerpo de Bomberos de Costa Rica"
   },
   {
