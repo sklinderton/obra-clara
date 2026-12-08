@@ -1,6 +1,6 @@
 # Registro de procedencia de los datos
 
-_Generado automáticamente por `pipeline/p3_integrar.py` el 2026-12-01T01:03:34+00:00. No editar a mano._
+_Generado automáticamente por `pipeline/p3_integrar.py` el 2026-12-08T01:58:52+00:00. No editar a mano._
 
 ## 1. Fuentes
 
@@ -13,18 +13,18 @@ Cada archivo crudo tiene URL, fecha y hora de descarga, estado HTTP, tamaño y h
 
 | Archivo | URL | Descargado | SHA-256 (12) |
 |---|---|---|---|
-| `obrapublica/limoncito/manifest.json` | https://www.obrapublica.info/static/limoncito/data/json/manifest.json | 2026-12-01T01:01:34+00:00 | `889d8f3e4d7a` |
-| `obrapublica/limoncito/resumenes/20260101.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260101.txt | 2026-12-01T01:01:35+00:00 | `e7dd8f598453` |
-| `obrapublica/limoncito/resumenes/20260102.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260102.txt | 2026-12-01T01:01:35+00:00 | `03e5b573b06c` |
-| `obrapublica/limoncito/resumenes/20260105.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260105.txt | 2026-12-01T01:01:36+00:00 | `94139ddbae02` |
-| `obrapublica/limoncito/resumenes/20260106.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260106.txt | 2026-12-01T01:01:37+00:00 | `b56eceedbb15` |
-| `obrapublica/limoncito/resumenes/20260107.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260107.txt | 2026-12-01T01:01:38+00:00 | `8edfd4279a40` |
-| `obrapublica/limoncito/resumenes/20260108.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260108.txt | 2026-12-01T01:01:39+00:00 | `e3138fabe390` |
-| `obrapublica/limoncito/resumenes/20260109.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260109.txt | 2026-12-01T01:01:39+00:00 | `3ee3a2a42c2b` |
-| `obrapublica/limoncito/dias/20260112.json` | https://www.obrapublica.info/static/limoncito/data/json/20260112/index.json | 2026-12-01T01:01:40+00:00 | `1081db305021` |
-| `obrapublica/limoncito/resumenes/20260112.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260112.txt | 2026-12-01T01:01:40+00:00 | `98cff7ec6715` |
-| `obrapublica/limoncito/dias/20260113.json` | https://www.obrapublica.info/static/limoncito/data/json/20260113/index.json | 2026-12-01T01:01:40+00:00 | `bec75044061c` |
-| `obrapublica/limoncito/resumenes/20260113.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260113.txt | 2026-12-01T01:01:41+00:00 | `2494c43addbd` |
+| `obrapublica/limoncito/manifest.json` | https://www.obrapublica.info/static/limoncito/data/json/manifest.json | 2026-12-08T01:56:51+00:00 | `889d8f3e4d7a` |
+| `obrapublica/limoncito/resumenes/20260101.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260101.txt | 2026-12-08T01:56:52+00:00 | `e7dd8f598453` |
+| `obrapublica/limoncito/resumenes/20260102.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260102.txt | 2026-12-08T01:56:53+00:00 | `03e5b573b06c` |
+| `obrapublica/limoncito/resumenes/20260105.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260105.txt | 2026-12-08T01:56:54+00:00 | `94139ddbae02` |
+| `obrapublica/limoncito/resumenes/20260106.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260106.txt | 2026-12-08T01:56:55+00:00 | `b56eceedbb15` |
+| `obrapublica/limoncito/resumenes/20260107.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260107.txt | 2026-12-08T01:56:56+00:00 | `8edfd4279a40` |
+| `obrapublica/limoncito/resumenes/20260108.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260108.txt | 2026-12-08T01:56:57+00:00 | `e3138fabe390` |
+| `obrapublica/limoncito/resumenes/20260109.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260109.txt | 2026-12-08T01:56:57+00:00 | `3ee3a2a42c2b` |
+| `obrapublica/limoncito/dias/20260112.json` | https://www.obrapublica.info/static/limoncito/data/json/20260112/index.json | 2026-12-08T01:56:58+00:00 | `1081db305021` |
+| `obrapublica/limoncito/resumenes/20260112.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260112.txt | 2026-12-08T01:56:58+00:00 | `98cff7ec6715` |
+| `obrapublica/limoncito/dias/20260113.json` | https://www.obrapublica.info/static/limoncito/data/json/20260113/index.json | 2026-12-08T01:56:59+00:00 | `bec75044061c` |
+| `obrapublica/limoncito/resumenes/20260113.txt` | https://www.obrapublica.info/static/limoncito/data/resumenes/20260113.txt | 2026-12-08T01:56:59+00:00 | `2494c43addbd` |
 
 ## 2. Bitácora de limpieza y transformación
 
