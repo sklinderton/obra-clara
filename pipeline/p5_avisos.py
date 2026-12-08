@@ -158,6 +158,12 @@ def main() -> None:
     hist = leer_json(ruta) if ruta.exists() else {"avisos": []}
     previo = hist["avisos"][-1] if hist["avisos"] else None
     hoy = date.today()
+    hay_credenciales = any(os.environ.get(v) for v in ("WHAPI_TOKEN", "TELEGRAM_BOT_TOKEN"))
+    if (previo and previo["fecha"] == hoy.isoformat() and hay_credenciales
+            and not any(r.get("ok") for r in previo.get("envio", {}).values())):
+        # El aviso de hoy solo se simuló (no había credenciales): se reemplaza y se envía de verdad.
+        hist["avisos"].pop()
+        previo = hist["avisos"][-1] if hist["avisos"] else None
     texto, novedades, snap = construir(obras, previo, hoy)
     h = huella(texto)
     if previo and previo["huella"] == h and previo["fecha"] == hoy.isoformat():
