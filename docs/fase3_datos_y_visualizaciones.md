@@ -47,7 +47,7 @@ de 265 proyectos de los cantones de Limón, Cartago y San José, que usamos para
    hábiles cubiertos) y confiabilidad (imágenes analizables, visibilidad mala, etapa no determinable y días
    contradictorios).
 
-**Automatización.** Un flujo de GitHub Actions ejecuta el pipeline cada lunes y publica los cambios. Esto atiende
+**Automatización.** Un flujo de GitHub Actions ejecuta el pipeline todos los días y publica los cambios. Esto atiende
 la recomendación de los evaluadores externos de automatizar la actualización.
 
 ## 2. Desarrollo de las visualizaciones y de la experiencia funcional en el canal seleccionado
@@ -103,7 +103,7 @@ Revisamos el prototipo contra las preguntas orientadoras y la retroalimentación
 |---|---|---|
 | El Puente Circunvalación aparecía “sin datos” | Una de las tres obras no respondía ninguna pregunta | La identificamos con tres fuentes nuevas y le hicimos una ficha completa |
 | Las fotos solo se usaban a través del análisis de dIAra | Miles de fotos sin revisar; dependencia de una sola IA que no publica su error | Agregamos visión por computadora propia: DINOv2 y Swin2SR |
-| El mensaje de WhatsApp dependía de que alguien lo enviara | Un canal que nadie alimenta deja de existir | Lo automatizamos: canal comunitario cada lunes, con historial y RSS |
+| El mensaje de WhatsApp dependía de que alguien lo enviara | Un canal que nadie alimenta deja de existir | Lo automatizamos: canal comunitario de WhatsApp activo, con historial y RSS |
 | No usábamos herramientas del invitado | Puntos extra del curso; además, faltaba evidencia independiente de las cámaras | Usamos Sentinel-2, la idea de Global Canopy Height (DINOv2), FFmpeg y monitores de crecidas |
 
 **El puente, resuelto.** Es el puente de la Circunvalación (Ruta 39) sobre el río María Aguilar, cerca de la
@@ -144,16 +144,28 @@ oscuras. Esas fotos no se comparan, porque inventarían cambios de encuadre. Los
 relativa a cada mes (del percentil 70 al 98 del cambio por parche). Con una escala fija, la luz y el color de la
 cámara pintaban casi toda la foto.
 
-**Canal comunitario automatizado (`pipeline/p5_avisos.py`).** Cada lunes, el mismo flujo de GitHub Actions que
-actualiza los datos hace lo siguiente:
+**Canal comunitario automatizado (`pipeline/p5_avisos.py`).** Todos los días a las 6:00, el mismo flujo de
+GitHub Actions que actualiza los datos hace lo siguiente:
 
 - Arma un resumen de las tres obras.
-- Lo compara con el de la semana anterior y pone primero las novedades de las fuentes.
+- Lo compara con el aviso anterior y pone primero las novedades de las fuentes.
 - Lo publica en un canal de WhatsApp mediante Whapi.Cloud (WhatsApp no ofrece una API oficial para canales) y
   en Telegram, con la API oficial de bots.
 - Guarda el historial y un RSS en la página `#/avisos`.
 
-No reenvía contenido repetido y, sin credenciales, funciona en modo simulación.
+No repite un aviso el mismo día y, sin credenciales, funciona en modo simulación.
+
+*Estado.* El canal de WhatsApp **ObraClara** está activo
+(<https://whatsapp.com/channel/0029Vb9YQmqGJP8CZ6L8zc01>) y recibió su primer aviso automático el 8 de diciembre
+de 2026. Telegram quedó listo en el código, pero sin configurar. En la primera prueba, Whapi.Cloud respondió 403:
+Cloudflare bloquea el agente por defecto de Python. Se resolvió enviando con un `User-Agent` propio.
+
+*Frecuencia.* Para la demostración el envío es diario, porque la prueba gratuita de Whapi.Cloud dura solo cinco
+días (vence el 14 de diciembre de 2026) y así se pueden mostrar varios avisos reales. En uso real lo dejaríamos
+semanal, que es un cambio de una línea en el flujo: las fuentes cambian poco de un día a otro (las cámaras de dIAra
+dejaron de subir fotos en abril de 2026), un aviso diario repetiría casi el mismo mensaje y la comunidad terminaría
+silenciando el canal, y cada envío consume cupo de una API de pago. Cuando venza la prueba, el envío a WhatsApp
+falla sin detener la actualización: el aviso sigue en la página `#/avisos` y en el RSS.
 
 **Herramientas del invitado (josepablorobles.com/tools).**
 

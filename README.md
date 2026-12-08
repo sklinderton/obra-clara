@@ -19,7 +19,7 @@ obra-clara/
 │   ├── p2b_fuentes_nuevas.py # 2b. Drive de dIAra, blockchain, listado nacional y prensa (puente)
 │   ├── p3_integrar.py        # 3. Cruce entre fuentes, indicadores y datos para la web
 │   ├── p4_vision.py          # 4. (opcional) DINOv2 + Swin2SR + FFmpeg sobre las fotos del Drive
-│   ├── p5_avisos.py          # 5. Resumen semanal: canal de WhatsApp/Telegram + RSS
+│   ├── p5_avisos.py          # 5. Resumen diario: canal de WhatsApp/Telegram + RSS
 │   ├── satelite_sentinel2.py # Extra: recortes Sentinel-2 de Taras–La Lima
 │   ├── requisitos-vision.txt # Dependencias solo para el paso 4
 │   └── ejecutar.py           # Corre los pasos en orden
@@ -29,11 +29,11 @@ obra-clara/
 │   └── procesados/           # Tablas limpias (CSV/JSON), bitácora y cruce de fuentes
 ├── web/                      # Sitio estático (HTML + CSS + JS sin dependencias)
 │   ├── index.html, estilos.css, graficos.js, app.js
-│   ├── avisos.xml            # RSS de los avisos semanales (generado)
+│   ├── avisos.xml            # RSS de los avisos (generado)
 │   ├── medios/               # Timelapses, mapas de cambio, comparaciones de nitidez e imágenes satelitales
 │   └── datos/                # JSON generados por el pipeline (+ canal.json, enlaces del canal)
 ├── PROCEDENCIA.md            # Registro legible de fuentes, limpieza y cruces (generado)
-└── .github/workflows/actualizar-datos.yml   # Actualización automática semanal
+└── .github/workflows/actualizar-datos.yml   # Actualización automática diaria
 ```
 
 ## Cómo reproducirlo
@@ -80,7 +80,7 @@ El detalle completo (cada archivo con su huella, cada regla de limpieza y cada c
 | ¿Va según lo planeado? (puente) | Cronología: plazo anunciado, tiempo real, periodo con cámara y periodo sin cámara | Las tres duraciones comparten eje; el hueco de evidencia queda a la vista |
 | ¿Cambió algo en la obra? | Índice de cambio diario (DINOv2) con marcas de cambio de encuadre, mapa de cambio por mes y timelapse | Resume miles de fotos sin revisarlas una por una; separa cambio real de cambio de cámara |
 | ¿Puedo ver mejor una foto mala? | Comparador original/Swin2SR con aviso de alucinación | Ayuda a mirar, sin presentar la IA como medición |
-| ¿Qué me llega sin entrar? | Resumen semanal automático en canal de WhatsApp/Telegram + RSS, y mensajes con botón por obra | Canal complementario propuesto en la Fase II, ahora sin intervención manual |
+| ¿Qué me llega sin entrar? | Resumen diario automático en canal de WhatsApp/Telegram + RSS, y mensajes con botón por obra | Canal complementario propuesto en la Fase II, ahora sin intervención manual |
 
 Accesibilidad: tipografía Atkinson Hyperlegible, botón “A+” para agrandar el texto, alertas con ícono y texto
 (nunca solo color), tooltips accesibles con teclado, tabla de datos bajo cada gráfico, modo oscuro y nada que
@@ -88,7 +88,23 @@ desaparezca solo.
 
 ## Canal comunitario (WhatsApp y Telegram)
 
-El flujo de GitHub Actions corre cada lunes y `pipeline/p5_avisos.py` publica el resumen. Para activarlo:
+**Estado: activo.** El canal de WhatsApp **ObraClara** está conectado y recibe el resumen automáticamente:
+<https://whatsapp.com/channel/0029Vb9YQmqGJP8CZ6L8zc01>. El primer aviso se publicó el 8 de diciembre de 2026.
+Telegram todavía no está configurado.
+
+**Frecuencia.** El flujo de GitHub Actions corre todos los días a las 6:00 (hora de Costa Rica) y
+`pipeline/p5_avisos.py` publica el resumen. Es diario solo para la demostración: la prueba gratuita de
+Whapi.Cloud dura cinco días (vence el 14 de diciembre de 2026) y así se ven varios avisos reales en ese plazo.
+En uso real lo dejaríamos **semanal** (`cron: "0 12 * * 1"`, una línea del flujo):
+
+- Las fuentes cambian poco de un día a otro (las cámaras de dIAra dejaron de subir fotos en abril de 2026), así
+  que un aviso diario repetiría casi el mismo mensaje y la gente terminaría silenciando el canal.
+- Cada envío consume cupo de una API de pago.
+
+Cuando venza la prueba, el envío a WhatsApp falla sin detener el flujo: el aviso se sigue guardando en `#/avisos`
+y en el RSS.
+
+**Cómo se configuró** (para repetirlo en otro canal):
 
 1. Crear el canal de WhatsApp (WhatsApp → Novedades → Canales → Crear canal) y, si se quiere, un canal de Telegram.
 2. WhatsApp no tiene API oficial para publicar en canales: crear una cuenta en [Whapi.Cloud](https://whapi.cloud),
@@ -99,6 +115,9 @@ El flujo de GitHub Actions corre cada lunes y `pipeline/p5_avisos.py` publica el
 4. Poner el enlace público del canal en `web/datos/canal.json` para que aparezca en la página `#/avisos`.
 
 Sin credenciales el paso funciona en modo simulación: genera el aviso, el historial y el RSS, pero no envía nada.
+
+Whapi.Cloud está detrás de Cloudflare, que rechaza el agente por defecto de Python con un 403 (error 1010); por
+eso `p5_avisos.py` envía con un `User-Agent` propio.
 
 ## Limitaciones
 

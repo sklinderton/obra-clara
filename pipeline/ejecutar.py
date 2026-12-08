@@ -1,11 +1,11 @@
 """Ejecuta el pipeline completo de ObraClara.
 
 Uso:
-    python pipeline/ejecutar.py                  # descarga + limpieza + integracion + aviso semanal
+    python pipeline/ejecutar.py                  # descarga + limpieza + integracion + aviso al canal
     python pipeline/ejecutar.py --sin-descarga   # reprocesa los datos crudos guardados
     python pipeline/ejecutar.py --vision         # ademas corre los modelos de vision (requiere
                                                  # pipeline/requisitos-vision.txt; ver README)
-    python pipeline/ejecutar.py --sin-aviso      # no genera ni envia el aviso semanal
+    python pipeline/ejecutar.py --sin-aviso      # no genera ni envia el aviso al canal
 """
 import sys
 

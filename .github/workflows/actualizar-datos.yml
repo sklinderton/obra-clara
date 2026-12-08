@@ -1,7 +1,12 @@
 name: Actualizar datos
 
-# Descarga las fuentes cada lunes, regenera los datos, publica los cambios y
-# envia el resumen semanal al canal comunitario.
+# Descarga las fuentes todos los dias, regenera los datos, publica los cambios y
+# envia el resumen al canal comunitario.
+#
+# Frecuencia: diaria solo para la demostracion, porque la prueba gratuita de
+# Whapi.Cloud dura cinco dias. En uso real conviene semanal ("0 12 * * 1", lunes
+# 06:00): las fuentes cambian poco de un dia a otro y un aviso diario repetiria
+# casi el mismo mensaje.
 # Si una fuente cambia, su huella SHA-256 cambia y el commit lo deja registrado.
 #
 # Credenciales del canal (Settings > Secrets and variables > Actions). Si no
@@ -10,7 +15,7 @@ name: Actualizar datos
 #   TELEGRAM_BOT_TOKEN, TELEGRAM_CANAL canal de Telegram
 on:
   schedule:
-    - cron: "0 12 * * 1"   # lunes 06:00 hora de Costa Rica
+    - cron: "0 12 * * *"   # todos los dias 06:00 hora de Costa Rica (uso real: "0 12 * * 1")
   workflow_dispatch:
 
 permissions:
@@ -25,7 +30,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Ejecutar pipeline y enviar el aviso semanal
+      - name: Ejecutar pipeline y enviar el aviso
         env:
           WHAPI_TOKEN: ${{ secrets.WHAPI_TOKEN }}
           WHATSAPP_CANAL: ${{ secrets.WHATSAPP_CANAL }}

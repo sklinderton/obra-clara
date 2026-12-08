@@ -132,8 +132,8 @@
       </section>
       <section class="tarjeta" aria-labelledby="t-canal-inicio">
         <p class="pregunta">Recibir avisos sin entrar a la página</p>
-        <h2 id="t-canal-inicio">Resumen semanal automático para la comunidad</h2>
-        <p>Cada lunes, el mismo programa que actualiza los datos escribe un resumen corto de cada obra y lo publica en el canal comunitario. Si una fuente cambió algo (fotos nuevas, otro avance, otra fase), el aviso lo dice primero.</p>
+        <h2 id="t-canal-inicio">Resumen automático para la comunidad</h2>
+        <p>Todos los días, el mismo programa que actualiza los datos escribe un resumen corto de cada obra y lo publica en el canal comunitario. Si una fuente cambió algo (fotos nuevas, otro avance, otra fase), el aviso lo dice primero.</p>
         <p><a class="btn" href="#/avisos">Ver el último aviso y cómo seguir el canal</a></p>
       </section>`;
   }
@@ -902,7 +902,7 @@
       <section class="tarjeta">
         <p class="pregunta">7 · Cómo se actualiza</p>
         <h2>Actualización automática</h2>
-        <p>El programa <code>pipeline/ejecutar.py</code> descarga las fuentes, aplica la limpieza, integra y regenera estos archivos. Un flujo de GitHub Actions lo ejecuta cada lunes, publica los cambios y envía el <a href="#/avisos">resumen semanal</a> al canal comunitario. Si una fuente cambia, su huella SHA-256 cambia y queda en el historial.</p>
+        <p>El programa <code>pipeline/ejecutar.py</code> descarga las fuentes, aplica la limpieza, integra y regenera estos archivos. Un flujo de GitHub Actions lo ejecuta todos los días a las 6:00, publica los cambios y envía el <a href="#/avisos">resumen</a> al canal comunitario. Si una fuente cambia, su huella SHA-256 cambia y queda en el historial.</p>
         <p>El paso de visión (<code>pipeline/p4_vision.py</code>, con PyTorch) no corre en GitHub Actions: es pesado y las cámaras ya no suben fotos. Se ejecuta a mano con <code>python pipeline/ejecutar.py --vision</code>.</p>
       </section>`;
   }
@@ -919,7 +919,7 @@
     const estadoEnvio = (e) => Object.entries(e || {}).map(([k, v]) => `${k === "whatsapp" ? "WhatsApp" : "Telegram"}: ${v.simulacion ? "no enviado (sin canal configurado)" : v.ok ? "enviado" : `falló (HTTP ${v.estado_http})`}`).join(" · ");
     main.innerHTML = `
       <h1>Avisos para la comunidad</h1>
-      <p class="bajada">Cada lunes ObraClara escribe solo un resumen de las tres obras y lo publica en el canal. Nadie tiene que acordarse de enviarlo. Si una fuente pública cambió algo, el aviso lo dice primero.</p>
+      <p class="bajada">Todos los días ObraClara escribe solo un resumen de las tres obras y lo publica en el canal. Nadie tiene que acordarse de enviarlo. Si una fuente pública cambió algo, el aviso lo dice primero.</p>
       <section class="tarjeta" aria-labelledby="t-seguir">
         <p class="pregunta">Seguir el canal</p>
         <h2 id="t-seguir">Recíbalo donde ya está</h2>
@@ -947,10 +947,10 @@
         <p class="pregunta">Cómo funciona</p>
         <h2>Del dato al teléfono, sin intervención</h2>
         <ol>
-          <li>GitHub Actions ejecuta el pipeline cada lunes a las 6:00 (hora de Costa Rica).</li>
-          <li><code>pipeline/p5_avisos.py</code> compara las fuentes con las de la semana anterior y escribe el mensaje.</li>
-          <li>Lo publica en el canal de WhatsApp (con Whapi.Cloud, porque WhatsApp no tiene una API oficial para canales) y en Telegram (API oficial de bots).</li>
-          <li>No envía dos veces el mismo contenido y guarda todo en el historial y en el RSS.</li>
+          <li>GitHub Actions ejecuta el pipeline a las 6:00 (hora de Costa Rica). Durante la demostración corre todos los días, porque el plan de prueba de Whapi.Cloud dura solo cinco días; en uso real lo dejaríamos semanal, porque las fuentes cambian poco de un día a otro.</li>
+          <li><code>pipeline/p5_avisos.py</code> compara las fuentes con las del aviso anterior y escribe el mensaje.</li>
+          <li>Lo publica en el canal de WhatsApp (con Whapi.Cloud, porque WhatsApp no tiene una API oficial para canales) y, si se configura, en Telegram (API oficial de bots).</li>
+          <li>No repite un aviso el mismo día y guarda todo en el historial y en el RSS.</li>
         </ol>
       </section>`;
   }

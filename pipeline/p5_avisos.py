@@ -1,6 +1,7 @@
-"""Paso 5 - Aviso semanal para el canal comunitario (WhatsApp y Telegram).
+"""Paso 5 - Aviso para el canal comunitario (WhatsApp y Telegram).
 
-Cada vez que corre el pipeline (los lunes, por GitHub Actions):
+Cada vez que corre el pipeline (por GitHub Actions: a diario durante la
+demostracion, semanal en uso real; ver .github/workflows/actualizar-datos.yml):
 1. Arma un mensaje corto por obra a partir de web/datos/obras.json.
 2. Lo compara con el ultimo aviso: si una fuente cambio algo (nuevas fotos,
    nuevo avance, nueva fase), lo dice primero, en "Novedades".
@@ -13,7 +14,7 @@ Cada vez que corre el pipeline (los lunes, por GitHub Actions):
    - Canal de Telegram, con la API oficial de bots:  TELEGRAM_BOT_TOKEN y
      TELEGRAM_CANAL (por ejemplo @obraclara).
    Sin credenciales funciona en modo simulacion: genera todo, no envia nada.
-   No envia dos veces el mismo aviso (compara una huella del contenido).
+   No repite el mismo aviso el mismo dia (compara una huella del contenido).
 
 Solo usa la biblioteca estandar.
 """
@@ -50,7 +51,7 @@ def hace(dias: int) -> str:
 
 
 def estado(o: dict) -> dict:
-    """Lo que se compara semana a semana para detectar novedades."""
+    """Lo que se compara de un aviso al siguiente para detectar novedades."""
     p = o.get("plan_oficial") or {}
     return {"evidencia_hasta": o.get("evidencia_hasta"), "imagenes": o.get("imagenes"),
             "avance_fisico": p.get("avance_fisico"), "avance_financiero": p.get("avance_financiero"),
@@ -94,7 +95,7 @@ def construir(obras: list[dict], previo: dict | None, hoy: date) -> tuple[str, l
             for k, v in snap[o["id"]].items():
                 if antes and antes.get(k) != v and v is not None:
                     novedades.append(f"• {o['nombre']}: {NOMBRES[k]} pasó de {antes.get(k) or 'sin dato'} a {v}.")
-    texto = [f"🏗️ *ObraClara · Resumen semanal* ({f_larga(hoy.isoformat())})", ""]
+    texto = [f"🏗️ *ObraClara · Resumen* ({f_larga(hoy.isoformat())})", ""]
     texto += ["🔔 *Novedades en las fuentes*", *novedades, ""] if novedades else \
              ["Sin novedades: ninguna fuente pública cambió desde el último aviso.", ""]
     for o in sorted(obras, key=lambda o: o["id"] != "puente-circunvalacion"):
@@ -146,17 +147,17 @@ def enviar(texto: str) -> dict:
 
 def rss(avisos: list[dict]) -> str:
     items = "".join(
-        f"<item><title>Resumen semanal {escape(a['fecha'])}</title><link>{escape(URL_WEB)}</link>"
+        f"<item><title>Resumen {escape(a['fecha'])}</title><link>{escape(URL_WEB)}</link>"
         f"<guid isPermaLink=\"false\">obraclara-{escape(a['huella'])}-{escape(a['fecha'])}</guid>"
         f"<pubDate>{format_datetime(datetime.fromisoformat(a['generado']).astimezone(timezone.utc))}</pubDate>"
         f"<description>{escape(a['texto'].replace('*', ''))}</description></item>" for a in reversed(avisos[-20:]))
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>ObraClara · Avisos</title>'
-            f"<link>{escape(URL_WEB)}</link><description>Resumen semanal de obras públicas con datos abiertos</description>"
+            f"<link>{escape(URL_WEB)}</link><description>Resumen de obras públicas con datos abiertos</description>"
             f"<language>es-cr</language>{items}</channel></rss>\n")
 
 
 def main() -> None:
-    print("Paso 5 - Aviso semanal")
+    print("Paso 5 - Aviso para el canal")
     obras = leer_json(WEB_DATOS / "obras.json")["obras"]
     ruta = WEB_DATOS / "avisos.json"
     hist = leer_json(ruta) if ruta.exists() else {"avisos": []}
