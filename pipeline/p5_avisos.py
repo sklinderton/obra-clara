@@ -111,7 +111,11 @@ def huella(texto: str) -> str:
 
 def post_json(url: str, datos: dict, cabeceras: dict) -> tuple[int, str]:
     req = urllib.request.Request(url, data=json.dumps(datos).encode(), method="POST",
-                                 headers={"Content-Type": "application/json", **cabeceras})
+                                 # Whapi está detrás de Cloudflare, que rechaza el agente por defecto
+                                 # de Python ("Python-urllib") con 403 / error 1010.
+                                 headers={"Content-Type": "application/json",
+                                          "User-Agent": "ObraClara/1.0 (+https://sklinderton.github.io/obra-clara/)",
+                                          **cabeceras})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.status, r.read().decode()[:300]
