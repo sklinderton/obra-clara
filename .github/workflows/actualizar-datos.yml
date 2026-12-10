@@ -13,10 +13,21 @@ name: Actualizar datos
 # estan, el aviso se genera igual (web/avisos.xml) pero no se envia:
 #   WHAPI_TOKEN, WHATSAPP_CANAL        canal de WhatsApp via Whapi.Cloud
 #   TELEGRAM_BOT_TOKEN, TELEGRAM_CANAL canal de Telegram
+#
+# Horario: GitHub atrasa o descarta los cron programados en hora exacta cuando
+# hay mucha carga (el 9 dic 2026 el de las 12:00 UTC nunca corrio). Por eso se
+# usan minutos "raros" y una segunda corrida de respaldo; si la primera ya envio
+# el aviso del dia, la segunda ve la misma huella y no lo repite.
 on:
   schedule:
-    - cron: "0 12 * * *"   # todos los dias 06:00 hora de Costa Rica (uso real: "0 12 * * 1")
+    - cron: "23 11 * * *"  # todos los dias 05:23 hora de Costa Rica (uso real: "23 11 * * 1")
+    - cron: "47 14 * * *"  # respaldo 08:47, por si GitHub se salto la primera
   workflow_dispatch:
+
+# Una corrida a la vez, para que el respaldo no envie el mismo aviso en paralelo.
+concurrency:
+  group: actualizar-datos
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -25,8 +36,12 @@ jobs:
   actualizar:
     runs-on: ubuntu-latest
     timeout-minutes: 90
+    env:
+      TZ: America/Costa_Rica   # la fecha del aviso es la de Costa Rica, no la UTC
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # la punta actual de main, con el aviso que haya enviado otra corrida
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -42,5 +57,6 @@ jobs:
           git config user.name "obraclara-bot"
           git config user.email "obraclara-bot@users.noreply.github.com"
           git add datos web/datos web/avisos.xml PROCEDENCIA.md
-          git diff --cached --quiet || git commit -m "Actualiza datos $(date -u +%F)"
+          git diff --cached --quiet || git commit -m "Actualiza datos $(date +%F)"
+          git pull --rebase
           git push

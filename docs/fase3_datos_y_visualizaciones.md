@@ -144,7 +144,7 @@ oscuras. Esas fotos no se comparan, porque inventarían cambios de encuadre. Los
 relativa a cada mes (del percentil 70 al 98 del cambio por parche). Con una escala fija, la luz y el color de la
 cámara pintaban casi toda la foto.
 
-**Canal comunitario automatizado (`pipeline/p5_avisos.py`).** Todos los días a las 6:00, el mismo flujo de
+**Canal comunitario automatizado (`pipeline/p5_avisos.py`).** Todos los días a las 5:23 (con un respaldo a las 8:47, porque GitHub a veces se salta los flujos programados), el mismo flujo de
 GitHub Actions que actualiza los datos hace lo siguiente:
 
 - Arma un resumen de las tres obras.

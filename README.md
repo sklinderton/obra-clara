@@ -92,14 +92,20 @@ desaparezca solo.
 <https://whatsapp.com/channel/0029Vb9YQmqGJP8CZ6L8zc01>. El primer aviso se publicó el 8 de diciembre de 2026.
 Telegram todavía no está configurado.
 
-**Frecuencia.** El flujo de GitHub Actions corre todos los días a las 6:00 (hora de Costa Rica) y
+**Frecuencia.** El flujo de GitHub Actions corre todos los días a las 5:23 (hora de Costa Rica), con una corrida de respaldo a las 8:47, y
 `pipeline/p5_avisos.py` publica el resumen. Es diario solo para la demostración: la prueba gratuita de
 Whapi.Cloud dura cinco días (vence el 14 de diciembre de 2026) y así se ven varios avisos reales en ese plazo.
-En uso real lo dejaríamos **semanal** (`cron: "0 12 * * 1"`, una línea del flujo):
+En uso real lo dejaríamos **semanal** (`cron: "23 11 * * 1"`, una línea del flujo):
 
 - Las fuentes cambian poco de un día a otro (las cámaras de dIAra dejaron de subir fotos en abril de 2026), así
   que un aviso diario repetiría casi el mismo mensaje y la gente terminaría silenciando el canal.
 - Cada envío consume cupo de una API de pago.
+
+**Por qué 5:23 y un respaldo.** GitHub no garantiza la hora de los flujos programados: con mucha carga los
+atrasa horas o los descarta, sobre todo los que caen en hora exacta. El 9 de diciembre de 2026 el cron de las
+6:00 nunca corrió y el canal se quedó sin aviso. Ahora se usa un minuto poco común y una segunda corrida a las
+8:47; si la primera ya envió el aviso del día, la segunda ve la misma huella y no lo repite. La fecha del aviso
+se toma en hora de Costa Rica (`TZ: America/Costa_Rica`), no en UTC.
 
 Cuando venza la prueba, el envío a WhatsApp falla sin detener el flujo: el aviso se sigue guardando en `#/avisos`
 y en el RSS.

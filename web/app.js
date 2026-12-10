@@ -902,7 +902,7 @@
       <section class="tarjeta">
         <p class="pregunta">7 · Cómo se actualiza</p>
         <h2>Actualización automática</h2>
-        <p>El programa <code>pipeline/ejecutar.py</code> descarga las fuentes, aplica la limpieza, integra y regenera estos archivos. Un flujo de GitHub Actions lo ejecuta todos los días a las 6:00, publica los cambios y envía el <a href="#/avisos">resumen</a> al canal comunitario. Si una fuente cambia, su huella SHA-256 cambia y queda en el historial.</p>
+        <p>El programa <code>pipeline/ejecutar.py</code> descarga las fuentes, aplica la limpieza, integra y regenera estos archivos. Un flujo de GitHub Actions lo ejecuta todos los días temprano en la mañana, publica los cambios y envía el <a href="#/avisos">resumen</a> al canal comunitario. Si una fuente cambia, su huella SHA-256 cambia y queda en el historial.</p>
         <p>El paso de visión (<code>pipeline/p4_vision.py</code>, con PyTorch) no corre en GitHub Actions: es pesado y las cámaras ya no suben fotos. Se ejecuta a mano con <code>python pipeline/ejecutar.py --vision</code>.</p>
       </section>`;
   }
@@ -947,7 +947,7 @@
         <p class="pregunta">Cómo funciona</p>
         <h2>Del dato al teléfono, sin intervención</h2>
         <ol>
-          <li>GitHub Actions ejecuta el pipeline a las 6:00 (hora de Costa Rica). Durante la demostración corre todos los días, porque el plan de prueba de Whapi.Cloud dura solo cinco días; en uso real lo dejaríamos semanal, porque las fuentes cambian poco de un día a otro.</li>
+          <li>GitHub Actions ejecuta el pipeline a las 5:23 (hora de Costa Rica), con una corrida de respaldo a las 8:47 por si GitHub se salta la primera. Durante la demostración corre todos los días, porque el plan de prueba de Whapi.Cloud dura solo cinco días; en uso real lo dejaríamos semanal, porque las fuentes cambian poco de un día a otro.</li>
           <li><code>pipeline/p5_avisos.py</code> compara las fuentes con las del aviso anterior y escribe el mensaje.</li>
           <li>Lo publica en el canal de WhatsApp (con Whapi.Cloud, porque WhatsApp no tiene una API oficial para canales) y, si se configura, en Telegram (API oficial de bots).</li>
           <li>No repite un aviso el mismo día y guarda todo en el historial y en el RSS.</li>
