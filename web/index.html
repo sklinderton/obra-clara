@@ -8,6 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <script>try { if (localStorage.getItem("obraclara-tema") === "oscuro") document.documentElement.dataset.theme = "dark"; } catch (e) {}</script>
   <link rel="stylesheet" href="estilos.css">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23256abf'/%3E%3Cpath d='M7 23h18M10 23V13l6-4 6 4v10' stroke='white' stroke-width='2.5' fill='none' stroke-linejoin='round'/%3E%3C/svg%3E">
 </head>
@@ -19,10 +20,17 @@
       <span>ObraClara</span>
     </a>
     <nav aria-label="Principal">
-      <a href="#/">Obras</a>
-      <a href="#/avisos">Avisos</a>
-      <a href="#/fuentes">Fuentes<span class="solo-ancho"> y método</span></a>
+      <ul class="menu">
+        <li class="solo-ancho"><a href="#/">Inicio</a></li>
+        <li class="desplegable">
+          <button type="button" id="btn-obras" aria-expanded="false" aria-controls="menu-obras">Obras <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg></button>
+          <ul id="menu-obras" class="submenu" hidden></ul>
+        </li>
+        <li><a href="#/avisos">Avisos</a></li>
+        <li><a href="#/fuentes">Fuentes<span class="solo-ancho"> y método</span></a></li>
+      </ul>
       <button type="button" id="btn-texto" class="btn-texto" aria-pressed="false" title="Agrandar el texto">A<span aria-hidden="true">+</span><span class="sr">Texto más grande</span></button>
+      <button type="button" id="btn-tema" class="btn-tema" aria-pressed="false" title="Usar tema oscuro"><svg class="ico-luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><svg class="ico-sol" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="sr">Tema oscuro</span></button>
     </nav>
   </header>
 
@@ -31,8 +39,26 @@
   </main>
 
   <footer class="pie">
-    <p>Prototipo académico del curso Visualización de Datos, Universidad Lead, 2026. Equipo: Jason Barrantes, Deykel Bernard y Nicole Camacho.</p>
-    <p>Datos públicos de <a href="https://www.obrapublica.info/" rel="noopener">obrapublica.info</a> (CGR, proyecto dIAra) y <a href="https://rendircuentas.mideplan.go.cr/" rel="noopener">MapaInversiones</a> (MIDEPLAN). No es un sitio oficial.</p>
+    <div class="pie-columnas">
+      <div>
+        <p class="pie-marca">ObraClara</p>
+        <p>Prototipo académico del curso Visualización de Datos, Universidad Lead, 2026. Equipo: Jason Barrantes, Deykel Bernard y Nicole Camacho. No es un sitio oficial.</p>
+      </div>
+      <div>
+        <p class="pie-titulo">Explorar</p>
+        <ul>
+          <li><a href="#/obra/puente-circunvalacion">Puente sobre el río María Aguilar</a></li>
+          <li><a href="#/obra/taras-la-lima">Intercambios de Taras y La Lima</a></li>
+          <li><a href="#/obra/limoncito">Escuela de Limoncito</a></li>
+          <li><a href="#/avisos">Avisos por WhatsApp</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="pie-titulo">Datos</p>
+        <p>Datos públicos de <a href="https://www.obrapublica.info/" rel="noopener">obrapublica.info</a> (CGR, proyecto dIAra) y <a href="https://rendircuentas.mideplan.go.cr/" rel="noopener">MapaInversiones</a> (MIDEPLAN). <a href="#/fuentes">Fuentes y método</a>.</p>
+        <p class="pie-nota">Las ilustraciones son decorativas y fueron generadas con IA. Las fotos de obra son de las cámaras de dIAra.</p>
+      </div>
+    </div>
   </footer>
 
   <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
