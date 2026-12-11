@@ -131,6 +131,50 @@
           "fin_previsto": null
         }
       }
+    },
+    {
+      "fecha": "2026-12-11",
+      "generado": "2026-12-11T01:24:50-06:00",
+      "huella": "023be174e9482287",
+      "texto": "🏗️ *ObraClara · Resumen* (11 dic 2026)\n\nSin novedades: ninguna fuente pública cambió desde el último aviso.\n\n🌉 *Puente sobre el río María Aguilar*\n✅ Abrió a ocho carriles el 12 ago 2026, 25 días después del plazo inicial (380 días).\n• Costo: de US$ 4,66 millones anunciados a más de US$ 5,3 millones (+14 %). Fuente: prensa.\n⏱️ Fotos de la cámara de dIAra: la última es del 17 abr 2026 (hace 8 meses).\n\n🏫 *Escuela de Limoncito*\n• Sin plazo ni monto oficial publicado: no se puede saber si va atrasada.\n⏱️ Fotos de la cámara de dIAra: la última es del 17 abr 2026 (hace 8 meses).\n\n🛣️ *Intercambios de Taras y La Lima*\n🔴 Fuera de plazo: debía terminar el 28 feb 2025 (hace 21 meses).\n• Avance físico reportado: 54 % · dinero gastado: 55 %\n⏱️ Fotos de la cámara de dIAra: la última es del 1 jul 2024 (hace 2,4 años).\n\nMás personas o máquinas no significa más avance. Cada dato dice de cuándo es y de dónde viene:\nhttps://sklinderton.github.io/obra-clara/",
+      "novedades": 0,
+      "envio": {
+        "whatsapp": {
+          "estado_http": 200,
+          "ok": true,
+          "respuesta": ""
+        },
+        "telegram": {
+          "ok": false,
+          "simulacion": true
+        }
+      },
+      "estado": {
+        "limoncito": {
+          "evidencia_hasta": "2026-04-17",
+          "imagenes": 385,
+          "avance_fisico": null,
+          "avance_financiero": null,
+          "fase": null,
+          "fin_previsto": null
+        },
+        "taras-la-lima": {
+          "evidencia_hasta": "2024-07-01",
+          "imagenes": 1551,
+          "avance_fisico": 54.0,
+          "avance_financiero": 55.02,
+          "fase": "En ejecución",
+          "fin_previsto": "2025-02-28"
+        },
+        "puente-circunvalacion": {
+          "evidencia_hasta": "2026-04-17",
+          "imagenes": 19992,
+          "avance_fisico": null,
+          "avance_financiero": null,
+          "fase": null,
+          "fin_previsto": null
+        }
+      }
     }
   ]
 }
