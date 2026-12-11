@@ -31,6 +31,7 @@ from __future__ import annotations
 
 import json
 import sys
+import threading
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
@@ -42,8 +43,53 @@ MI = "https://rendircuentas.mideplan.go.cr"
 registro: list[dict] = []
 
 
+# Si una fuente no responde (p. ej. MapaInversiones caido el 10 dic 2026), se
+# conserva la copia de la corrida anterior con su registro original, para que
+# una sola fuente caida no detenga el pipeline ni el aviso. Despues del primer
+# fallo de un servidor, el resto de sus archivos usa la copia sin reintentar.
+_previo: dict[str, dict] | None = None
+_caidos: set[str] = set()
+_reutilizados: list[str] = []
+_cerrojo = threading.Lock()
+
+
+def _registro_previo() -> dict[str, dict]:
+    global _previo
+    with _cerrojo:
+        if _previo is None:
+            _previo = {}
+            if REGISTRO_DESCARGAS.exists():
+                _previo = {a["archivo"]: a for a in json.loads(REGISTRO_DESCARGAS.read_text(encoding="utf-8"))["archivos"]}
+        return _previo
+
+
+def _copia_anterior(destino: str, motivo: str) -> bytes | None:
+    ruta = CRUDOS / destino
+    anterior = _registro_previo().get(destino)
+    if not ruta.exists() or anterior is None:
+        return None
+    registro.append({**anterior, "reutilizado": ahora_iso(), "motivo": motivo[:200]})
+    with _cerrojo:
+        _reutilizados.append(destino)
+    return ruta.read_bytes()
+
+
 def guardar(url: str, destino: str, fuente: str, descripcion: str) -> bytes:
-    contenido, estado, tipo = descargar(url)
+    servidor = urllib.parse.urlsplit(url).netloc
+    if servidor in _caidos:
+        copia = _copia_anterior(destino, f"{servidor} no respondio en esta corrida")
+        if copia is not None:
+            return copia
+    try:
+        contenido, estado, tipo = descargar(url)
+    except RuntimeError as e:
+        with _cerrojo:
+            _caidos.add(servidor)
+        copia = _copia_anterior(destino, str(e))
+        if copia is None:
+            raise
+        print(f"  aviso: {servidor} no respondio; se usa la copia anterior de {destino}")
+        return copia
     ruta = CRUDOS / destino
     ruta.parent.mkdir(parents=True, exist_ok=True)
     ruta.write_bytes(contenido)
@@ -180,6 +226,9 @@ def main() -> None:
     descargar_prensa()
     escribir_json(REGISTRO_DESCARGAS, {"generado": ahora_iso(), "archivos": registro})
     print(f"Listo: {len(registro)} archivos descargados. Registro en {REGISTRO_DESCARGAS.name}")
+    if _reutilizados:
+        print(f"Atencion: {len(_reutilizados)} archivos no se pudieron descargar y se usa la copia anterior "
+              f"(servidores sin respuesta: {', '.join(sorted(_caidos))})")
 
 
 if __name__ == "__main__":

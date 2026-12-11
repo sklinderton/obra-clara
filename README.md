@@ -107,6 +107,17 @@ atrasa horas o los descarta, sobre todo los que caen en hora exacta. El 9 de dic
 8:47; si la primera ya envió el aviso del día, la segunda ve la misma huella y no lo repite. La fecha del aviso
 se toma en hora de Costa Rica (`TZ: America/Costa_Rica`), no en UTC.
 
+**Disparador local de respaldo.** El 10 de diciembre GitHub corrió la de las 5:23 con 17 horas de atraso. Por eso
+una tarea del Programador de tareas de Windows ("ObraClara - aviso diario", en la computadora de Jason)
+ejecuta `pipeline/disparar_aviso.ps1` cada hora de 6:05 a 20:05. Si ese día todavía no hubo una corrida
+buena, el script la dispara con `gh workflow run`; si ya la hubo, no hace nada. Deja bitácora en
+`%TEMP%\obraclara-disparador.log`. Para quitarla: `Unregister-ScheduledTask "ObraClara - aviso diario"`.
+
+**Si una fuente no responde.** Esa misma corrida falló porque MapaInversiones no respondía. Ahora
+`p1_descargar.py` conserva la copia de la corrida anterior de cada archivo que no se pudo descargar, con su
+registro original y la marca `reutilizado` en `_registro_descargas.json`, y el pipeline sigue hasta el aviso.
+Las fechas de consulta que muestra la web siguen siendo las de la última descarga real.
+
 Cuando venza la prueba, el envío a WhatsApp falla sin detener el flujo: el aviso se sigue guardando en `#/avisos`
 y en el RSS.
 
