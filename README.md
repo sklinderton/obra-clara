@@ -107,7 +107,7 @@ atrasa horas o los descarta, sobre todo los que caen en hora exacta. El 9 de dic
 8:47; si la primera ya envió el aviso del día, la segunda ve la misma huella y no lo repite. La fecha del aviso
 se toma en hora de Costa Rica (`TZ: America/Costa_Rica`), no en UTC.
 
-**Disparador local de respaldo.** El 10 de diciembre GitHub corrió la de las 5:23 con 17 horas de atraso. Por eso
+**Disparador local de respaldo.** El 10 de diciembre GitHub no corrió ninguna corrida programada a su hora: la primera llegó a las 22:31, más de 13 horas tarde. Por eso
 una tarea del Programador de tareas de Windows ("ObraClara - aviso diario", en la computadora de Jason)
 ejecuta `pipeline/disparar_aviso.ps1` cada hora de 6:05 a 20:05. Si ese día todavía no hubo una corrida
 buena, el script la dispara con `gh workflow run`; si ya la hubo, no hace nada. Deja bitácora en
