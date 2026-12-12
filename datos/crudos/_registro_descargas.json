@@ -1,12 +1,12 @@
 {
-  "generado": "2026-12-11T22:24:31-06:00",
+  "generado": "2026-12-12T01:20:31-06:00",
   "archivos": [
     {
       "archivo": "obrapublica/limoncito/manifest.json",
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Manifiesto de fechas y estadisticas del portal Limoncito",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/manifest.json",
-      "descargado": "2026-12-11T22:21:17-06:00",
+      "descargado": "2026-12-12T01:17:01-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 2699,
@@ -17,7 +17,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260101",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260101/index.json",
-      "descargado": "2026-12-11T22:21:18-06:00",
+      "descargado": "2026-12-12T01:17:02-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7430,
@@ -28,7 +28,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260101",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260101.txt",
-      "descargado": "2026-12-11T22:21:18-06:00",
+      "descargado": "2026-12-12T01:17:02-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 816,
@@ -39,7 +39,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260102",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260102/index.json",
-      "descargado": "2026-12-11T22:21:18-06:00",
+      "descargado": "2026-12-12T01:17:03-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7403,
@@ -50,7 +50,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260102",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260102.txt",
-      "descargado": "2026-12-11T22:21:19-06:00",
+      "descargado": "2026-12-12T01:17:03-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 849,
@@ -61,7 +61,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260105",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260105/index.json",
-      "descargado": "2026-12-11T22:21:19-06:00",
+      "descargado": "2026-12-12T01:17:04-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7625,
@@ -72,7 +72,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260105",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260105.txt",
-      "descargado": "2026-12-11T22:21:20-06:00",
+      "descargado": "2026-12-12T01:17:04-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 655,
@@ -83,7 +83,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260106",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260106/index.json",
-      "descargado": "2026-12-11T22:21:20-06:00",
+      "descargado": "2026-12-12T01:17:05-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7239,
@@ -94,7 +94,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260106",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260106.txt",
-      "descargado": "2026-12-11T22:21:20-06:00",
+      "descargado": "2026-12-12T01:17:05-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 799,
@@ -105,7 +105,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260107",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260107/index.json",
-      "descargado": "2026-12-11T22:21:21-06:00",
+      "descargado": "2026-12-12T01:17:06-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7382,
@@ -116,7 +116,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260107",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260107.txt",
-      "descargado": "2026-12-11T22:21:21-06:00",
+      "descargado": "2026-12-12T01:17:06-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 851,
@@ -127,7 +127,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260108",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260108/index.json",
-      "descargado": "2026-12-11T22:21:22-06:00",
+      "descargado": "2026-12-12T01:17:07-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 6606,
@@ -138,7 +138,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260108",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260108.txt",
-      "descargado": "2026-12-11T22:21:22-06:00",
+      "descargado": "2026-12-12T01:17:07-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 965,
@@ -149,7 +149,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260109",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260109/index.json",
-      "descargado": "2026-12-11T22:21:23-06:00",
+      "descargado": "2026-12-12T01:17:08-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7397,
@@ -160,7 +160,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260109",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260109.txt",
-      "descargado": "2026-12-11T22:21:23-06:00",
+      "descargado": "2026-12-12T01:17:08-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1115,
@@ -171,7 +171,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260112",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260112/index.json",
-      "descargado": "2026-12-11T22:21:23-06:00",
+      "descargado": "2026-12-12T01:17:09-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 6759,
@@ -182,7 +182,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260112",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260112.txt",
-      "descargado": "2026-12-11T22:21:24-06:00",
+      "descargado": "2026-12-12T01:17:09-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 825,
@@ -193,7 +193,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260113",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260113/index.json",
-      "descargado": "2026-12-11T22:21:24-06:00",
+      "descargado": "2026-12-12T01:17:10-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7142,
@@ -204,7 +204,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260113",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260113.txt",
-      "descargado": "2026-12-11T22:21:24-06:00",
+      "descargado": "2026-12-12T01:17:10-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 766,
@@ -215,7 +215,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260114",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260114/index.json",
-      "descargado": "2026-12-11T22:21:25-06:00",
+      "descargado": "2026-12-12T01:17:11-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 6807,
@@ -226,7 +226,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260114",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260114.txt",
-      "descargado": "2026-12-11T22:21:25-06:00",
+      "descargado": "2026-12-12T01:17:11-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 808,
@@ -237,7 +237,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260115",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260115/index.json",
-      "descargado": "2026-12-11T22:21:26-06:00",
+      "descargado": "2026-12-12T01:17:11-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7175,
@@ -248,7 +248,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260115",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260115.txt",
-      "descargado": "2026-12-11T22:21:26-06:00",
+      "descargado": "2026-12-12T01:17:12-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 874,
@@ -259,7 +259,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260116",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260116/index.json",
-      "descargado": "2026-12-11T22:21:26-06:00",
+      "descargado": "2026-12-12T01:17:12-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 6856,
@@ -270,7 +270,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260116",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260116.txt",
-      "descargado": "2026-12-11T22:21:27-06:00",
+      "descargado": "2026-12-12T01:17:13-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 686,
@@ -281,7 +281,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260119",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260119/index.json",
-      "descargado": "2026-12-11T22:21:27-06:00",
+      "descargado": "2026-12-12T01:17:13-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7012,
@@ -292,7 +292,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260119",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260119.txt",
-      "descargado": "2026-12-11T22:21:27-06:00",
+      "descargado": "2026-12-12T01:17:14-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 858,
@@ -303,7 +303,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260120",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260120/index.json",
-      "descargado": "2026-12-11T22:21:28-06:00",
+      "descargado": "2026-12-12T01:17:14-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 6863,
@@ -314,7 +314,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260120",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260120.txt",
-      "descargado": "2026-12-11T22:21:28-06:00",
+      "descargado": "2026-12-12T01:17:15-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 778,
@@ -325,7 +325,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260121",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260121/index.json",
-      "descargado": "2026-12-11T22:21:29-06:00",
+      "descargado": "2026-12-12T01:17:15-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7012,
@@ -336,7 +336,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260121",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260121.txt",
-      "descargado": "2026-12-11T22:21:29-06:00",
+      "descargado": "2026-12-12T01:17:16-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 886,
@@ -347,7 +347,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260122",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260122/index.json",
-      "descargado": "2026-12-11T22:21:29-06:00",
+      "descargado": "2026-12-12T01:17:16-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7281,
@@ -358,7 +358,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260122",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260122.txt",
-      "descargado": "2026-12-11T22:21:30-06:00",
+      "descargado": "2026-12-12T01:17:17-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 830,
@@ -369,7 +369,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260123",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260123/index.json",
-      "descargado": "2026-12-11T22:21:30-06:00",
+      "descargado": "2026-12-12T01:17:17-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7196,
@@ -380,7 +380,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260123",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260123.txt",
-      "descargado": "2026-12-11T22:21:31-06:00",
+      "descargado": "2026-12-12T01:17:18-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 891,
@@ -391,7 +391,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260126",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260126/index.json",
-      "descargado": "2026-12-11T22:21:31-06:00",
+      "descargado": "2026-12-12T01:17:18-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7208,
@@ -402,7 +402,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260126",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260126.txt",
-      "descargado": "2026-12-11T22:21:31-06:00",
+      "descargado": "2026-12-12T01:17:19-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 830,
@@ -413,7 +413,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260127",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260127/index.json",
-      "descargado": "2026-12-11T22:21:32-06:00",
+      "descargado": "2026-12-12T01:17:19-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7306,
@@ -424,7 +424,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260127",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260127.txt",
-      "descargado": "2026-12-11T22:21:32-06:00",
+      "descargado": "2026-12-12T01:17:19-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 912,
@@ -435,7 +435,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260128",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260128/index.json",
-      "descargado": "2026-12-11T22:21:32-06:00",
+      "descargado": "2026-12-12T01:17:20-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7201,
@@ -446,7 +446,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260128",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260128.txt",
-      "descargado": "2026-12-11T22:21:33-06:00",
+      "descargado": "2026-12-12T01:17:20-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 879,
@@ -457,7 +457,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260129",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260129/index.json",
-      "descargado": "2026-12-11T22:21:33-06:00",
+      "descargado": "2026-12-12T01:17:21-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7047,
@@ -468,7 +468,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260129",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260129.txt",
-      "descargado": "2026-12-11T22:21:33-06:00",
+      "descargado": "2026-12-12T01:17:21-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 799,
@@ -479,7 +479,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260130",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260130/index.json",
-      "descargado": "2026-12-11T22:21:34-06:00",
+      "descargado": "2026-12-12T01:17:22-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 6983,
@@ -490,7 +490,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260130",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260130.txt",
-      "descargado": "2026-12-11T22:21:34-06:00",
+      "descargado": "2026-12-12T01:17:22-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 904,
@@ -501,7 +501,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260202",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260202/index.json",
-      "descargado": "2026-12-11T22:21:35-06:00",
+      "descargado": "2026-12-12T01:17:23-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 6915,
@@ -512,7 +512,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260202",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260202.txt",
-      "descargado": "2026-12-11T22:21:35-06:00",
+      "descargado": "2026-12-12T01:17:23-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 941,
@@ -523,7 +523,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260203",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260203/index.json",
-      "descargado": "2026-12-11T22:21:35-06:00",
+      "descargado": "2026-12-12T01:17:24-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 6530,
@@ -534,7 +534,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260203",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260203.txt",
-      "descargado": "2026-12-11T22:21:36-06:00",
+      "descargado": "2026-12-12T01:17:24-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 813,
@@ -545,7 +545,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260204",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260204/index.json",
-      "descargado": "2026-12-11T22:21:36-06:00",
+      "descargado": "2026-12-12T01:17:25-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 6318,
@@ -556,7 +556,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260204",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260204.txt",
-      "descargado": "2026-12-11T22:21:36-06:00",
+      "descargado": "2026-12-12T01:17:25-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 783,
@@ -567,7 +567,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260205",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260205/index.json",
-      "descargado": "2026-12-11T22:21:37-06:00",
+      "descargado": "2026-12-12T01:17:26-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 4351,
@@ -578,7 +578,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260205",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260205.txt",
-      "descargado": "2026-12-11T22:21:37-06:00",
+      "descargado": "2026-12-12T01:17:26-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 833,
@@ -589,7 +589,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260206",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260206/index.json",
-      "descargado": "2026-12-11T22:21:38-06:00",
+      "descargado": "2026-12-12T01:17:26-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 1962,
@@ -600,7 +600,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260206",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260206.txt",
-      "descargado": "2026-12-11T22:21:38-06:00",
+      "descargado": "2026-12-12T01:17:27-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 792,
@@ -611,7 +611,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260209",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260209/index.json",
-      "descargado": "2026-12-11T22:21:38-06:00",
+      "descargado": "2026-12-12T01:17:27-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 787,
@@ -622,7 +622,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260209",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260209.txt",
-      "descargado": "2026-12-11T22:21:39-06:00",
+      "descargado": "2026-12-12T01:17:28-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 399,
@@ -633,7 +633,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260210",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260210/index.json",
-      "descargado": "2026-12-11T22:21:39-06:00",
+      "descargado": "2026-12-12T01:17:28-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 787,
@@ -644,7 +644,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260210",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260210.txt",
-      "descargado": "2026-12-11T22:21:40-06:00",
+      "descargado": "2026-12-12T01:17:29-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1002,
@@ -655,7 +655,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260211",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260211/index.json",
-      "descargado": "2026-12-11T22:21:40-06:00",
+      "descargado": "2026-12-12T01:17:29-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 4057,
@@ -666,7 +666,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260211",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260211.txt",
-      "descargado": "2026-12-11T22:21:40-06:00",
+      "descargado": "2026-12-12T01:17:30-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 886,
@@ -677,7 +677,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260212",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260212/index.json",
-      "descargado": "2026-12-11T22:21:41-06:00",
+      "descargado": "2026-12-12T01:17:30-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 9035,
@@ -688,7 +688,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260212",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260212.txt",
-      "descargado": "2026-12-11T22:21:41-06:00",
+      "descargado": "2026-12-12T01:17:31-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1060,
@@ -699,7 +699,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260213",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260213/index.json",
-      "descargado": "2026-12-11T22:21:41-06:00",
+      "descargado": "2026-12-12T01:17:31-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 9721,
@@ -710,7 +710,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260213",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260213.txt",
-      "descargado": "2026-12-11T22:21:42-06:00",
+      "descargado": "2026-12-12T01:17:32-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 907,
@@ -721,7 +721,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260216",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260216/index.json",
-      "descargado": "2026-12-11T22:21:42-06:00",
+      "descargado": "2026-12-12T01:17:32-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 9778,
@@ -732,7 +732,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260216",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260216.txt",
-      "descargado": "2026-12-11T22:21:42-06:00",
+      "descargado": "2026-12-12T01:17:33-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 919,
@@ -743,7 +743,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260217",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260217/index.json",
-      "descargado": "2026-12-11T22:21:43-06:00",
+      "descargado": "2026-12-12T01:17:33-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8198,
@@ -754,7 +754,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260217",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260217.txt",
-      "descargado": "2026-12-11T22:21:43-06:00",
+      "descargado": "2026-12-12T01:17:34-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1055,
@@ -765,7 +765,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260218",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260218/index.json",
-      "descargado": "2026-12-11T22:21:44-06:00",
+      "descargado": "2026-12-12T01:17:34-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8831,
@@ -776,7 +776,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260218",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260218.txt",
-      "descargado": "2026-12-11T22:21:44-06:00",
+      "descargado": "2026-12-12T01:17:35-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1046,
@@ -787,7 +787,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260219",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260219/index.json",
-      "descargado": "2026-12-11T22:21:44-06:00",
+      "descargado": "2026-12-12T01:17:35-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8983,
@@ -798,7 +798,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260219",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260219.txt",
-      "descargado": "2026-12-11T22:21:45-06:00",
+      "descargado": "2026-12-12T01:17:36-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1050,
@@ -809,7 +809,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260220",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260220/index.json",
-      "descargado": "2026-12-11T22:21:45-06:00",
+      "descargado": "2026-12-12T01:17:36-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8832,
@@ -820,7 +820,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260220",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260220.txt",
-      "descargado": "2026-12-11T22:21:45-06:00",
+      "descargado": "2026-12-12T01:17:37-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 902,
@@ -831,7 +831,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260223",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260223/index.json",
-      "descargado": "2026-12-11T22:21:46-06:00",
+      "descargado": "2026-12-12T01:17:37-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8891,
@@ -842,7 +842,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260223",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260223.txt",
-      "descargado": "2026-12-11T22:21:46-06:00",
+      "descargado": "2026-12-12T01:17:38-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 906,
@@ -853,7 +853,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260224",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260224/index.json",
-      "descargado": "2026-12-11T22:21:46-06:00",
+      "descargado": "2026-12-12T01:17:38-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 9072,
@@ -864,7 +864,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260224",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260224.txt",
-      "descargado": "2026-12-11T22:21:47-06:00",
+      "descargado": "2026-12-12T01:17:39-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 978,
@@ -875,7 +875,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260225",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260225/index.json",
-      "descargado": "2026-12-11T22:21:47-06:00",
+      "descargado": "2026-12-12T01:17:39-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8974,
@@ -886,7 +886,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260225",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260225.txt",
-      "descargado": "2026-12-11T22:21:48-06:00",
+      "descargado": "2026-12-12T01:17:40-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 857,
@@ -897,7 +897,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260226",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260226/index.json",
-      "descargado": "2026-12-11T22:21:48-06:00",
+      "descargado": "2026-12-12T01:17:40-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8103,
@@ -908,7 +908,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260226",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260226.txt",
-      "descargado": "2026-12-11T22:21:48-06:00",
+      "descargado": "2026-12-12T01:17:41-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 948,
@@ -919,7 +919,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260227",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260227/index.json",
-      "descargado": "2026-12-11T22:21:49-06:00",
+      "descargado": "2026-12-12T01:17:41-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8709,
@@ -930,7 +930,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260227",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260227.txt",
-      "descargado": "2026-12-11T22:21:49-06:00",
+      "descargado": "2026-12-12T01:17:42-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1112,
@@ -941,7 +941,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260302",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260302/index.json",
-      "descargado": "2026-12-11T22:21:49-06:00",
+      "descargado": "2026-12-12T01:17:42-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8265,
@@ -952,7 +952,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260302",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260302.txt",
-      "descargado": "2026-12-11T22:21:50-06:00",
+      "descargado": "2026-12-12T01:17:43-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1028,
@@ -963,7 +963,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260303",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260303/index.json",
-      "descargado": "2026-12-11T22:21:50-06:00",
+      "descargado": "2026-12-12T01:17:43-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8273,
@@ -974,7 +974,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260303",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260303.txt",
-      "descargado": "2026-12-11T22:21:51-06:00",
+      "descargado": "2026-12-12T01:17:44-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1104,
@@ -985,7 +985,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260304",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260304/index.json",
-      "descargado": "2026-12-11T22:21:51-06:00",
+      "descargado": "2026-12-12T01:17:44-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 9113,
@@ -996,7 +996,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260304",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260304.txt",
-      "descargado": "2026-12-11T22:21:51-06:00",
+      "descargado": "2026-12-12T01:17:45-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1005,
@@ -1007,7 +1007,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260305",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260305/index.json",
-      "descargado": "2026-12-11T22:21:52-06:00",
+      "descargado": "2026-12-12T01:17:45-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8656,
@@ -1018,7 +1018,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260305",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260305.txt",
-      "descargado": "2026-12-11T22:21:52-06:00",
+      "descargado": "2026-12-12T01:17:46-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1083,
@@ -1029,7 +1029,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260306",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260306/index.json",
-      "descargado": "2026-12-11T22:21:52-06:00",
+      "descargado": "2026-12-12T01:17:46-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8397,
@@ -1040,7 +1040,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260306",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260306.txt",
-      "descargado": "2026-12-11T22:21:53-06:00",
+      "descargado": "2026-12-12T01:17:47-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 980,
@@ -1051,7 +1051,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260309",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260309/index.json",
-      "descargado": "2026-12-11T22:21:53-06:00",
+      "descargado": "2026-12-12T01:17:47-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8524,
@@ -1062,7 +1062,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260309",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260309.txt",
-      "descargado": "2026-12-11T22:21:53-06:00",
+      "descargado": "2026-12-12T01:17:48-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 930,
@@ -1073,7 +1073,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260310",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260310/index.json",
-      "descargado": "2026-12-11T22:21:54-06:00",
+      "descargado": "2026-12-12T01:17:48-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8516,
@@ -1084,7 +1084,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260310",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260310.txt",
-      "descargado": "2026-12-11T22:21:54-06:00",
+      "descargado": "2026-12-12T01:17:48-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 881,
@@ -1095,7 +1095,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260311",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260311/index.json",
-      "descargado": "2026-12-11T22:21:55-06:00",
+      "descargado": "2026-12-12T01:17:49-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8717,
@@ -1106,7 +1106,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260311",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260311.txt",
-      "descargado": "2026-12-11T22:21:55-06:00",
+      "descargado": "2026-12-12T01:17:49-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1128,
@@ -1117,7 +1117,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260312",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260312/index.json",
-      "descargado": "2026-12-11T22:21:55-06:00",
+      "descargado": "2026-12-12T01:17:50-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8293,
@@ -1128,7 +1128,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260312",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260312.txt",
-      "descargado": "2026-12-11T22:21:56-06:00",
+      "descargado": "2026-12-12T01:17:50-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1189,
@@ -1139,7 +1139,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260313",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260313/index.json",
-      "descargado": "2026-12-11T22:21:56-06:00",
+      "descargado": "2026-12-12T01:17:51-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8747,
@@ -1150,7 +1150,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260313",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260313.txt",
-      "descargado": "2026-12-11T22:21:56-06:00",
+      "descargado": "2026-12-12T01:17:51-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 874,
@@ -1161,7 +1161,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260316",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260316/index.json",
-      "descargado": "2026-12-11T22:21:57-06:00",
+      "descargado": "2026-12-12T01:17:52-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8082,
@@ -1172,7 +1172,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260316",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260316.txt",
-      "descargado": "2026-12-11T22:21:57-06:00",
+      "descargado": "2026-12-12T01:17:52-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 984,
@@ -1183,7 +1183,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260317",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260317/index.json",
-      "descargado": "2026-12-11T22:21:57-06:00",
+      "descargado": "2026-12-12T01:17:53-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8072,
@@ -1194,7 +1194,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260317",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260317.txt",
-      "descargado": "2026-12-11T22:21:58-06:00",
+      "descargado": "2026-12-12T01:17:53-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 956,
@@ -1205,7 +1205,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260318",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260318/index.json",
-      "descargado": "2026-12-11T22:21:58-06:00",
+      "descargado": "2026-12-12T01:17:54-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8489,
@@ -1216,7 +1216,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260318",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260318.txt",
-      "descargado": "2026-12-11T22:21:59-06:00",
+      "descargado": "2026-12-12T01:17:54-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 819,
@@ -1227,7 +1227,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260319",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260319/index.json",
-      "descargado": "2026-12-11T22:21:59-06:00",
+      "descargado": "2026-12-12T01:17:55-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8794,
@@ -1238,7 +1238,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260319",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260319.txt",
-      "descargado": "2026-12-11T22:21:59-06:00",
+      "descargado": "2026-12-12T01:17:55-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 905,
@@ -1249,7 +1249,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260320",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260320/index.json",
-      "descargado": "2026-12-11T22:22:00-06:00",
+      "descargado": "2026-12-12T01:17:56-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8949,
@@ -1260,7 +1260,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260320",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260320.txt",
-      "descargado": "2026-12-11T22:22:00-06:00",
+      "descargado": "2026-12-12T01:17:56-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 931,
@@ -1271,7 +1271,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260323",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260323/index.json",
-      "descargado": "2026-12-11T22:22:00-06:00",
+      "descargado": "2026-12-12T01:17:57-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8246,
@@ -1282,7 +1282,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260323",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260323.txt",
-      "descargado": "2026-12-11T22:22:01-06:00",
+      "descargado": "2026-12-12T01:17:57-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 957,
@@ -1293,7 +1293,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260324",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260324/index.json",
-      "descargado": "2026-12-11T22:22:01-06:00",
+      "descargado": "2026-12-12T01:17:57-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7751,
@@ -1304,7 +1304,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260324",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260324.txt",
-      "descargado": "2026-12-11T22:22:02-06:00",
+      "descargado": "2026-12-12T01:17:58-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1135,
@@ -1315,7 +1315,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260325",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260325/index.json",
-      "descargado": "2026-12-11T22:22:02-06:00",
+      "descargado": "2026-12-12T01:17:58-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8785,
@@ -1326,7 +1326,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260325",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260325.txt",
-      "descargado": "2026-12-11T22:22:02-06:00",
+      "descargado": "2026-12-12T01:17:59-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 904,
@@ -1337,7 +1337,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260326",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260326/index.json",
-      "descargado": "2026-12-11T22:22:03-06:00",
+      "descargado": "2026-12-12T01:18:00-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8473,
@@ -1348,7 +1348,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260326",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260326.txt",
-      "descargado": "2026-12-11T22:22:03-06:00",
+      "descargado": "2026-12-12T01:18:00-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1008,
@@ -1359,7 +1359,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260327",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260327/index.json",
-      "descargado": "2026-12-11T22:22:03-06:00",
+      "descargado": "2026-12-12T01:18:00-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8252,
@@ -1370,7 +1370,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260327",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260327.txt",
-      "descargado": "2026-12-11T22:22:04-06:00",
+      "descargado": "2026-12-12T01:18:01-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 899,
@@ -1381,7 +1381,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260330",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260330/index.json",
-      "descargado": "2026-12-11T22:22:04-06:00",
+      "descargado": "2026-12-12T01:18:01-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8559,
@@ -1392,7 +1392,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260330",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260330.txt",
-      "descargado": "2026-12-11T22:22:05-06:00",
+      "descargado": "2026-12-12T01:18:02-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 979,
@@ -1403,7 +1403,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260331",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260331/index.json",
-      "descargado": "2026-12-11T22:22:05-06:00",
+      "descargado": "2026-12-12T01:18:02-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8663,
@@ -1414,7 +1414,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260331",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260331.txt",
-      "descargado": "2026-12-11T22:22:05-06:00",
+      "descargado": "2026-12-12T01:18:03-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1092,
@@ -1425,7 +1425,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260401",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260401/index.json",
-      "descargado": "2026-12-11T22:22:06-06:00",
+      "descargado": "2026-12-12T01:18:03-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8291,
@@ -1436,7 +1436,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260401",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260401.txt",
-      "descargado": "2026-12-11T22:22:06-06:00",
+      "descargado": "2026-12-12T01:18:04-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1070,
@@ -1447,7 +1447,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260402",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260402/index.json",
-      "descargado": "2026-12-11T22:22:06-06:00",
+      "descargado": "2026-12-12T01:18:04-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8718,
@@ -1458,7 +1458,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260402",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260402.txt",
-      "descargado": "2026-12-11T22:22:07-06:00",
+      "descargado": "2026-12-12T01:18:05-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 819,
@@ -1469,7 +1469,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260403",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260403/index.json",
-      "descargado": "2026-12-11T22:22:07-06:00",
+      "descargado": "2026-12-12T01:18:05-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8437,
@@ -1480,7 +1480,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260403",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260403.txt",
-      "descargado": "2026-12-11T22:22:08-06:00",
+      "descargado": "2026-12-12T01:18:06-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1214,
@@ -1491,7 +1491,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260406",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260406/index.json",
-      "descargado": "2026-12-11T22:22:08-06:00",
+      "descargado": "2026-12-12T01:18:06-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8402,
@@ -1502,7 +1502,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260406",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260406.txt",
-      "descargado": "2026-12-11T22:22:08-06:00",
+      "descargado": "2026-12-12T01:18:07-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 959,
@@ -1513,7 +1513,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260407",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260407/index.json",
-      "descargado": "2026-12-11T22:22:09-06:00",
+      "descargado": "2026-12-12T01:18:07-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8178,
@@ -1524,7 +1524,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260407",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260407.txt",
-      "descargado": "2026-12-11T22:22:09-06:00",
+      "descargado": "2026-12-12T01:18:07-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 918,
@@ -1535,7 +1535,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260408",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260408/index.json",
-      "descargado": "2026-12-11T22:22:09-06:00",
+      "descargado": "2026-12-12T01:18:08-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8477,
@@ -1546,7 +1546,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260408",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260408.txt",
-      "descargado": "2026-12-11T22:22:10-06:00",
+      "descargado": "2026-12-12T01:18:08-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 985,
@@ -1557,7 +1557,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260409",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260409/index.json",
-      "descargado": "2026-12-11T22:22:10-06:00",
+      "descargado": "2026-12-12T01:18:09-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8932,
@@ -1568,7 +1568,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260409",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260409.txt",
-      "descargado": "2026-12-11T22:22:11-06:00",
+      "descargado": "2026-12-12T01:18:09-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 918,
@@ -1579,7 +1579,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260410",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260410/index.json",
-      "descargado": "2026-12-11T22:22:11-06:00",
+      "descargado": "2026-12-12T01:18:10-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8211,
@@ -1590,7 +1590,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260410",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260410.txt",
-      "descargado": "2026-12-11T22:22:11-06:00",
+      "descargado": "2026-12-12T01:18:10-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 894,
@@ -1601,7 +1601,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260413",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260413/index.json",
-      "descargado": "2026-12-11T22:22:12-06:00",
+      "descargado": "2026-12-12T01:18:11-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8301,
@@ -1612,7 +1612,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260413",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260413.txt",
-      "descargado": "2026-12-11T22:22:12-06:00",
+      "descargado": "2026-12-12T01:18:11-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1107,
@@ -1623,7 +1623,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260414",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260414/index.json",
-      "descargado": "2026-12-11T22:22:12-06:00",
+      "descargado": "2026-12-12T01:18:12-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8681,
@@ -1634,7 +1634,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260414",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260414.txt",
-      "descargado": "2026-12-11T22:22:13-06:00",
+      "descargado": "2026-12-12T01:18:12-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 894,
@@ -1645,7 +1645,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260415",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260415/index.json",
-      "descargado": "2026-12-11T22:22:13-06:00",
+      "descargado": "2026-12-12T01:18:13-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8277,
@@ -1656,7 +1656,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260415",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260415.txt",
-      "descargado": "2026-12-11T22:22:13-06:00",
+      "descargado": "2026-12-12T01:18:13-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 980,
@@ -1667,7 +1667,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260416",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260416/index.json",
-      "descargado": "2026-12-11T22:22:14-06:00",
+      "descargado": "2026-12-12T01:18:14-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 7893,
@@ -1678,7 +1678,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260416",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260416.txt",
-      "descargado": "2026-12-11T22:22:14-06:00",
+      "descargado": "2026-12-12T01:18:14-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 1035,
@@ -1689,7 +1689,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Analisis por imagen del 20260417",
       "url": "https://www.obrapublica.info/static/limoncito/data/json/20260417/index.json",
-      "descargado": "2026-12-11T22:22:15-06:00",
+      "descargado": "2026-12-12T01:18:15-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 8198,
@@ -1700,7 +1700,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Resumen diario generado por IA del 20260417",
       "url": "https://www.obrapublica.info/static/limoncito/data/resumenes/20260417.txt",
-      "descargado": "2026-12-11T22:22:15-06:00",
+      "descargado": "2026-12-12T01:18:15-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/plain; charset=utf-8",
       "bytes": 844,
@@ -1711,29 +1711,29 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Mapa de obras: Cartago, Costa Rica",
       "url": "https://www.obrapublica.info/map?city=Cartago%2C%20Costa%20Rica",
-      "descargado": "2026-12-11T22:22:15-06:00",
+      "descargado": "2026-12-12T01:18:16-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/html; charset=utf-8",
       "bytes": 36245,
-      "sha256": "2c2e51b2641205780544375a575dde0d460dd5e66e2d390dcf18b906f06ff29f"
+      "sha256": "12d4bc95bbe9d28fcd76e917302b5c756593e07dbb3196317695915d078fcecf"
     },
     {
       "archivo": "obrapublica/mapa_san_jose.html",
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Mapa de obras: San José, Costa Rica",
       "url": "https://www.obrapublica.info/map?city=San%20Jos%C3%A9%2C%20Costa%20Rica",
-      "descargado": "2026-12-11T22:22:16-06:00",
+      "descargado": "2026-12-12T01:18:16-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/html; charset=utf-8",
       "bytes": 36094,
-      "sha256": "f8f1888b1fde1bcdc766cc6d6fa69c552f19454c075fb85218494b7cd4ca4611"
+      "sha256": "f640f8aa85bd41a8ccbbb2a6278c32b79e509e0deedc4d67a10af6e51e530278"
     },
     {
       "archivo": "obrapublica/tablero_taras_lima.html",
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Tablero de la obra Taras-La Lima (serie diaria incrustada)",
       "url": "https://www.obrapublica.info/taras-lima",
-      "descargado": "2026-12-11T22:22:16-06:00",
+      "descargado": "2026-12-12T01:18:17-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/html; charset=utf-8",
       "bytes": 9911,
@@ -1744,7 +1744,7 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Lista de archivos que usa el chatbot (el CSV no es descargable)",
       "url": "https://www.obrapublica.info/list-csv",
-      "descargado": "2026-12-11T22:22:17-06:00",
+      "descargado": "2026-12-12T01:18:17-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 36,
@@ -1760,7 +1760,7 @@
       "tipo_contenido": "text/html; charset=utf-8",
       "bytes": 88990,
       "sha256": "7916541599f34c44041dc5db9d7b89be0b9850c3808d1edba20c6a9b1aa032f3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "No se pudo descargar https://rendircuentas.mideplan.go.cr/proyecto/perfilproyecto/18394: <urlopen error [Errno 101] Network is unreachable>"
     },
     {
@@ -1773,7 +1773,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2275,
       "sha256": "874058362496aa97167220cfadeeb1ac2d953493037cef211d99ae98866a17d8",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1786,7 +1786,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2149,
       "sha256": "0a94a437c44fca7bd6b5ed6c5e3c55bd9f70930d15baf33e1d72d57871b0be10",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1799,7 +1799,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2352,
       "sha256": "44a37e3cdb709049ad2c73efaddf657f1c5a81e58fa431cd9cc47f688900e670",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1812,7 +1812,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2266,
       "sha256": "ee64d6ab788080ec2507c9459662b1e6741086dabb817977df37d2a2084f6921",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1825,7 +1825,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2104,
       "sha256": "6985cf6bec4c6d69fd20dad79f3a5705ce7e0e67e0a10f11543dfda3bc6e984a",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1838,7 +1838,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2178,
       "sha256": "4ff3f79fc93406ae5a3b30222dec3f61eb0ba6118f7192a9a963e90037050aa1",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1851,7 +1851,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2088,
       "sha256": "40400037dc28ccef518b224a3b1611f607eb5a9ce6062defda5db3f0d6b80bfd",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1864,7 +1864,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2072,
       "sha256": "c65d230a2243ef62442031acc950caa84d38df482a74683446c45e7528708686",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1877,7 +1877,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2149,
       "sha256": "52f40a85d17d68280e7b0cb8a17af9a8650c5ba4137f0ff9d4e96795a3e64c1d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1890,7 +1890,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2119,
       "sha256": "70a56749cb8af00bdffde50b9a898b1e75019199e7524698ec197b3a9e64bbf6",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1903,7 +1903,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2190,
       "sha256": "f662210a840c46086812f78b41ec2091f3106c3631043306538d8a28e13abe0e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1916,7 +1916,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2338,
       "sha256": "12468be3ac7df8827492dc1dcaab53339b007ac153290924385da58fec930fa0",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1929,7 +1929,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2315,
       "sha256": "de88a14f4af8141efcd9a87a17a6dcb730aae385b788f699231c01efee62c82d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1942,7 +1942,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 573,
       "sha256": "923be439c6bdb95b94846f5ee18a775ca199d6a40962a2726c226b19be1a54b4",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1955,7 +1955,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2377,
       "sha256": "4a1948b4da847bd8439ff09b5dbd909951576edf46e2046d680381c5aaf923a8",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1968,7 +1968,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2165,
       "sha256": "5ee6460661a78a470efb334a1734192a0a710029a52194407b7c498c7cfae5d0",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1981,7 +1981,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2172,
       "sha256": "621c97507dc0a89aa99f28f11f1ab05742228e59daacf7b3d0f6131b6e40dad3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -1994,7 +1994,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2387,
       "sha256": "0299c2726825666d3457a7c5f54306ef6f112236b4bb3c7a7f3e826d3351dea8",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2007,7 +2007,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2157,
       "sha256": "560daeb7583bff65248fd242b1db25e2a56c0ed88f6dc961797e0433971e43fb",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2020,7 +2020,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2357,
       "sha256": "481938e75198b0c7b735f637557bdf3fbf2693bdb4a3c4175277943317c50023",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2033,7 +2033,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 1626,
       "sha256": "f3344f3b01e07776f3ca22f05f053cad136607be12be5714bdd0be1fcaa0d5a8",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2046,7 +2046,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2205,
       "sha256": "3aa603795d5660875bd51f465feb6f3b7e62bd68a0882562b5b3a51eb4b65066",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2059,7 +2059,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2358,
       "sha256": "429359a3d0c4e5b2f9f279b198b119c6eb9c4a97699064f360cb8571a6127b52",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2072,7 +2072,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2157,
       "sha256": "d07b82facfec5284d57326487681f5956edc643b12433b4f46acd88097fbe582",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2085,7 +2085,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2176,
       "sha256": "41631333723afd28d82a4bf627b84d32bf852adf1acdbb7dcbb3b62f79f07642",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2098,7 +2098,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2213,
       "sha256": "c6ea3e7ed599df43cadbf3507622c361337ed5534fe88221415d221ce2edc254",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2111,7 +2111,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2357,
       "sha256": "e66352f964c2fb381d161046a8af7b204c96abfc4552495f3a69b05307ab6317",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2124,7 +2124,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2216,
       "sha256": "2d4c653f077174fe5e7da8a09175a64b1e436505c196bb52af76dbb9566f441d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2137,7 +2137,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2262,
       "sha256": "ea3f9f7e99a5aebde2ea898cbb1a113cc7a047464cb5d5a8502a7bf1d5c0fda6",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2150,7 +2150,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2182,
       "sha256": "e7cc7a9961a2e01b7ec385ef3a2f27d5f4f03829172019f7e1a5d9189e1c6a82",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2163,7 +2163,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2342,
       "sha256": "b247e3dc1e09b566c0de53a3ae015e807f63e581688bb6fb0e9368e1e171c18c",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2176,7 +2176,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2247,
       "sha256": "951da8c0812ce8ffa66183a00ebe148dfd9eacb9e9c8bc33a19a9a68817d8b76",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2189,7 +2189,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2275,
       "sha256": "07267c9400d3d88dc59fcbad5c113162afa53c0c102b64d828b7c3687db7d1f0",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2202,7 +2202,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2282,
       "sha256": "78994d33e422234824ecccee43ec6e77590f18ac5e6797b157686149db3c995b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2215,7 +2215,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2335,
       "sha256": "0519493bdc1f98aa2f0b7fdba7ee58f1675249fab20730112955ab1a7048f75b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2228,7 +2228,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2450,
       "sha256": "1fb57a8d0a2d40b163f53db7c453fd3aef3d3a5758d0715c4efc6417a4c1a598",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2241,7 +2241,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2046,
       "sha256": "ab90ee8dfb67207c7206b1a0b0c28f03960d78093d0313c9fab33afcb8d77431",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2254,7 +2254,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2135,
       "sha256": "ab5f4d3fee7998fbdf8d910af4d7c1affbbff5580c28c8a9ed3babe07aabcd4e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2267,7 +2267,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2229,
       "sha256": "e7e3d444e042019ce9a438d461c04f261e49c11653ce779c199af98d1e4c144a",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2280,7 +2280,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2332,
       "sha256": "7266829aa607e773e1f3fd45fb9e1639d79a69fef6c023d55b9171b1730e3ace",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2293,7 +2293,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2201,
       "sha256": "27bebb9e11cc24a538f58d3e9f4f082211a8b7ffdcb9b8f6757c6842bc2da1e9",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2306,7 +2306,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2044,
       "sha256": "438178a0d3a33908f874fadefdf34391428296fcfb6e45ee507f0e623ef826be",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2319,7 +2319,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2042,
       "sha256": "cf3bc7c828c7d45f5c31388cb9ad2b0e45280286c20ae5e179f1ec2c8b996973",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2332,7 +2332,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2350,
       "sha256": "7a5f46b71ec4d89364a1da29892ba4349319ecb81f3fb26d518137d8c73bab37",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2345,7 +2345,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2144,
       "sha256": "99f8c7bcfa7e906343cd536b32ee53a15224ecdc1659a01c05adf0161952aa77",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2358,7 +2358,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2238,
       "sha256": "c39285a9b2c7c54572e955adc102d84c4198dfccb94f168721471342e74f8a6e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2371,7 +2371,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2218,
       "sha256": "aa3899bcff100b47ae02bfb16b4d711d5210957a7a360bbbee7297962b7c8b67",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2384,7 +2384,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2261,
       "sha256": "f9d3465921cf170e389d57c16cf670a8a3e444394b618e4f5b300ad113c00ef0",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2397,7 +2397,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2433,
       "sha256": "b48892b8262666044bb7c09e15701d19dec4fcda9c31094a28ffa5a44f90e21f",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2410,7 +2410,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2194,
       "sha256": "745bd1d8d261fc656788f2c5d8b47ffca4c8789d4e6c1bdbf70fdb0246bbdaf2",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2423,7 +2423,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2001,
       "sha256": "ddfda96735671f1b16f091403e29abed289b9c3c2d9730537cd37e69299a0733",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2436,7 +2436,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2146,
       "sha256": "bbb2a4b05df788d70c0de2e7be08872c4622d3315a4e94349a6a128cae9a5bf3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2449,7 +2449,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2079,
       "sha256": "deac92629a3614334f57b046e61514cea6bf86cb351cac7ee175d9dbd57f74ef",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2462,7 +2462,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 1995,
       "sha256": "1dbc60bd63930de8ad4c695f858b144ec197284c26e1c53c93db11fc1600e25e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2475,7 +2475,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2020,
       "sha256": "499453e48614c128ae6b5821e6885e810d63b0f8be9f78f05299144b382b37a2",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2488,7 +2488,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2522,
       "sha256": "776c521b895069d4855b0886518aeadd6b7275afb96855c6ecce48d948469834",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2501,7 +2501,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2270,
       "sha256": "77e50b9ac1b8b9f7eed6301e5e849ad8aa0817d66cc0e19b91d4ad5ff3f4ec58",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2514,7 +2514,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2271,
       "sha256": "5690e6fc2ce35341efbaa6fd62983dea53ccf6990f11f11e600f0a1cd77adf65",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2527,7 +2527,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2160,
       "sha256": "8ac95d4129c6fa80e4f6c8157ec02f33946b6c96e4800fadbb33220caa38e471",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2540,7 +2540,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2218,
       "sha256": "5762f0d83a0d4ba1b1767be5e115849a27ed1d0ad773e36131a7c9aad68e129d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2553,7 +2553,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2226,
       "sha256": "78b62cb6009443b0c3100778baea8ddfeecc72befeb39ca7626d50d2c0d5ebd1",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2566,7 +2566,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2202,
       "sha256": "d649bbf962f0d7f3bbc1545ca7085214ec915c9699708d4bafecafaa7f160cd4",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2579,7 +2579,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2192,
       "sha256": "1fc01b30224e81316e9e95b9debf47b9cc7af256798d8ad60c10343542b84bc3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2592,7 +2592,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2440,
       "sha256": "71bf80b71de5e484488e100690fd7f57fad546d44dccc42d3ec61187119a64a7",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2605,7 +2605,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2311,
       "sha256": "70c336d49f9e549ca54005445e094ea3b17802d7d7941b4e96bff7ee2e63e80c",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2618,7 +2618,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2158,
       "sha256": "2adc6d308b573a9067c9c9c687738297031294003ce13264076454d91d5ed390",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2631,7 +2631,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2141,
       "sha256": "fac82cb8e7136959a9bec81aaa87bd3903de0755976be385dd6e1b28d93079d3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2644,7 +2644,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2155,
       "sha256": "5bb67760529acd48085e72ba5cb2c910d78def6757c0d87d71a14beeaffd64ce",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2657,7 +2657,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2300,
       "sha256": "b433f2f42ced9ffd1038fa5ceb28ae59e671e18adac016d3f69329397901145d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2670,7 +2670,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2118,
       "sha256": "c59eb160d1fd2e243a22899c6869bd12a919361609fc829f0ec4a1aa42c5544d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2683,7 +2683,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2215,
       "sha256": "ab8385f339edf715ea27a446362d32d08dbfaf09d0ebc6c433f8a3c277173f86",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2696,7 +2696,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2176,
       "sha256": "bd12e7e1a5c1570f54b9d8fcded4696c8db643a0b117dedd4e98f494ea1d2a40",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2709,7 +2709,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2126,
       "sha256": "7b6c3cd82c112e5c8f1c00f1b810b7906dc7999c3c827360ed6b99098ab20023",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2722,7 +2722,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2098,
       "sha256": "927cc90a90d8f9690e88a8835d8e2f939ab81dd1d003dd2e5a4bad2701f3c86b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2735,7 +2735,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2160,
       "sha256": "6a446a43ee5984a1a71c33fce6d1f9a33a84d8a4541b04cfc7d54f2a150ea635",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2748,7 +2748,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2084,
       "sha256": "b71691ac2563291fbb83ca14e6c454ad61ea1c9d8eb5804944171acad231fbd3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2761,7 +2761,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2505,
       "sha256": "cb6c4dc746dfa24188d9febbf8fe195e3bb5199f48d9b04222aa2f06190c2246",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2774,7 +2774,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2191,
       "sha256": "a6fe84225586cd9e249f23343a6de42eb2f2b86a3b8958fe3ea4dcb4380f5064",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2787,7 +2787,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2303,
       "sha256": "7d9ca299c5547f4ffefba32d28fb85be024e3db1fef9416225db7f7fcd96e26a",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2800,7 +2800,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2257,
       "sha256": "850bc7995a0b7ad97de6669ceb923f8957ee01c7016dfd7a4cf552c4ac59ba11",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2813,7 +2813,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2155,
       "sha256": "f29a9b62620c56f34a4c6899ecc525095e111159f792963b3bc788740a5dd007",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2826,7 +2826,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2075,
       "sha256": "8aff06b9001c5606831ba46e372ab8aa78c90d03b732c864e7ff1a987d6be3c9",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2839,7 +2839,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2269,
       "sha256": "260eda8d2a71d3f195f0b18eb37efb532e92c2658f4690a4eb5daccd9bbb7674",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2852,7 +2852,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2186,
       "sha256": "fe60c3bee32a658a0c329027817a0c146e96595ae58aea832f4f42455958dcd1",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2865,7 +2865,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2346,
       "sha256": "b750daaa6f524a1840c852b89707b98d9823d75d6b860f509c85e6b4b2b27696",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2878,7 +2878,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2273,
       "sha256": "35d8c93a36ec9e97c90e6429b157b251f27200d214931727f9ff3d0ad73d91de",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2891,7 +2891,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2275,
       "sha256": "76c35100e529e1772198b0bff1dc29b1024ed451f2c134c050cbeac967c82dde",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2904,7 +2904,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2444,
       "sha256": "c982db707308c6f698faa2587b65bea5e34f3857b89cf66039518ae861367f4d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2917,7 +2917,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 1944,
       "sha256": "88bc5ce8aeef70a2c5a9abeab2ef46575c23ab6d09f988b640fe43ba3bf12ea1",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2930,7 +2930,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2292,
       "sha256": "ec7226c44117745ac45c9356615be7f3da09867cf347a09416abd0969f5821d3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2943,7 +2943,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2225,
       "sha256": "275fe32c6d3e56a1436bff312e31165f1dc2c4ed912a7c0f4dd5477e02e6f02f",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2956,7 +2956,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2227,
       "sha256": "a39b7caf4e5728d208e0b1c0aba72a325bc16e9598fbda35a3bce2393a54b36d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2969,7 +2969,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2292,
       "sha256": "256b129a664c97d1fdc4754ff4984ce5cfce49c93b09cd62f5e1e4f9462e27a4",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2982,7 +2982,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2285,
       "sha256": "ecdec89add4db25120269779b0bb6fff2f7b49e9cf17faff69e481372639d1b9",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -2995,7 +2995,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2268,
       "sha256": "6cda58492a360e8de1ad689eb58656a126fe0a299c98cfe61ce30e70300de761",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3008,7 +3008,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2205,
       "sha256": "83513e31e779b9fdfe34cc8f69dd48a8be9fb1441f461ae8f5e1159f5868980f",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3021,7 +3021,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2239,
       "sha256": "a901b2131678406cb7d3899e55be5197e26fb99035df82cd74ddd219c01a2e7b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3034,7 +3034,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2210,
       "sha256": "bb5265e63c38798d88c1147a301d2544555abf6f6535cc754f1347219a764caa",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3047,7 +3047,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2232,
       "sha256": "44f4430e985366e4612d9f2e9581c14fcace316c6b642557e628b090fbbf569d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3060,7 +3060,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2237,
       "sha256": "97a57b9b2e770f375cd52b3677ddc9698f369cb5ca30d69808e3d87f96654b35",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3073,7 +3073,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2245,
       "sha256": "9b9209e7e008783c78b59706eb1266141f4a833a0b8f188a26022efe84afae68",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3086,7 +3086,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2200,
       "sha256": "0b26cd40f2d6030915f56177a86b32bc34bf34326d7e6f03bc93efa585217539",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3099,7 +3099,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2209,
       "sha256": "670a59062126749b8edf0f605b310234eca8910c3d0da324406672caf5c07bb3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3112,7 +3112,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2203,
       "sha256": "ccd5db4d98101c34d63e2a4950dbfebf57e16a8ef52d23b8557b46c374fa75fb",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3125,7 +3125,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2252,
       "sha256": "a15a0f8d530fb6e0f4d5e56cd5eb6c543f015881876be1f7444982b7788b47f3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3138,7 +3138,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2303,
       "sha256": "0c3fcfb78aa1787ff94b93ae9e7d478ed84d9bc2007a0ef81adf06051d4779ad",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3151,7 +3151,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2287,
       "sha256": "54367f0b049a27bbd172fb84e39eb9e00e92ea983b0508e1a3e35339d1a36ae3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3164,7 +3164,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2270,
       "sha256": "1c2c5fe9efc64f904164ae16aa63f982b59e683ef24b1de90af39941027120f5",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3177,7 +3177,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2323,
       "sha256": "2614d4a9f4a61830497f082854d2b5c45c85a327e9958bf42db081167f9549ca",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3190,7 +3190,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2227,
       "sha256": "3b57f061205c52df6b4310ddaf0d498cca9bc754ed1bb1ea6f639ad3a65ac447",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3203,7 +3203,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2464,
       "sha256": "e1813257ec5ba965f94e0590e08fca806aace5f8a36f521c3a9cec90a32c513d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3216,7 +3216,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2389,
       "sha256": "107a632ce06b3178e083da0ee166bcb717b64a13b41c8621be7d0b555cb92fbb",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3229,7 +3229,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2325,
       "sha256": "2d599f3c288187452c20e9d1d3c66970d9a11b6c4dadb88eddc93174400c4298",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3242,7 +3242,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2288,
       "sha256": "97cd0cc09acb788f9e3cd81f57951db74e05367cbb63782b61782af81318ce65",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3255,7 +3255,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2360,
       "sha256": "d62d03d1255127aa303ec0f784440f2b5e616361cec3d2b92123c42f958e7ca6",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3268,7 +3268,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2358,
       "sha256": "24421e640e8c256415b400ccc3da1c506364e6a880e0b6ca6a66fbeccf57f070",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3281,7 +3281,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2226,
       "sha256": "9001de4532377ac0656591c44f725105c4ca3720c4c8e7a78c54a98e5de84af0",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3294,7 +3294,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2203,
       "sha256": "a1a1843ef588ad6b1df932a3ec1aecc6308b2a60f98b2182c90acfb6e443d9a6",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3307,7 +3307,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2251,
       "sha256": "65ca26a033536917cd76e6cccc99a65f2be1e2dddba026032a253ef7ae913e25",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3320,7 +3320,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2010,
       "sha256": "4b624a1e5d506164bfb0528484f691d9274241ca44c09488f261685b130c9efe",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3333,7 +3333,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2197,
       "sha256": "750b40f98e43f9a99a1a422e298e7dd31f1f319877143f96c4f07eed8bc2e8ff",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3346,7 +3346,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2238,
       "sha256": "9888bff4486eb180b1093c6ecbc2ce04ec70fc2268c83b5a9b108bae271a16dc",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3359,7 +3359,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2185,
       "sha256": "ac37651a070188757a86d276d8a551a9477d977ea20e57d4be2ec2a4e2aee9f8",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3372,7 +3372,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2251,
       "sha256": "3cfa38d283c377b1d3df6ee25055313ba18793a5423b89421c329c2ddd5b01ff",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3385,7 +3385,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2051,
       "sha256": "776fec97c103ccbc419e248c78b53262b06d876e49ea59aa434cf0a45c16d115",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3398,7 +3398,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2132,
       "sha256": "3049102c624bf42ff2dfd13c01472126501380f3d912f327e52c13d4f9618027",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3411,7 +3411,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2241,
       "sha256": "4c7ed40653c0f6501a5f0d512dd8876118c20114f768513fc3d3615f458ef303",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3424,7 +3424,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2055,
       "sha256": "4c0b9e98da1dffcd6009f5c8cd43c2d5d2ceb090f79fba567ebfe01f871d2e69",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3437,7 +3437,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2161,
       "sha256": "a0d467551d603c04fde66f72f3a88468daf9988abbda5bb155c26ad0d872ae91",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3450,7 +3450,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2023,
       "sha256": "359a52e2cc4ba34c8f4a78e512c9a3ed3a356f54395fc90cf9acf16989125562",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3463,7 +3463,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2161,
       "sha256": "e3854071b1c934a7255f7f12856a1f4dbb2f3ee4ac93fb380c1ff464ee7a02c4",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3476,7 +3476,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2146,
       "sha256": "39c3d2a60d803eec3262a3c74a1c297463e378ea3d3c126d38b693f7153c8a53",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3489,7 +3489,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2097,
       "sha256": "76f724577231db0c28a4d3904e1796fe5affd5abba8c872314725fbaf9cef2d8",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3502,7 +3502,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2209,
       "sha256": "72bf4b7f4f2a8543c226e029105e08bbf856deb8e2291962ccb7d88a1e79a07a",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3515,7 +3515,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2075,
       "sha256": "83b1dfa75ce1bba07684e1bbbcae84d80c0c7dcd0aa8eca3c41803b80f772922",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3528,7 +3528,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 1916,
       "sha256": "da6636ce03a12710334a25a9e5e1ae091ef3866b85ea182d9827344c665d6d7b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3541,7 +3541,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 1908,
       "sha256": "54d5593951a72c3910255af9c985a38b64874ab9ffc21a0e23d669109bfe5cca",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3554,7 +3554,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2134,
       "sha256": "d4fdb5371b029dadf48406a3d468fa6869d0eaa4ed2b89de42ee426a994c69ed",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3567,7 +3567,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2299,
       "sha256": "2bbe587dc27b760c8796261496dbc340ee839606287c37c78efeac90fccc812e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3580,7 +3580,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2360,
       "sha256": "37aa612957cd6dcfd05bf19b7a8655403c7b8451be45f3b8aa19ded3b7a83138",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3593,7 +3593,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2307,
       "sha256": "f2003b3edc151f0e697440771ecb1a0a716539c612d1443111de52760b90cc44",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3606,7 +3606,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2367,
       "sha256": "835af53488d72a9c8a000a769cb37794849a4119f6d2e0c9002584f6d96cf067",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3619,7 +3619,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2269,
       "sha256": "1b2c6eee9b5b92f8123d3687ca93891634a08aeac6a20d38042fa3582558708b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3632,7 +3632,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2466,
       "sha256": "379470f0b64d1b3a9659e04669f68ed9fe3316fb413c7dda1c4d4befe00ce4e3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3645,7 +3645,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2089,
       "sha256": "d62e6684b58ae44b50957c1c7fb02e96dfa2b0f1de24bd374b10bcf42853c72f",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3658,7 +3658,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2166,
       "sha256": "77e2265cd11affcb83775e481ce7101faf8779abe6d5d886354a3ed56ae05f0e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3671,7 +3671,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2188,
       "sha256": "761e3b1a7dec9894ee555f84fd653871ac57bf49af46e4ef175f642e2bff12d6",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3684,7 +3684,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2093,
       "sha256": "d851d17540402d1cd3fa9a82a7cb533626bd773f2c7c166ad1afe0fc5941d4c2",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3697,7 +3697,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2129,
       "sha256": "383d41c7c1fa6ea2d41a721918144ac43086401e203fa9a704dfb324dfdf7103",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3710,7 +3710,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2063,
       "sha256": "994f5720cf312b4d025e48c0a1eb7b8b0cd10b03d6baede2e0e9074690b2391d",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3723,7 +3723,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2171,
       "sha256": "0e9303a280d74c1927815202b625dee75470dd552105feaf125b8258e26e55eb",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3736,7 +3736,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2378,
       "sha256": "8260dded119882ff5f14df6e6b8e7ade7d2a249baa86c41275dbce60615565f8",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3749,7 +3749,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2038,
       "sha256": "76b4bb2815d8a74345da0577678414ad7005a1544e8f262c97adec386ea9067e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3762,7 +3762,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2259,
       "sha256": "47718fb0b0ac0d77cbc5d5622a936b066f6df6573b52b34a55a3238ac71b9bba",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3775,7 +3775,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2174,
       "sha256": "dd948cec35c6759bb01c152d6815ba3562dfb2f22666ef490bc33652ae3b187f",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3788,7 +3788,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2034,
       "sha256": "637e1b597500592e611928f44552012466ef704affea92cfdc355a464e721862",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3801,7 +3801,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2316,
       "sha256": "01af915902c053cac18a2f2c65f9852db3268a209b4ea628f240a09624450395",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3814,7 +3814,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2208,
       "sha256": "b9d02830164800a577aea3d4cf10cf47242f2ee4e57912b193e401245bd8ebc2",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3827,7 +3827,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2062,
       "sha256": "4bf8bfc8f1cfaf0259c631c8885c55515f2b3ce7947a5776f1ec86ebac28dd98",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3840,7 +3840,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2482,
       "sha256": "af8fe3d23478e91805c03b447f8f45b0a7939d6427bd3b509291f6df10b42a5f",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3853,7 +3853,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2258,
       "sha256": "e7e0c6c0d67ec0baf561406639d0bf1e21c7f383c8189fbc9c7e6bbb905bb1c8",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3866,7 +3866,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2317,
       "sha256": "c86c1939f8e49bebc86dbdc8147fa5bc9aff4bd6bc3c62c4dce1c1fd6f49fbf3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3879,7 +3879,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2247,
       "sha256": "f446477103b1dd6e4fb9d60c3530fa64c4d1dffa8f6ee1a430da782dbe233534",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3892,7 +3892,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2294,
       "sha256": "e0a8b35f3a5e7f2b273e7461179f660dbc6f25ff05e6126979f31081531a724e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3905,7 +3905,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2086,
       "sha256": "0fb3fa30e40dfdb1c144dd6eef241d10808eea9fd3a08e9dca7f47375d88153a",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3918,7 +3918,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 1951,
       "sha256": "21df9bd9294b147a7d333fbd8de6583f5de452e909650430590fb735a5629d0b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3931,7 +3931,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2140,
       "sha256": "0db8635829f800906eb090391525293c25cdcbf5426c72e8cdb08eb551cedbb4",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3944,7 +3944,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2037,
       "sha256": "3e8d567f74bd0c78070a13ee9ff9c86463ce4e7e60013293bdbf44726f36160a",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3957,7 +3957,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2311,
       "sha256": "7ab6d9514c0e635e10ee805fc28cce132342288a4e30dc911ed40ca7159305f7",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3970,7 +3970,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2379,
       "sha256": "9d64b0d7b052b16bbbca859049cbe90d28f1345cb13bd9d37556b747f6b5396c",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3983,7 +3983,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2234,
       "sha256": "83ab02b882eed4eb1390dd7ee6add40b004c7c68ef1536ce069bb1c9b2e00474",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -3996,7 +3996,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2165,
       "sha256": "5dc4c31dd2202b75dcdcc565a064980a02088b42569bf2b25695357587c0aba6",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4009,7 +4009,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2212,
       "sha256": "4a50c5fc2b5534ff6fb4e060106691908228c711d0b7032636ba0c904c65f990",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4022,7 +4022,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2047,
       "sha256": "83c739d0304c2e9c3804aff374a44b2dbe3173fec91c1535daac5248ddde18b1",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4035,7 +4035,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2062,
       "sha256": "bb11b0a24074fc2d24ed4213c778acb760a07af3f9ca4b5fe05d9ec55320ac9f",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4048,7 +4048,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2204,
       "sha256": "b80e4455d3a03d983525d1ba2488fe76680c2fd8ce291812f7a359dce434e5bc",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4061,7 +4061,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2086,
       "sha256": "11a3b5928fc4e5045e1145743e98de03615512ecb28dbf4121845bba7af39b46",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4074,7 +4074,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2023,
       "sha256": "6adacde4e4864fefb7d68ce3a7b2f7e380469a1cefebc425613e2a1f496a995e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4087,7 +4087,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2021,
       "sha256": "9aa601df509db12a671b243f16aeb32cfbdb6c896a82617eabee3651e485dce6",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4100,7 +4100,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2057,
       "sha256": "c49b40ab9910bbe8ac6288e71f9f8e8e565725c714a9404999a572164644ccd9",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4113,7 +4113,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2013,
       "sha256": "743fcc9c91032a2c84a54860e6f6f725a6ca315a6211c89933bb6391ed43c534",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4126,7 +4126,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2116,
       "sha256": "b1e42975ae7b7af208de05343553142d5e6e5e1faedcdfb482b05c72e65ceb7b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4139,7 +4139,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2104,
       "sha256": "ebe5bb7cd667bce584d038180afe5995fcd768f8977fcf5b8df34933f2606de1",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4152,7 +4152,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2240,
       "sha256": "911a0a821b5e53c53615671afe42813b1b39a12466d23174b0d9420b950e82fa",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4165,7 +4165,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2201,
       "sha256": "cb3535e468a54b50157f294fb4d62dcddf173745c1f5048960bad16241f2b8b8",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4178,7 +4178,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2244,
       "sha256": "f861800127e836b5f4f3959f44688bad5ff1946320d4a8e74720c8e4d1bbd325",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4191,7 +4191,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2273,
       "sha256": "126bdc19a5769dc7b26fdafa3a9783d4997a54f3d65a0913bd5e096b776b91d6",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4204,7 +4204,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2173,
       "sha256": "e3799c1809081ef004eba673897855d830e47c64d2e81fb251b6c5f5f89b29f3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4217,7 +4217,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2200,
       "sha256": "4ed38d4fcc1d2ae05b65bbd634fe3a5a8e788c23afe3663e0d5b68c6e4cee356",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4230,7 +4230,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2172,
       "sha256": "37e6e22e78cfd17e59074f8f1ef054e70c402d3c2ac89f183a11330816e5deff",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4243,7 +4243,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2350,
       "sha256": "4d1e07e785bf4ee1a5fe147530d7da92ddcba297c224340b150090aa60389462",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4256,7 +4256,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2182,
       "sha256": "9fdf521e87a9ef4c6c7a72e85b8b0ba9dce613d3ef56da5d215cfe69ec086b8e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4269,7 +4269,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2124,
       "sha256": "63b874ae914d13936bf4bd683c98ab68e3db5108b8da5ac8b036f1f669c50e6e",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4282,7 +4282,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2211,
       "sha256": "e7940e29597bb26fd0cd6591be9b22324d086f9b8126eb10f69c81b63fd2b804",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4295,7 +4295,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2375,
       "sha256": "79428204a097c9c6bc0460f9a93b34b246ba78b910ab6325ff3138c245fa1056",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4308,7 +4308,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2056,
       "sha256": "8fb416d20c00e6c730adfd97ec6feaf7c0542cdc98fd67817571087458ee7a16",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4321,7 +4321,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2300,
       "sha256": "c844a224459d55791abeb8e452b8c1bc75312c32882d931a9a22645dd87e5946",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4334,7 +4334,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2292,
       "sha256": "cc7376eba7093ba0efbb270b3feda735613c65e3e87c3d55332f89915f1e23fc",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4347,7 +4347,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2278,
       "sha256": "b9a2f88bc47a958a63e454f0efdb282866352ca23fffedcae1c3022a4de77046",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4360,7 +4360,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2328,
       "sha256": "5925536bb9fd870ffda86d5ac5b8034b16ff1515bf767536a400c408a626a97b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4373,7 +4373,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2298,
       "sha256": "8b783514a9aaf8de0c26b7cfa4a26f373254b33c0dbe557dc1b4ecfa69093d02",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4386,7 +4386,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2235,
       "sha256": "add40a2fd572f238606cd7d25b72cbf4484c9f3c2d772c08c5c0ad842f1ae0fa",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4399,7 +4399,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2090,
       "sha256": "3fe2a203372750d7142cf9f32fa7a0bdcfd8c383e6b7a28e420ef742dad78bcf",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4412,7 +4412,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2131,
       "sha256": "ec9d1625ebe473f4917819e2eca88adff827ebebf09e6b053946c1bddedf6766",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4425,7 +4425,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2655,
       "sha256": "139fced7782d0aa604044f3f0c42dac96e44d1839933113425ff8e8be177a9a3",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4438,7 +4438,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2619,
       "sha256": "fe5c8f9d47089364e5babb566ba62b49dd0c3332d8951e2ff6fc01c58016b823",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4451,7 +4451,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2152,
       "sha256": "f444d344340cc8072f10f81a182fd8837ffdee04cb515658e0a30ed05a289ebc",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4464,7 +4464,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2071,
       "sha256": "a27032896a29b25fc2ccc2f7893abbf5a15ec1ae1be792a1b8efb8157eed0d9f",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4477,7 +4477,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2305,
       "sha256": "0352b6842f194d2a9299668d71fed6ddcba931722f82b28f955cf8de7e7acd59",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4490,7 +4490,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2253,
       "sha256": "31b9ae58346a2be5a7f3ead16752e13539a7337569cc3c5396a80f2d8c15c2bd",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4503,7 +4503,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2294,
       "sha256": "acdcd38b42de99aca21b4fa3b7fbd885116a8f37095059f4aa24a6ce0be3e240",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4516,7 +4516,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2122,
       "sha256": "a9a7cc2fbea5436776944524d84e850b8ec152c0727764aee7205a48b9891fa0",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4529,7 +4529,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2301,
       "sha256": "6790814d6de76323570bf995ec1701cfebe51ef907bb41e9439a29b7629924eb",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4542,7 +4542,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2533,
       "sha256": "f6b771a5c5ee5f08381d95e2ed8f7ad24e1887c2c7bf1c9f567b19ce25e92f36",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4555,7 +4555,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 1998,
       "sha256": "d5ff1bb4d15490a61870eea5076813dd48171729a21a4519c6ec9f81d39413fa",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4568,7 +4568,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2021,
       "sha256": "22a6dccf2f774a6d65f3dadb88e5d16e391ab1941e0968351a0ecdc5cd8d09aa",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4581,7 +4581,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 1955,
       "sha256": "96b87d7f1585eaed4e2aadc3d93b06a569196bfc2ef4a6aac9246f857a598734",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4594,7 +4594,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2302,
       "sha256": "9be724baf3b135290944fee41cf24481e5859a8783532a0914f14b9af0c10fb5",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4607,7 +4607,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2137,
       "sha256": "eae5a8f3464ebc1f84b4f3fe1962d811b41ddef9761f6e27774cbdfd3288f414",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4620,7 +4620,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2031,
       "sha256": "24f5168a758c46f02e372a7a2e511ed743cb3e0307de6e875b9385d66f7af070",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4633,7 +4633,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2121,
       "sha256": "0bc8ff656ae2b20662a229805748d395af15acb8a1da87e7c2210c290ae58b6c",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4646,7 +4646,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2149,
       "sha256": "95895b85cef8300dc89c938a4bd0f480e8229151115884d5d519d90dbbcbc806",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4659,7 +4659,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2114,
       "sha256": "a97aadc2747548be9ec0457c7123b18d02d179796358a22f9b32f9543034f7d7",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4672,7 +4672,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 2125,
       "sha256": "17447bf03ef1482864dac713bb21992f07108c1496e3ef802fa496d775141e6b",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4685,7 +4685,7 @@
       "tipo_contenido": "application/json; charset=utf-8",
       "bytes": 652,
       "sha256": "01553affc28a7711a238daec26649f16428887e7845e9339ffeea2830fe82a78",
-      "reutilizado": "2026-12-11T22:24:26-06:00",
+      "reutilizado": "2026-12-12T01:20:26-06:00",
       "motivo": "rendircuentas.mideplan.go.cr no respondio en esta corrida"
     },
     {
@@ -4693,18 +4693,18 @@
       "fuente": "Google Drive de dIAra (CGR)",
       "descripcion": "Carpeta proeri_proyecto1: una subcarpeta por dia con fotos de la camara del puente",
       "url": "https://drive.google.com/embeddedfolderview?id=1exZiyEb-kjdiXqWap2Cnwkv1h2Y09vlY",
-      "descargado": "2026-12-11T22:24:27-06:00",
+      "descargado": "2026-12-12T01:20:27-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/html; charset=utf-8",
       "bytes": 113791,
-      "sha256": "da963dab9805b51b2722ef68b0424ce5daf3ff39aae062837a8668c7d6e881ec"
+      "sha256": "af10e2bb890da7b827bb43707a67031ca27117f48cc1073ff6dbf1c07abbfd98"
     },
     {
       "archivo": "drive/puente_control.csv",
       "fuente": "Google Drive de dIAra (CGR)",
       "descripcion": "control.csv: cada foto del puente procesada por dIAra, con fecha de proceso",
       "url": "https://drive.google.com/uc?export=download&id=18VONJdYXWYXbBrtPJpoREr8p_V0M5xcc",
-      "descargado": "2026-12-11T22:24:29-06:00",
+      "descargado": "2026-12-12T01:20:29-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/octet-stream",
       "bytes": 2678975,
@@ -4715,18 +4715,18 @@
       "fuente": "Google Drive de dIAra (CGR)",
       "descripcion": "Carpeta diara_limoncito/imagenes_tratadas: una subcarpeta por dia con fotos de Limoncito",
       "url": "https://drive.google.com/embeddedfolderview?id=1IDkR3ZYVwlbXj4WPV1xvpy7oibhOIU_n",
-      "descargado": "2026-12-11T22:24:30-06:00",
+      "descargado": "2026-12-12T01:20:30-06:00",
       "estado_http": 200,
       "tipo_contenido": "text/html; charset=utf-8",
       "bytes": 149226,
-      "sha256": "820ff4aecdf62224ea86f6db2424c0e2d65c20237de194ce6e0a63f0c481626e"
+      "sha256": "51d304e3ab0506d9f94808ef04e21177ae65016b84bb917c49dc825766e406e5"
     },
     {
       "archivo": "obrapublica/blockchain_obras.json",
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Registro en blockchain (Sepolia): evaluacion de riesgo por IA del Puente Circunvalacion",
       "url": "https://www.obrapublica.info/api/blockchain/obras",
-      "descargado": "2026-12-11T22:24:30-06:00",
+      "descargado": "2026-12-12T01:20:31-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 11221,
@@ -4737,11 +4737,11 @@
       "fuente": "obrapublica.info (CGR - dIAra)",
       "descripcion": "Contrato y ultimo bloque del registro en blockchain",
       "url": "https://www.obrapublica.info/api/blockchain/stats",
-      "descargado": "2026-12-11T22:24:31-06:00",
+      "descargado": "2026-12-12T01:20:31-06:00",
       "estado_http": 200,
       "tipo_contenido": "application/json",
       "bytes": 148,
-      "sha256": "bb271101cdcb582bcc5a263e6874ac8209a02005be81abeab2966ebfde08c4d6"
+      "sha256": "3d7a747337785ba2c18876e95f62d71def743e374b3fd0b4f699a1894e58d061"
     },
     {
       "archivo": "prensa/elmundo_2025-07-03.html",
