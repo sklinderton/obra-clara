@@ -560,3 +560,174 @@ main:focus, main:focus-visible { outline: none; }
   .marca svg { width: 24px; height: 24px; }
   .btn-texto, .btn-tema { min-width: 40px; }
 }
+
+/* =====================================================================
+   Acabado de vidrio ("liquid glass"): superficies translucidas que
+   desenfocan un fondo con luz suave, con un filo de luz arriba y sombras
+   amplias y tenues. No cambia la estructura ni los colores de estado.
+   ===================================================================== */
+:root {
+  --vidrio: rgb(255 255 255 / 58%);
+  --vidrio-fuerte: rgb(255 255 255 / 76%);
+  --vidrio-tenue: rgb(255 255 255 / 40%);
+  --vidrio-borde: rgb(255 255 255 / 75%);
+  --vidrio-linea: rgb(18 18 17 / 8%);
+  --vidrio-filo: inset 0 1px 0 rgb(255 255 255 / 90%), inset 0 -1px 0 rgb(255 255 255 / 25%);
+  --desenfoque: blur(22px) saturate(170%);
+  --sombra: 0 1px 2px rgb(20 30 50 / 5%), 0 10px 30px -10px rgb(20 30 50 / 14%), 0 30px 60px -30px rgb(20 30 50 / 12%);
+  --sombra-alta: 0 2px 4px rgb(20 30 50 / 6%), 0 18px 40px -12px rgb(20 30 50 / 20%), 0 40px 80px -30px rgb(20 30 50 / 16%);
+  --radio: 22px;
+  --luz-1: rgb(37 106 191 / 20%);
+  --luz-2: rgb(27 175 122 / 15%);
+  --luz-3: rgb(235 104 52 / 9%);
+}
+:root[data-theme="dark"] {
+  --vidrio: rgb(36 36 34 / 55%);
+  --vidrio-fuerte: rgb(40 40 38 / 78%);
+  --vidrio-tenue: rgb(255 255 255 / 5%);
+  --vidrio-borde: rgb(255 255 255 / 11%);
+  --vidrio-linea: rgb(255 255 255 / 9%);
+  --vidrio-filo: inset 0 1px 0 rgb(255 255 255 / 10%), inset 0 -1px 0 rgb(255 255 255 / 3%);
+  --sombra: 0 1px 2px rgb(0 0 0 / 30%), 0 14px 36px -12px rgb(0 0 0 / 55%);
+  --sombra-alta: 0 2px 4px rgb(0 0 0 / 35%), 0 24px 50px -14px rgb(0 0 0 / 65%);
+  --luz-1: rgb(57 135 229 / 22%);
+  --luz-2: rgb(25 158 112 / 14%);
+  --luz-3: rgb(217 89 38 / 8%);
+}
+
+/* La luz de fondo que el vidrio deja ver, fija mientras se hace scroll */
+body { position: relative; isolation: isolate; }
+body::before {
+  content: ""; position: fixed; inset: -10vmax; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(42vmax 34vmax at 12% 8%, var(--luz-1), transparent 70%),
+    radial-gradient(38vmax 32vmax at 92% 30%, var(--luz-2), transparent 70%),
+    radial-gradient(40vmax 30vmax at 40% 100%, var(--luz-3), transparent 70%);
+}
+
+/* Barra: el desenfoque va en una capa propia para que el menu desplegable
+   tambien pueda desenfocar lo que hay debajo de el */
+.barra { background: transparent; backdrop-filter: none; border-bottom: 1px solid var(--vidrio-linea); }
+.barra::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: var(--vidrio); -webkit-backdrop-filter: var(--desenfoque); backdrop-filter: var(--desenfoque);
+  box-shadow: var(--vidrio-filo), 0 8px 24px -16px rgb(20 30 50 / 25%);
+}
+.menu > li > a, .menu > li > button { border-radius: 999px; }
+.menu > li > a:hover, .menu > li > button:hover { background: var(--vidrio-fuerte); box-shadow: var(--vidrio-filo); }
+.menu > li > a[aria-current="page"], .menu > li > button.activo {
+  border-radius: 999px; box-shadow: var(--vidrio-filo), 0 0 0 1px var(--vidrio-borde), 0 4px 12px -4px rgb(37 106 191 / 35%);
+  background: color-mix(in srgb, var(--acento) 12%, var(--vidrio-fuerte));
+}
+
+/* Superficies de vidrio */
+.tarjeta, .obra-card, .estado, .estados-guia li, .banda-canal, .pie, .submenu {
+  background: var(--vidrio);
+  -webkit-backdrop-filter: var(--desenfoque); backdrop-filter: var(--desenfoque);
+  border-color: var(--vidrio-borde);
+  box-shadow: var(--vidrio-filo), var(--sombra);
+}
+.estado { border-left-width: 6px; }
+.estado.atraso { border-left-color: var(--critico); }
+.estado.tarde { border-left-color: var(--aviso); }
+.estado.plazo { border-left-color: var(--bien); }
+.estado { border-radius: 20px; }
+.obra-card { border-radius: 26px; }
+.estados-guia li { border-radius: 18px; }
+.banda-canal {
+  border-radius: 28px;
+  background: linear-gradient(135deg, color-mix(in srgb, #1a7f4b 14%, transparent), transparent 70%), var(--vidrio);
+}
+.pie { border-top: 1px solid var(--vidrio-borde); box-shadow: var(--vidrio-filo); }
+
+.submenu {
+  border: 1px solid var(--vidrio-borde); border-radius: 20px; padding: 8px;
+  background: var(--vidrio-fuerte); box-shadow: var(--vidrio-filo), var(--sombra-alta);
+}
+.submenu a { border-radius: 14px; }
+.submenu a:hover, .submenu a:focus-visible { background: var(--vidrio-tenue); box-shadow: var(--vidrio-filo); }
+:root:not([data-theme="dark"]) .submenu a:hover, :root:not([data-theme="dark"]) .submenu a:focus-visible { background: rgb(255 255 255 / 80%); }
+.submenu a[aria-current="page"] { background: color-mix(in srgb, var(--acento) 14%, transparent); }
+
+/* Piezas internas: vidrio mas tenue dentro del vidrio */
+.cifra, .atajo, .chip, .mensaje-wa, pre { background: var(--vidrio-tenue); border-color: var(--vidrio-borde); }
+.cifra { border-radius: 16px; box-shadow: var(--vidrio-filo); border: 1px solid var(--vidrio-borde); }
+.atajo { border-radius: 16px; box-shadow: var(--vidrio-filo); }
+.atajo:hover { background: var(--vidrio-fuerte); }
+:root[data-theme="dark"] .cifra, :root[data-theme="dark"] .atajo, :root[data-theme="dark"] .chip { background: rgb(255 255 255 / 4%); }
+.foto, .miniaturas button, .arte { border-radius: 18px; }
+.obra-card-arte { border-radius: 0; }
+.aviso { border-radius: 16px; }
+
+/* Controles: capsulas con brillo arriba */
+.btn, .btn-texto, .btn-tema, select {
+  background: var(--vidrio-fuerte); border-color: var(--vidrio-borde);
+  -webkit-backdrop-filter: blur(12px) saturate(160%); backdrop-filter: blur(12px) saturate(160%);
+  box-shadow: var(--vidrio-filo), 0 1px 2px rgb(20 30 50 / 8%), 0 4px 12px -6px rgb(20 30 50 / 18%);
+}
+.btn { border-radius: 999px; padding: 8px 20px; }
+.btn-texto, .btn-tema { border-radius: 999px; }
+select { border-radius: 14px; }
+.btn:hover:not([disabled]) { border-color: var(--vidrio-borde); box-shadow: var(--vidrio-filo), 0 2px 4px rgb(20 30 50 / 8%), 0 10px 22px -8px rgb(20 30 50 / 25%); }
+.btn.primario, .btn-texto[aria-pressed="true"] {
+  background: linear-gradient(180deg, color-mix(in srgb, #fff 16%, var(--acento)), var(--acento) 55%, color-mix(in srgb, #000 10%, var(--acento)));
+  border-color: color-mix(in srgb, #000 8%, var(--acento));
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 35%), 0 1px 2px rgb(20 50 100 / 20%), 0 8px 20px -8px rgb(37 106 191 / 60%);
+}
+.btn.wa {
+  background: linear-gradient(180deg, #23955b, #1a7f4b 55%, #156b3f);
+  border-color: #156b3f;
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 30%), 0 1px 2px rgb(10 60 30 / 20%), 0 8px 20px -8px rgb(26 127 75 / 60%);
+}
+.btn.primario:hover:not([disabled]) { box-shadow: inset 0 1px 0 rgb(255 255 255 / 35%), 0 2px 4px rgb(20 50 100 / 20%), 0 12px 26px -8px rgb(37 106 191 / 70%); }
+.btn.wa:hover:not([disabled]) { box-shadow: inset 0 1px 0 rgb(255 255 255 / 30%), 0 2px 4px rgb(10 60 30 / 20%), 0 12px 26px -8px rgb(26 127 75 / 70%); }
+
+/* Pestanas */
+.pestanas a { border-radius: 14px; }
+.pestanas a:hover { background: var(--vidrio-fuerte); }
+.pestanas a[aria-current="page"] { background: color-mix(in srgb, var(--acento) 13%, var(--vidrio-fuerte)); box-shadow: var(--vidrio-filo), 0 0 0 1px var(--vidrio-borde); }
+@media (min-width: 960px) {
+  .pestanas {
+    background: var(--vidrio); border-color: var(--vidrio-borde); border-radius: 22px; padding: 10px;
+    -webkit-backdrop-filter: var(--desenfoque); backdrop-filter: var(--desenfoque);
+    box-shadow: var(--vidrio-filo), var(--sombra);
+  }
+  .pestanas a[aria-current="page"] { box-shadow: var(--vidrio-filo), 0 0 0 1px var(--vidrio-borde), inset 4px 0 0 var(--acento); }
+}
+@media (max-width: 959px) {
+  .pestanas {
+    background: var(--vidrio); border-bottom-color: var(--vidrio-linea);
+    -webkit-backdrop-filter: var(--desenfoque); backdrop-filter: var(--desenfoque);
+  }
+  .pestanas a { border-radius: 999px; background: var(--vidrio-fuerte); border-color: var(--vidrio-borde); box-shadow: var(--vidrio-filo); }
+  .pestanas a[aria-current="page"] { border-color: var(--acento); }
+}
+
+/* Portada en computadora: la imagen se ve a traves de un panel de vidrio */
+@media (min-width: 900px) {
+  .hero.hero-inicio { border-radius: 32px; border-color: var(--vidrio-borde); box-shadow: var(--sombra-alta); }
+}
+
+/* Movimiento: curvas mas suaves y algo mas largas en lo que responde al cursor */
+.btn, .atajo, .pestanas a, .menu > li > a, .menu > li > button, .submenu a, .obra-card, .estados-guia li {
+  transition: background-color .3s var(--curva), border-color .3s var(--curva), color .2s, box-shadow .35s var(--curva), transform .35s var(--curva);
+}
+.obra-card:hover { transform: translateY(-4px); border-color: var(--vidrio-borde); box-shadow: var(--vidrio-filo), var(--sombra-alta); }
+.estados-guia li:hover { border-color: var(--vidrio-borde); box-shadow: var(--vidrio-filo), var(--sombra-alta); }
+@keyframes caer-vidrio { from { opacity: 0; transform: translateY(-6px) scale(.98); } to { opacity: 1; transform: none; } }
+.submenu:not([hidden]) { animation: caer-vidrio .24s var(--curva); transform-origin: top right; }
+
+/* Sin soporte de desenfoque: superficies opacas para no perder contraste */
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root { --vidrio: var(--superficie); --vidrio-fuerte: var(--superficie); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  :root { --vidrio: var(--superficie); --vidrio-fuerte: var(--superficie); --vidrio-tenue: var(--superficie-2); }
+}
+
+/* Menu Obras en celular: ocupa el ancho de la pantalla bajo la barra
+   en vez de salirse por la izquierda */
+@media (max-width: 559px) {
+  .desplegable { position: static; }
+  .submenu { position: absolute; left: 10px; right: 10px; top: calc(100% + 6px); min-width: 0; width: auto; transform-origin: top center; }
+}
