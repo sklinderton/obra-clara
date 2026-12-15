@@ -310,7 +310,7 @@
     },
     {
       "fecha": "2026-12-15",
-      "generado": "2026-12-15T02:50:59-06:00",
+      "generado": "2026-12-15T05:47:31-06:00",
       "huella": "120eab0b4553cb6f",
       "texto": "🏗️ *ObraClara · Resumen* (15 dic 2026)\n\nSin novedades: ninguna fuente pública cambió desde el último aviso.\n\n🌉 *Puente sobre el río María Aguilar*\n✅ Abrió a ocho carriles el 12 ago 2026, 25 días después del plazo inicial (380 días).\n• Costo: de US$ 4,66 millones anunciados a más de US$ 5,3 millones (+14 %). Fuente: prensa.\n⏱️ Fotos de la cámara de dIAra: la última es del 17 abr 2026 (hace 8 meses).\n\n🏫 *Escuela de Limoncito*\n• Sin plazo ni monto oficial publicado: no se puede saber si va atrasada.\n⏱️ Fotos de la cámara de dIAra: la última es del 17 abr 2026 (hace 8 meses).\n\n🛣️ *Intercambios de Taras y La Lima*\n🔴 Fuera de plazo: debía terminar el 28 feb 2025 (hace 22 meses).\n• Avance físico reportado: 54 % · dinero gastado: 55 %\n⏱️ Fotos de la cámara de dIAra: la última es del 1 jul 2024 (hace 2,5 años).\n\nMás personas o máquinas no significa más avance. Cada dato dice de cuándo es y de dónde viene:\nhttps://sklinderton.github.io/obra-clara/",
       "novedades": 0,
@@ -318,7 +318,7 @@
         "whatsapp": {
           "estado_http": 404,
           "ok": false,
-          "respuesta": "{\"error\":\"Channel not found\",\"requestId\":\"d2749a69-7fd5-4b5d-bca4-86f979861957\"}"
+          "respuesta": "{\"error\":\"Channel not found\",\"requestId\":\"da1da1c3-f7dd-4e31-83c4-d68349769724\"}"
         },
         "telegram": {
           "ok": false,
